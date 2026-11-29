@@ -71,7 +71,7 @@ lists them with their files; use the id then.
 | `race` | draws and builds the body as this RACE |
 | `gear` | the whole loadout: the character's own gear is destroyed first. Weapons take `maker`, `model`, `level`; anything else `quality` (0 to 100) |
 | `stats` | stat values as the stats window shows them, set after the spawn |
-| `load` | cargo in the inventory after the kit: `{ "item": "Iron Plates", "times": 1.5 }` puts in as many as weigh 1.5 times the member's carrying capacity (1: the most it carries at full speed; 2: about 0.47 of its run speed). An animal carries it in its worn bag, so give it one in `gear` |
+| `load` | cargo in the inventory after the kit: `{ "item": "Iron Plates", "times": 1.5 }` puts in as many as weigh 1.5 times the member's carrying capacity (1: the most it carries at full speed; 2: about 0.47 of its run speed), in stacks a cell holds; what does not fit is dropped. An animal carries it in its worn bag, which weighs its contents at its `encumbrance effect` (a Garru Backpack 0.1), so a pack animal's full bag may stay under its capacity |
 | `name` | a note for readers; `capture` writes the character's name |
 
 ### Stats
@@ -153,7 +153,8 @@ under the same rules are run. Chases never count towards ratings.
 - A running side with people is beaten once its people are down; its animals don't count.
 
 The tool prints how often the chasers won, the runners escaped, the runners beat the chasers, and the median time to the catch. Each fighter's
-`encumbrance` in the result shows how much its load slowed it.
+`encumbrance` and `carried` (weight as encumbrance reads it) in the result show how much its load slowed it; the result's `runnersGot` is how far
+the rearmost runner got before the catch or the escape.
 
 ## Bench
 

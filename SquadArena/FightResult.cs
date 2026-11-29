@@ -37,6 +37,11 @@ public sealed record FightResult
     public float? CaughtSeconds { get; init; }
 
     /// <summary>
+    /// A chase: how far the runners' rearmost got from where it started before the catch or the escape; null for a plain fight.
+    /// </summary>
+    public float? RunnersGot { get; init; }
+
+    /// <summary>
     /// Each side's fighters at the end.
     /// </summary>
     public SideOutcome[] Sides { get; init; } = [];
@@ -73,8 +78,9 @@ public sealed record SideOutcome(string Name, int Fighters, int Standing, int Al
 /// <param name="Weapon">The weapon it carries at the start (its name), or null when unarmed.</param>
 /// <param name="Encumbrance">Its encumbrance factor at the start (1: unburdened; it multiplies run speed).</param>
 /// <param name="Animal">Whether it is an animal (in a chase, a caravan is beaten once its people are down, whatever its animals do).</param>
+/// <param name="Carried">The weight it carries at the start, as its encumbrance reads it (a worn bag's contents at the bag's fraction).</param>
 public sealed record FighterInfo(int Index, int Side, string Name, string Character, string? Race, string? Weapon, float Encumbrance = 1,
-    bool Animal = false);
+    bool Animal = false, float Carried = 0);
 
 /// <summary>
 /// One line of the fight log. <see cref="Kind"/> is <c>hit</c>, <c>down</c> (knocked out), <c>up</c> (back on its feet), <c>dead</c>,

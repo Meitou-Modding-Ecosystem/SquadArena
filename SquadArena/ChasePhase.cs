@@ -67,6 +67,11 @@ sealed class ChasePhase
     public float? CaughtSeconds { get; private set; }
 
     /// <summary>
+    /// How far the rearmost runner has got from where the rearmost started, at the last step.
+    /// </summary>
+    public float Progress { get; private set; }
+
+    /// <summary>
     /// The chaser who made the catch; null until then.
     /// </summary>
     public CharacterId? Catcher { get; private set; }
@@ -79,7 +84,8 @@ sealed class ChasePhase
         if (runners.Count == 0) return false;
 
         var at = runners.Select(id => ArenaFight.Ground(world, id)).ToList();
-        if (float.IsNaN(_startRear)) _startRear = at.Min(Progress);
+        if (float.IsNaN(_startRear)) _startRear = at.Min(ProgressOf);
+        Progress = at.Min(ProgressOf) - _startRear;
         if (CatcherOf(world, chasers, at) is { } catcher)
         {
             CaughtSeconds = seconds;
@@ -87,7 +93,7 @@ sealed class ChasePhase
             return false;
         }
 
-        float rear = at.Min(Progress);
+        float rear = at.Min(ProgressOf);
         if (rear - _startRear >= _rules.Escape) return true;
         if (ticksSinceStart % PaceTicks == 0) Pace(world, runners, at, rear);
         return false;
@@ -96,7 +102,7 @@ sealed class ChasePhase
     /// <summary>
     /// A runner's progress along the way out.
     /// </summary>
-    float Progress(Vector2 at) => Vector2.Dot(at - _centre, _away);
+    float ProgressOf(Vector2 at) => Vector2.Dot(at - _centre, _away);
 
     /// <summary>
     /// The first standing chaser within the catch range of a runner, or null.
@@ -120,7 +126,7 @@ sealed class ChasePhase
     {
         for (int i = 0; i < runners.Count; i++)
         {
-            bool wait = Waits(Progress(at[i]), rear);
+            bool wait = Waits(ProgressOf(at[i]), rear);
             if (_waiting.TryGetValue(runners[i], out bool was) && was == wait) continue;
 
             _waiting[runners[i]] = wait;
