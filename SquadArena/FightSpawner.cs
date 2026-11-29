@@ -10,13 +10,13 @@ namespace SquadArena;
 
 /// <summary>
 /// Puts a request's two sides into the world (docs/squad-rating.md "How a fight runs"): each fighter alone in an idle squad of its side's arena
-/// faction, side 0 south of the point and side 1 north, ranks of up to <see cref="RankWidth"/> facing each other <see cref="Gap"/> apart; then queues
+/// faction, side 0 south of the point and side 1 north, ranks of up to <see cref="RankWidth"/> facing each other <see cref="Gap"/> apart (a chase: its own gap); then queues
 /// each fighter's loadout and stats for the next tick, before any order is given.
 /// </summary>
 sealed class FightSpawner(PopulationSystem population, GameDatabase db)
 {
     /// <summary>
-    /// The two fronts start this far apart (the game's own --battle uses the same).
+    /// The two fronts of a plain fight start this far apart (the game's own --battle uses the same).
     /// </summary>
     public const float Gap = 40;
 
@@ -37,6 +37,7 @@ sealed class FightSpawner(PopulationSystem population, GameDatabase db)
     {
         if (request.Sides is not { Length: 2 }) return ([], "a fight needs exactly two sides");
         if (request.At is not { Length: 2 } at || !float.IsFinite(at[0]) || !float.IsFinite(at[1])) return ([], "'at' needs two numbers");
+        if (ChaseError(request.Chase) is { } chaseError) return ([], chaseError);
 
         var sides = new List<SideMember>[2];
         for (int side = 0; side < 2; side++)
@@ -64,7 +65,7 @@ sealed class FightSpawner(PopulationSystem population, GameDatabase db)
         for (int side = 0; side < 2; side++)
         {
             spawned[side] = [];
-            var offsets = Offsets(plan[side].Count, side);
+            var offsets = Offsets(plan[side].Count, side, request.Chase?.Gap ?? Gap);
             for (int i = 0; i < plan[side].Count; i++)
             {
                 var member = plan[side][i];
@@ -80,20 +81,31 @@ sealed class FightSpawner(PopulationSystem population, GameDatabase db)
     }
 
     /// <summary>
-    /// Each fighter's spot from the centre: ranks of <see cref="RankWidth"/>, the front rank <see cref="Gap"/> / 2 from the middle, side 0 at −Z.
+    /// Each fighter's spot from the centre: ranks of <see cref="RankWidth"/>, the front rank <paramref name="gap"/> / 2 from the middle, side 0 at −Z.
     /// </summary>
-    static Vector2[] Offsets(int count, int side)
+    public static Vector2[] Offsets(int count, int side, float gap)
     {
         float sign = side == 0 ? -1 : 1;
         var offsets = new Vector2[count];
         for (int i = 0; i < count; i++)
         {
             int rank = i / RankWidth, first = rank * RankWidth, inRank = Math.Min(RankWidth, count - first);
-            offsets[i] = new Vector2((i - first - (inRank - 1) / 2f) * Spacing, sign * (Gap / 2 + rank * Spacing));
+            offsets[i] = new Vector2((i - first - (inRank - 1) / 2f) * Spacing, sign * (gap / 2 + rank * Spacing));
         }
 
         return offsets;
     }
+
+    /// <summary>
+    /// What is wrong with a chase's rules, or null.
+    /// </summary>
+    public static string? ChaseError(ChaseRules? chase) => chase switch
+    {
+        null => null,
+        { Runner: not (0 or 1) } => "a chase's runner must be side 0 or 1",
+        { Gap: <= 0 } or { Escape: <= 0 } or { CatchRange: <= 0 } => "a chase's gap, escape and catch range must be above 0",
+        _ => null,
+    };
 
     #region Rosters
 
@@ -108,6 +120,7 @@ sealed class FightSpawner(PopulationSystem population, GameDatabase db)
         if (db.Find(line.Character ?? "") is not { Type: FcsRecordType.Character or FcsRecordType.AnimalCharacter })
             return $"no character record '{line.Character}'";
         if (line.Race is { } race && db.Find(race) is not { Type: FcsRecordType.Race }) return $"no race record '{race}'";
+        if (line.Load is { } load && (db.Find(load.Item) is null || load.Times <= 0)) return $"a load needs an item record and times above 0 ('{load.Item}')";
 
         for (int n = 0; n < line.Count; n++) into.Add(line with { Count = 1 });
         return null;

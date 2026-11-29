@@ -35,6 +35,7 @@ Run the tool from that folder as `dotnet run --project ..\SquadArena\SquadRating
 | `capture --save <save> --squad <name> [--out <file>]` | writes a squad file from one of your squads in a save |
 | `rate <file>... [--fights 12]` | rates each squad against the yardstick |
 | `compare <A> <B> [--fights 10]` | head to head, sides swapped each fight, then both ratings |
+| `chase <chasers> <runners> [--fights 10] [--gap 60] [--escape 300] [--catch 12]` | the chasers try to catch and beat the runners ([Chases](#chases)) |
 | `bench [--filter <text>] [--fights 8] [--fresh]` | rates every town guard and patrol template at squad size 1; skips templates already rated unless `--fresh` |
 | `report [--csv <file>]` | the ratings from every fight run in this folder |
 | `price <sheet> [--fights 10] [--mixes 0] [--shard k/n] [--plan] [--table] [--csv <file>]` | prices each option of a point-buy sheet ([Price lists](#price-lists)) |
@@ -70,6 +71,7 @@ lists them with their files; use the id then.
 | `race` | draws and builds the body as this RACE |
 | `gear` | the whole loadout: the character's own gear is destroyed first. Weapons take `maker`, `model`, `level`; anything else `quality` (0 to 100) |
 | `stats` | stat values as the stats window shows them, set after the spawn |
+| `load` | cargo in the inventory after the kit: `{ "item": "Iron Plates", "times": 1.5 }` puts in as many as weigh 1.5 times the member's carrying capacity (1: the most it carries at full speed; 2: about 0.47 of its run speed). An animal carries it in its worn bag, so give it one in `gear` |
 | `name` | a note for readers; `capture` writes the character's name |
 
 ### Stats
@@ -137,6 +139,20 @@ the sheet's fighters. An option's price is what it adds to the baseline's rating
 worth more points, so price on the baseline your point-buy starts from. Mixes show how well prices add; with mixes, each effect is fitted
 from them too.
 
+## Chases
+
+`chase` runs the first squad after the second, which runs on side 1 and side 0 in turn; every fight is filed, and only the chases still missing
+under the same rules are run. Chases never count towards ratings.
+
+- The fronts start `--gap` apart. The runners make straight away from the chasers and keep together: a runner more than 8 ahead of the
+  rearmost waits for it, so the caravan goes at its slowest member's pace (a loaded pack animal's). The chasers go for the nearest runner.
+- The caravan is caught the first tick a standing chaser is within `--catch` of a standing runner; then both sides fight as in a plain fight.
+- The runners escape (and win) when their rearmost standing member gets `--escape` from where the rearmost started, before the catch.
+- A running side with people is beaten once its people are down; its animals don't count.
+
+The tool prints how often the chasers won, the runners escaped, the runners beat the chasers, and the median time to the catch. Each fighter's
+`encumbrance` in the result shows how much its load slowed it.
+
 ## Bench
 
 `bench` takes every SQUAD_TEMPLATE a TOWN lists as `residents` (guards) or `roaming squads` (patrols), leaving out traders and templates with
@@ -165,14 +181,16 @@ Each result's `log` lists, in game seconds from the first order:
 | `hit` | `fighter` (victim), `by` (attacker; -1 for someone outside the fight), `weapon`, `source` (`melee`/`projectile`), `part`, `damage` and `absorbed` (cut, blunt, pierce), `onDowned` |
 | `down`, `up`, `dead` | `fighter` |
 | `severed`, `crushed` | `fighter`, `part` |
+| `caught` | `fighter` (the chaser who caught the caravan) |
 
-`fighters` maps each index to side, name, character, race and starting weapon; `sides` gives each side's standing, alive and damage dealt.
+`fighters` maps each index to side, name, character, race, starting weapon, `encumbrance` (1: unburdened) and `animal`; `sides` gives each side's standing, alive and damage dealt.
 
 ## Request and result
 
 SquadArena reads `Kenshi/mods/SquadArena/arena/inbox/<id>.json` (oldest name first, deleted when taken) and writes
 `arena/results/<id>.json`. A request is `{ id, at: [x, z], timeoutSeconds, seed, sides: [ { name, members } x2 ] }` with members as in squad
-files but ids only. A result is `{ id, winner (0, 1, -1 draw), outcome (decided, timeout, refused), error, seconds, sides, fighters, log }`.
+files but ids only. A request may add `chase: { runner, gap, escape, catchRange }` ([Chases](#chases)). A result is
+`{ id, winner (0, 1, -1 draw), outcome (decided, timeout, escaped, refused), error, seconds, caughtSeconds, sides, fighters, log }`.
 
 ## The arena factions
 

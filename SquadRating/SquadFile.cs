@@ -71,6 +71,7 @@ sealed record SquadFile
 
         if ((m.Character is null) == (m.Template is null)) errors.Add($"member {line}: give either \"character\" or \"template\"");
         if (m.Count < 1) errors.Add($"member {line}: \"count\" must be at least 1");
+        if (m.Load is { Times: <= 0 }) errors.Add($"member {line}: a load's \"times\" must be above 0");
         foreach (string stat in m.Stats?.Keys ?? Enumerable.Empty<string>())
             if (!ArenaStats.TryParse(stat, out _)) errors.Add($"member {line}: no stat named '{stat}' (see docs/squad-rating.md \"Stats\")");
 
@@ -80,6 +81,7 @@ sealed record SquadFile
             Template = Id(m.Template, "template"),
             Race = Id(m.Race, "race"),
             Gear = m.Gear?.Select(ResolveGear).ToArray(),
+            Load = m.Load is { } load ? load with { Item = Id(load.Item, "item") ?? load.Item } : null,
         };
 
         GearItem ResolveGear(GearItem g) => g with { Item = Id(g.Item, "item") ?? g.Item, Maker = Id(g.Maker, "maker"), Model = Id(g.Model, "model") };

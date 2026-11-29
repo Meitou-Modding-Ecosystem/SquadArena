@@ -16,7 +16,8 @@ public sealed record FightResult
     public int Winner { get; init; } = -1;
 
     /// <summary>
-    /// "decided", "timeout", or "refused" (the request could not be fought; <see cref="Error"/> says why).
+    /// "decided", "timeout", "escaped" (a chase's runners got away before they were caught), or "refused" (the request could not be fought;
+    /// <see cref="Error"/> says why).
     /// </summary>
     public required string Outcome { get; init; }
 
@@ -29,6 +30,11 @@ public sealed record FightResult
     /// Game seconds from the first order to the end.
     /// </summary>
     public float Seconds { get; init; }
+
+    /// <summary>
+    /// A chase: game seconds from the first order to the catch; null when the runners were never caught, or for a plain fight.
+    /// </summary>
+    public float? CaughtSeconds { get; init; }
 
     /// <summary>
     /// Each side's fighters at the end.
@@ -65,7 +71,10 @@ public sealed record SideOutcome(string Name, int Fighters, int Standing, int Al
 /// <param name="Character">Its CHARACTER record.</param>
 /// <param name="Race">Its RACE record.</param>
 /// <param name="Weapon">The weapon it carries at the start (its name), or null when unarmed.</param>
-public sealed record FighterInfo(int Index, int Side, string Name, string Character, string? Race, string? Weapon);
+/// <param name="Encumbrance">Its encumbrance factor at the start (1: unburdened; it multiplies run speed).</param>
+/// <param name="Animal">Whether it is an animal (in a chase, a caravan is beaten once its people are down, whatever its animals do).</param>
+public sealed record FighterInfo(int Index, int Side, string Name, string Character, string? Race, string? Weapon, float Encumbrance = 1,
+    bool Animal = false);
 
 /// <summary>
 /// One line of the fight log. <see cref="Kind"/> is <c>hit</c>, <c>down</c> (knocked out), <c>up</c> (back on its feet), <c>dead</c>,
