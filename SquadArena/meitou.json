@@ -1,6 +1,6 @@
 {
   "id": "squad.arena",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "apiVersion": 2,
   "gameVersion": ">=0.24.3",
   "assemblies": [

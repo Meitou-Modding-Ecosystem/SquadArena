@@ -21,6 +21,7 @@ static class Commands
           capture --save <save> --squad <name> [--out <file>]   write a squad file from one of your squads in a save
           rate <squad file>... [--fights 12]     fight each squad against the yardstick and rate it
           compare <squad A> <squad B> [--fights 10]   fight two squads head to head
+          chase <chasers> <runners> [--fights 10] [--gap 60] [--escape 300] [--catch 12]   the chasers try to catch and beat the runners
           bench [--filter <text>] [--fights 8] [--fresh]   rate every town guard and patrol template at squad size 1
           report [--csv <file>]                  the ratings from every fight run in this folder
           price <price sheet> [--fights 10] [--mixes 0] [--shard k/n] [--plan] [--table] [--csv <file>]   price each option of a point-buy sheet
@@ -42,6 +43,7 @@ static class Commands
             case "capture": Capture(line); break;
             case "rate": Rate(line); break;
             case "compare": Compare(line); break;
+            case "chase": Chase(line); break;
             case "bench": Bench(line); break;
             case "report": Report(line, null); break;
             case "price": Price(line); break;
@@ -136,6 +138,36 @@ static class Commands
 
         Console.WriteLine($"{a.Key.Name} scored {score:0.#} of {fights} against {b.Key.Name} (a draw counts half)");
         Report(line, [a.Key.Key, b.Key.Key]);
+    }
+
+    /// <summary>
+    /// <c>chase</c>: the first squad chases the second, the runners on side 1 and side 0 in turn; only the chases still missing under these rules
+    /// are run, so a stopped run carries on.
+    /// </summary>
+    static void Chase(CommandLine line)
+    {
+        var settings = Settings.Load(line);
+        var game = Lookup(settings);
+        var chasers = Contender(line.Word(0, "a chasing and a running squad file"), game);
+        var runners = Contender(line.Word(1, "a chasing and a running squad file"), game);
+        var rules = new ChaseRules { Gap = line.Int("gap", 60), Escape = line.Int("escape", 300), CatchRange = line.Int("catch", 12) };
+        string scenario = ChaseTally.ScenarioOf(rules);
+        var history = new FightHistory(settings.RunsDir);
+        int done = ChaseTally.Of(history.Chases(), scenario, chasers.Key.Key, runners.Key.Key).Fights;
+        int fights = line.Int("fights", 10);
+        Console.WriteLine($"Chase ({scenario}): {chasers.Key.Name} after {runners.Key.Name}, {Math.Max(0, fights - done)} to run");
+
+        if (done < fights)
+            Fight(line, settings, game, (runner, _) =>
+            {
+                for (int k = done; k < fights; k++)
+                {
+                    if (k % 2 == 0) runner.Fight(chasers, runners, rules with { Runner = 1 });
+                    else runner.Fight(runners, chasers, rules with { Runner = 0 });
+                }
+            });
+
+        Console.WriteLine(ChaseTally.Of(history.Chases(), scenario, chasers.Key.Key, runners.Key.Key));
     }
 
     /// <summary>

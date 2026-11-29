@@ -4,7 +4,7 @@ using System.Text.Json.Serialization;
 namespace SquadArena;
 
 /// <summary>
-/// One fight the arena is asked for (docs/squad-rating.md "Request and result"): two sides spawned 40 units apart at <see cref="At"/>, fought until
+/// One fight the arena is asked for (docs/squad-rating.md "Request and result"): two sides spawned 40 units apart (a chase: its gap) at <see cref="At"/>, fought until
 /// one side has nobody standing or <see cref="TimeoutSeconds"/> of game time pass. Every record is a string id: SquadRating resolves names first.
 /// </summary>
 public sealed record FightRequest
@@ -33,6 +33,11 @@ public sealed record FightRequest
     /// The two sides, side 0 south of <see cref="At"/>, side 1 north.
     /// </summary>
     public required SideRequest[] Sides { get; init; }
+
+    /// <summary>
+    /// Makes the fight a chase (docs/squad-rating.md "Chases"); null: a plain fight.
+    /// </summary>
+    public ChaseRules? Chase { get; init; }
 
     /// <summary>
     /// The JSON options of every arena file: camel case, nulls left out, indented.
@@ -100,6 +105,55 @@ public sealed record SideMember
     /// Stat values by <see cref="Meitou.Data.Gameplay.Bodies.StatsEnumerated"/> name, set after the spawn (the number the stats window shows).
     /// </summary>
     public Dictionary<string, float>? Stats { get; init; }
+
+    /// <summary>
+    /// Cargo put into the inventory after the kit, as much as weighs <see cref="CarryLoad.Times"/> its carrying capacity; null: none.
+    /// </summary>
+    public CarryLoad? Load { get; init; }
+}
+
+/// <summary>
+/// A member's cargo: as many of <see cref="Item"/> as weigh <see cref="Times"/> its carrying capacity.
+/// </summary>
+public sealed record CarryLoad
+{
+    /// <summary>
+    /// The item record (ITEM, WEAPON, ARMOUR).
+    /// </summary>
+    public required string Item { get; init; }
+
+    /// <summary>
+    /// The load as a multiple of the capacity: 1 is the most it carries at full speed, 2 runs at about 0.47 of it.
+    /// </summary>
+    public float Times { get; init; } = 1;
+}
+
+/// <summary>
+/// A chase: side <see cref="Runner"/> starts <see cref="Gap"/> from the chasers and makes for a point <see cref="Escape"/> further on, its members
+/// keeping together at the pace of the slowest; the chasers go for the nearest runner. Once a chaser is within <see cref="CatchRange"/> of a runner
+/// the caravan is caught and both sides fight to the end.
+/// </summary>
+public sealed record ChaseRules
+{
+    /// <summary>
+    /// The side that runs (0 or 1).
+    /// </summary>
+    public int Runner { get; init; } = 1;
+
+    /// <summary>
+    /// How far apart the two fronts start.
+    /// </summary>
+    public float Gap { get; init; } = 60;
+
+    /// <summary>
+    /// How far the runners' rearmost member must get from where it started to escape.
+    /// </summary>
+    public float Escape { get; init; } = 300;
+
+    /// <summary>
+    /// How close a chaser must get to a runner to catch the caravan.
+    /// </summary>
+    public float CatchRange { get; init; } = 12;
 }
 
 /// <summary>

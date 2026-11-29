@@ -25,18 +25,20 @@ sealed class FightRunner(GameSession game, ArenaFolders arena, FightHistory hist
     (float X, float Z) _centre;
 
     /// <summary>
-    /// Fights <paramref name="a"/> (side 0) against <paramref name="b"/> (side 1) and files the result.
+    /// Fights <paramref name="a"/> (side 0) against <paramref name="b"/> (side 1), as a chase by <paramref name="chase"/> when given, and files the
+    /// result.
     /// </summary>
-    public FightRecord Fight(Contender a, Contender b)
+    public FightRecord Fight(Contender a, Contender b, ChaseRules? chase = null)
     {
         if (_count % settings.FightsPerLoad == 0) Load();
 
-        var request = Request(a, b, _count++);
+        var request = Request(a, b, _count++) with { Chase = chase };
         arena.Drop(request);
         var result = AwaitResult(request);
         if (result.Outcome == "refused") throw new UsageException($"the arena refused the fight: {result.Error}");
 
-        var record = new FightRecord(request.Id, [a.Key, b.Key], result.Winner, result.Outcome, result.Seconds);
+        var record = new FightRecord(request.Id, [a.Key, b.Key], result.Winner, result.Outcome, result.Seconds, chase is null ? null : ChaseTally.ScenarioOf(chase),
+            chase?.Runner, result.CaughtSeconds);
         history.Add(record, result);
         Console.WriteLine($"  {a.Key.Name} vs {b.Key.Name}: {Describe(result)}");
         return record;
@@ -90,7 +92,11 @@ sealed class FightRunner(GameSession game, ArenaFolders arena, FightHistory hist
     /// <summary>
     /// A result in a few words.
     /// </summary>
-    static string Describe(FightResult result) => result.Winner < 0
-        ? $"draw ({result.Outcome}, {result.Seconds:0} s)"
-        : $"{result.Sides[result.Winner].Name} won with {result.Sides[result.Winner].Standing} standing ({result.Seconds:0} s)";
+    static string Describe(FightResult result) => result switch
+    {
+        { Winner: < 0 } => $"draw ({result.Outcome}, {result.Seconds:0} s)",
+        { Outcome: "escaped" } => $"{result.Sides[result.Winner].Name} escaped ({result.Seconds:0} s)",
+        _ => $"{result.Sides[result.Winner].Name} won with {result.Sides[result.Winner].Standing} standing ({result.Seconds:0} s)"
+            + (result.CaughtSeconds is { } caught ? $", caught at {caught:0} s" : ""),
+    };
 }

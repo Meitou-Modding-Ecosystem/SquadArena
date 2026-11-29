@@ -75,6 +75,12 @@ sealed class FightLog(IReadOnlyList<CharacterId> fighters, long startTick, float
     }
 
     /// <summary>
+    /// Records a chase's catch: <paramref name="catcher"/> got within range of the runners.
+    /// </summary>
+    public void Caught(World world, CharacterId catcher) =>
+        _events.Add(new FightEvent { T = Seconds(world), Kind = "caught", Fighter = IndexOf(catcher) });
+
+    /// <summary>
     /// Compares every fighter's medical state with the last look and records what changed.
     /// </summary>
     public void Watch(World world)

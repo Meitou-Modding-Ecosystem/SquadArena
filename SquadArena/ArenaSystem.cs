@@ -81,8 +81,18 @@ sealed class ArenaSystem(PopulationSystem population, CombatSystem combat, int[]
         }
 
         var sides = spawner.Spawn(world, request! with { Id = id }, plan.Sides, factions);
-        _fight = new ArenaFight(request! with { Id = id }, sides, world.Tick);
+        var loaded = Loaded(plan.Sides, sides);
+        _fight = new ArenaFight(request! with { Id = id }, sides, world.Tick, new CargoLoader(population.Data), loaded);
     }
+
+    /// <summary>
+    /// The spawned members that carry a load, with it.
+    /// </summary>
+    static List<(CharacterId Id, CarryLoad Load)> Loaded(List<SideMember>[] plan, List<CharacterId>[] spawned) =>
+        [.. Enumerable.Range(0, 2)
+            .SelectMany(side => plan[side].Zip(spawned[side]))
+            .Where(pair => pair.First.Load is not null)
+            .Select(pair => (pair.Second, pair.First.Load!))];
 
     /// <summary>
     /// Writes a result, logging a failure instead of throwing from the tick.
