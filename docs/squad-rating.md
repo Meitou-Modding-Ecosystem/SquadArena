@@ -88,7 +88,9 @@ quality) and every stat. Backpacks, prosthetic limbs and grid items are left out
 
 ## The yardstick
 
-A squad's rating is the count of Dust Bandits (`"yardstick"` in settings) it beats half the time. `rate` runs a staircase: up after a win,
+A squad's rating is the count of Dust Bandits (`"yardstick"` in settings) it beats half the time. The yardstick can also be a squad file
+(`"yardstick": "heavy-guard.json"`): its members are one unit, and n of the yardstick are n copies of every member, so a squad can be measured
+in, say, heavily armoured guards. Keep each yardstick's fights in a runs folder of their own: counts of different yardsticks share keys. `rate` runs a staircase: up after a win,
 down after a loss, steps shrinking from ×1.6 to ×1.15, so fights gather where they say the most. The fit is Bradley–Terry: side A beats side B
 with chance σ(s_A − s_B), a squad's strength s is fitted, n Dust Bandits have s = β·ln n, and the rating is exp(s/β). Every fight in the folder
 counts, `compare` fights too, so squads that never met are still comparable. A draw counts half. The range shown is 90%.
@@ -203,4 +205,4 @@ population, relation -100 to each other. `write-mod` writes it; it holds no game
 found as the game finds it), `save`
 (`squad-arena`), `headless`, `controlDir`, `arenaDir`, `runsDir` (`squad-rating-runs`), `fightsPerLoad` (8), `spotDistance` (250),
 `timeoutSeconds` (300), `loadMinutes` (3: how long a load of the arena save may take), `fightWaitMinutes` (real minutes to wait for a result; default twice the fight's game time at speed 5 plus a minute), `gameArgs` (extra
-arguments for the game the tool starts), `yardstick` (`Dust Bandit`).
+arguments for the game the tool starts), `yardstick` (`Dust Bandit`; a character or a squad file).
