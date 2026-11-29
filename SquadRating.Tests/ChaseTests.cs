@@ -32,6 +32,14 @@ public sealed class ChaseTests
     }
 
     [Fact]
+    public void Cargo_goes_in_stacks_no_larger_than_a_cell_holds()
+    {
+        Assert.Equal([30, 30, 10], CargoLoader.Stacks(70, 30));
+        Assert.Equal([1, 1], CargoLoader.Stacks(2, 1));
+        Assert.Empty(CargoLoader.Stacks(0, 30));
+    }
+
+    [Fact]
     public void A_chase_with_a_bad_rule_is_refused()
     {
         Assert.Null(FightSpawner.ChaseError(null));

@@ -169,7 +169,8 @@ sealed class ArenaFight
 
         string? weapon = FightLog.WeaponOf(world, id, CombatHitSource.Melee) is { } w and not "unarmed" ? w : null;
         float encumbrance = MathF.Round(cold.Fighter?.EncumbranceFactor ?? 1, 3);
-        return new FighterInfo(index, side, cold.Name, cold.RecordId, cold.Race?.StringId, weapon, encumbrance, cold.Animal is not null);
+        float carried = MathF.Round(cold.Inventory?.ContentWeight(skipDeath: true) ?? 0, 1);
+        return new FighterInfo(index, side, cold.Name, cold.RecordId, cold.Race?.StringId, weapon, encumbrance, cold.Animal is not null, carried);
     }
 
     #region Orders
@@ -260,6 +261,7 @@ sealed class ArenaFight
             Outcome = outcome,
             Seconds = MathF.Round(seconds, 2),
             CaughtSeconds = _chase?.CaughtSeconds is { } caught ? MathF.Round(caught, 2) : null,
+            RunnersGot = _chase is { } chase ? MathF.Round(chase.Progress, 1) : null,
             Sides = [Outcome(world, 0, standing[0].Count), Outcome(world, 1, standing[1].Count)],
             Fighters = _fighters,
             Log = [.. _log.Events],

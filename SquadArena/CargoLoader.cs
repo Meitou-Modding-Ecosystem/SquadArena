@@ -7,7 +7,8 @@ namespace SquadArena;
 
 /// <summary>
 /// Puts each member's <see cref="SideMember.Load"/> into its inventory (docs/squad-rating.md "Chases"): a first pass from the item's record weight
-/// once the kit is on, then one correction from the weight that pass actually added (a worn bag can weigh its contents at a fraction).
+/// once the kit is on, then one correction from the weight that pass actually added (a worn bag can weigh its contents at a fraction). Each pass
+/// gives full stacks, one cell's worth at a time: one stack larger than a cell holds would not fit anywhere.
 /// </summary>
 sealed class CargoLoader(PopulationData data)
 {
@@ -51,7 +52,7 @@ sealed class CargoLoader(PopulationData data)
         float unit = data.Items.Create(load.Item)?.UnitWeight ?? 0;
         int units = UnitsFor(target, weight, unit);
         _first[id] = (weight, units);
-        Give(world, id, load.Item, units);
+        Give(world, id, load.Item, units, CellOf(world, id, load.Item));
     }
 
     /// <summary>
@@ -62,7 +63,7 @@ sealed class CargoLoader(PopulationData data)
         if (!_first.TryGetValue(id, out var first) || first.Given <= 0) return;
 
         float unit = (weight - first.Before) / first.Given;
-        Give(world, id, load.Item, UnitsFor(target, weight, unit));
+        Give(world, id, load.Item, UnitsFor(target, weight, unit), CellOf(world, id, load.Item));
     }
 
     /// <summary>
@@ -86,10 +87,30 @@ sealed class CargoLoader(PopulationData data)
     }
 
     /// <summary>
-    /// Queues <paramref name="units"/> of the item into the member's inventory for the next tick.
+    /// How many units of the item one cell of the member's worn bag holds (its inventory's when it wears none); at least 1.
     /// </summary>
-    static void Give(World world, CharacterId id, string item, int units)
+    int CellOf(World world, CharacterId id, string item)
     {
-        if (units > 0) world.Defer(new DebugGiveItem(id, item, units) { Tick = world.Tick + 1 });
+        if (!world.Characters.TryResolveNext(id, out int slot) || world.Characters.Cold(slot)?.Inventory is not { } inventory) return 1;
+        if (data.Items.Create(item) is not { } unit) return 1;
+
+        var into = inventory.Backpack?.Contents ?? inventory;
+        return Math.Max(1, into.LimitOf(unit));
+    }
+
+    /// <summary>
+    /// Queues <paramref name="units"/> of the item into the member's inventory for the next tick, in stacks of at most <paramref name="cell"/>.
+    /// </summary>
+    static void Give(World world, CharacterId id, string item, int units, int cell)
+    {
+        foreach (int stack in Stacks(units, cell)) world.Defer(new DebugGiveItem(id, item, stack) { Tick = world.Tick + 1 });
+    }
+
+    /// <summary>
+    /// <paramref name="units"/> split into stacks of at most <paramref name="cell"/>.
+    /// </summary>
+    public static IEnumerable<int> Stacks(int units, int cell)
+    {
+        for (int left = units; left > 0; left -= cell) yield return Math.Min(left, cell);
     }
 }
