@@ -83,7 +83,8 @@ sealed record Settings
     public string[] GameArgs { get; init; } = [];
 
     /// <summary>
-    /// The yardstick character: the one squads are measured in.
+    /// The yardstick squads are measured in: a character, or a squad file (<c>.json</c>) whose members together are one unit, so that n of the
+    /// yardstick are n copies of every member.
     /// </summary>
     public string Yardstick { get; init; } = "Dust Bandit";
 

@@ -7,7 +7,7 @@ namespace SquadRating;
 /// up after a win and down after a loss, in steps that shrink from ×1.6 to ×1.15, so the fights gather round the count the squad beats half the
 /// time, where each fight says the most. The squad takes side 0 and side 1 in turn. The fit (<see cref="RatingModel"/>) then uses every fight.
 /// </summary>
-sealed class Ladder(FightRunner runner, string yardstickId, string yardstickName)
+sealed class Ladder(FightRunner runner, SideMember[] yardstickUnit, string yardstickName)
 {
     /// <summary>
     /// The most yardstick characters in one fight.
@@ -40,10 +40,15 @@ sealed class Ladder(FightRunner runner, string yardstickId, string yardstickName
     }
 
     /// <summary>
-    /// <paramref name="n"/> yardstick characters as a side.
+    /// <paramref name="n"/> yardstick units as a side: every member of the unit <paramref name="n"/> times over.
     /// </summary>
     public Contender Yardstick(int n) => new(new SideKey(SideKey.YardstickPrefix + n, $"{n} x {yardstickName}"),
-        new SideRequest { Name = $"{n} x {yardstickName}", Members = [new SideMember { Character = yardstickId, Count = n }] });
+        new SideRequest { Name = $"{n} x {yardstickName}", Members = UnitTimes(yardstickUnit, n) });
+
+    /// <summary>
+    /// The members of <paramref name="unit"/> with every count times <paramref name="n"/>.
+    /// </summary>
+    public static SideMember[] UnitTimes(SideMember[] unit, int n) => [.. unit.Select(m => m with { Count = m.Count * n })];
 
     /// <summary>
     /// Where a squad's staircase starts: its listed fighters (a template line counts 3).

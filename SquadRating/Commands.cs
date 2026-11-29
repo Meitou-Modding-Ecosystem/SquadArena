@@ -390,12 +390,18 @@ static class Commands
     }
 
     /// <summary>
-    /// The yardstick character's id and name.
+    /// The yardstick's members (one unit) and name: a squad file's resolved members, or one of the named character.
     /// </summary>
-    static (string Id, string Name) YardstickOf(Settings settings, GameLookup game)
+    static (SideMember[] Unit, string Name) YardstickOf(Settings settings, GameLookup game)
     {
+        if (settings.Yardstick.EndsWith(".json", StringComparison.OrdinalIgnoreCase))
+        {
+            var side = Resolve(settings.Yardstick, game);
+            return (side.Members, side.Name);
+        }
+
         var (id, error) = game.Resolve(settings.Yardstick, "character");
-        return id is null ? throw new UsageException($"the yardstick: {error}") : (id, game.Db.Find(id)!.Name);
+        return id is null ? throw new UsageException($"the yardstick: {error}") : ([new SideMember { Character = id }], game.Db.Find(id)!.Name);
     }
 
     /// <summary>
