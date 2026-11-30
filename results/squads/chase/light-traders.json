@@ -1,0 +1,47 @@
+{
+  "name": "Light traders",
+  "members": [
+    {
+      "name": "trader",
+      "character": "Dust Bandit",
+      "race": "Greenlander",
+      "count": 4,
+      "gear": [
+        {
+          "item": "Wakizashi",
+          "maker": "Edgewalkers",
+          "model": "Edge Type 1",
+          "level": 30
+        },
+        {
+          "item": "Rag Shirt",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 40,
+        "toughness": 40,
+        "dexterity": 40,
+        "melee attack": 40,
+        "melee defence": 40,
+        "dodge": 40,
+        "athletics": 40,
+        "katanas": 40,
+        "sabres": 40,
+        "hackers": 40,
+        "heavy weapons": 40,
+        "blunt": 40,
+        "polearms": 40
+      }
+    },
+    {
+      "name": "pack garru",
+      "character": "3999-gamedata.base",
+      "count": 2,
+      "load": {
+        "item": "Iron Plates",
+        "times": 1.5
+      }
+    }
+  ]
+}

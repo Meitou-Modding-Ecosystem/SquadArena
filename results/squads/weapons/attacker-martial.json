@@ -1,0 +1,32 @@
+{
+  "name": "2 x Martial artist",
+  "members": [
+    {
+      "character": "Dust Bandit",
+      "race": "Greenlander",
+      "count": 2,
+      "gear": [
+        {
+          "item": "Rag Shirt",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 50,
+        "toughness": 50,
+        "dexterity": 50,
+        "melee attack": 50,
+        "melee defence": 50,
+        "dodge": 50,
+        "athletics": 50,
+        "katanas": 50,
+        "sabres": 50,
+        "hackers": 50,
+        "heavy weapons": 50,
+        "blunt": 50,
+        "polearms": 50,
+        "martial arts": 50
+      }
+    }
+  ]
+}

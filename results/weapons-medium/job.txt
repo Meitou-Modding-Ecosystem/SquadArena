@@ -1,0 +1,2 @@
+yardstick weapons/target-medium.json
+rate weapons/attacker-katana.json weapons/attacker-sabre.json weapons/attacker-hacker.json weapons/attacker-heavy.json weapons/attacker-blunt.json weapons/attacker-polearm.json weapons/attacker-martial.json --fights 10

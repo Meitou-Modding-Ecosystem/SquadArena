@@ -1,0 +1,31 @@
+{
+  "name": "Medium target",
+  "members": [
+    {
+      "character": "Dust Bandit",
+      "race": "Greenlander",
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "Edgewalkers",
+          "model": "Edge Type 1",
+          "level": 30
+        },
+        {
+          "item": "Chainmail",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 40,
+        "toughness": 40,
+        "dexterity": 40,
+        "melee attack": 40,
+        "melee defence": 40,
+        "dodge": 40,
+        "athletics": 40,
+        "katanas": 40
+      }
+    }
+  ]
+}
