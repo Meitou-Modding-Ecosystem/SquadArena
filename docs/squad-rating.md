@@ -91,7 +91,8 @@ quality) and every stat. Backpacks, prosthetic limbs and grid items are left out
 A squad's rating is the count of Dust Bandits (`"yardstick"` in settings) it beats half the time. The yardstick can also be a squad file
 (`"yardstick": "heavy-guard.json"`): its members are one unit, and n of the yardstick are n copies of every member, so a squad can be measured
 in, say, heavily armoured guards. Keep each yardstick's fights in a runs folder of their own: counts of different yardsticks share keys. `rate` runs a staircase: up after a win,
-down after a loss, steps shrinking from ×1.6 to ×1.15, so fights gather where they say the most. The fit is Bradley–Terry: side A beats side B
+down after a loss, ×1.6 a step until the first loss and then steps shrinking to ×1.15, so fights gather where they say the most. A squad
+that already has fights in the folder starts one step above the most Dust Bandits it has beaten, so rating it again carries on climbing. The fit is Bradley–Terry: side A beats side B
 with chance σ(s_A − s_B), a squad's strength s is fitted, n Dust Bandits have s = β·ln n, and the rating is exp(s/β). Every fight in the folder
 counts, `compare` fights too, so squads that never met are still comparable. A draw counts half. The range shown is 90%.
 
