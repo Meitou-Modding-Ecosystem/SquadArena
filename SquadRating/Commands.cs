@@ -108,12 +108,13 @@ static class Commands
         var squads = line.Words.Select(path => Contender(path, game)).ToList();
         if (squads.Count == 0) throw new UsageException("rate needs a squad file");
 
+        var history = new FightHistory(settings.RunsDir).All();
         Fight(line, settings, game, (runner, ladder) =>
         {
             foreach (var squad in squads)
             {
                 Console.WriteLine($"Rating {squad.Key.Name}");
-                ladder.Climb(squad, line.Int("fights", 12), Ladder.StartOf(squad.Side));
+                ladder.Climb(squad, line.Int("fights", 12), Ladder.StartOf(squad.Side, squad.Key.Key, history));
             }
         });
         Report(line, [.. squads.Select(s => s.Key.Key)]);
