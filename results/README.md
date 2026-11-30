@@ -5,3 +5,8 @@ Fight runs kept as evidence for balance decisions. Each folder holds the `fights
 | Folder | Sheet | Fights | Reproduce |
 | --- | --- | --- | --- |
 | `melee-basics` | [examples/melee-basics.price.json](../examples/melee-basics.price.json) | 1,240 (40 per fighter, Meitou 0.24.0, cloud) | copy `fights.jsonl` into a folder's `squad-rating-runs/`, then `SquadRating price <sheet> --fights 40 --table --csv prices.csv` |
+| `weapons-<target>` | `job.txt` (squads in `squads/weapons`) | 70 per target: 2 fighters of each weapon class, all skills 50, rated against 1 target unit (Meitou 0.24.3, cloud) | `SquadRating rate <attackers> --fights 10` with the `yardstick` setting set to the target squad file |
+| `groups-a`, `groups-b` | `job.txt` (squads in `squads/groups`) | rate ladders of recruit (30), veteran (50) and elite (70) groups, then head-to-head `compare` of 10 fights | the `job.txt` lines, Dust Bandit yardstick |
+| `chase` | `squads/chase` | 40 chases: light bandits after heavy traders, heavy bandits after light traders, traders with 2 loaded Pack Beasts | `SquadRating chase <chasers> <runners> --fights 20 --gap 200` |
+
+`squads/` holds every squad file these runs used. `job.txt` is the list of commands one cloud worker ran; a `yardstick <file>` line sets the yardstick for the lines after it.

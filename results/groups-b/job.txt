@@ -1,0 +1,3 @@
+rate groups/1-veteran.json groups/2-veteran.json groups/3-veteran.json groups/1-elite.json groups/2-elite.json --fights 12
+compare groups/3-recruit.json groups/2-veteran.json --fights 10
+compare groups/2-veteran.json groups/1-elite.json --fights 10

@@ -1,0 +1,3 @@
+rate groups/1-recruit.json groups/2-recruit.json groups/3-recruit.json groups/4-recruit.json groups/6-recruit.json --fights 12
+compare groups/2-recruit.json groups/1-veteran.json --fights 10
+compare groups/4-recruit.json groups/1-elite.json --fights 10
