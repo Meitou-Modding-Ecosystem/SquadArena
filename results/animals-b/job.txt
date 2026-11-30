@@ -1,0 +1,2 @@
+rate squads/animals/garru.json squads/animals/goat.json squads/animals/gorillo.json squads/animals/iron-spider.json squads/animals/landbat.json squads/animals/leviathan.json squads/animals/mountain-dog.json squads/animals/pack-beast.json  --fights 10
+rate squads/animals/garru.json squads/animals/gorillo.json squads/animals/iron-spider.json squads/animals/leviathan.json squads/animals/mountain-dog.json --fights 10

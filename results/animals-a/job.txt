@@ -1,0 +1,2 @@
+rate squads/animals/beak-thing.json squads/animals/black-gorillo.json squads/animals/blood-spider.json squads/animals/bonedog.json squads/animals/boneyard-wolf.json squads/animals/cleanser.json squads/animals/crab.json squads/animals/crimper.json  --fights 10
+rate squads/animals/beak-thing.json squads/animals/black-gorillo.json squads/animals/boneyard-wolf.json squads/animals/cleanser.json squads/animals/crab.json squads/animals/crimper.json --fights 10

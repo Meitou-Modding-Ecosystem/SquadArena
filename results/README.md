@@ -8,5 +8,7 @@ Fight runs kept as evidence for balance decisions. Each folder holds the `fights
 | `weapons-<target>` | `job.txt` (squads in `squads/weapons`) | 70 per target: 2 fighters of each weapon class, all skills 50, rated against 1 target unit (Meitou 0.24.3, cloud) | `SquadRating rate <attackers> --fights 10` with the `yardstick` setting set to the target squad file |
 | `groups-a`, `groups-b` | `job.txt` (squads in `squads/groups`) | rate ladders of recruit (30), veteran (50) and elite (70) groups, then head-to-head `compare` of 10 fights | the `job.txt` lines, Dust Bandit yardstick |
 | `chase` | `squads/chase` | 40 chases: light bandits after heavy traders, heavy bandits after light traders, traders with 2 loaded Pack Beasts | `SquadRating chase <chasers> <runners> --fights 20 --gap 200` |
+| `vanilla-factions-*`, `vanilla-animals-*`, `vanilla-neighbours-*` | `job.txt` (squads in `squads/factions`, `squads/animals`) | faction patrols and single animals rated in Dust Bandits, 8 neighbour compares of 20 fights; base game data only (`mods.cfg` = SquadArena.mod) | the `job.txt` lines; summary in [point-values.md](point-values.md) |
+| `factions-*`, `animals-*`, `neighbours-*` | same | the same runs on the test mod list | the `job.txt` lines |
 
 `squads/` holds every squad file these runs used. `job.txt` is the list of commands one cloud worker ran; a `yardstick <file>` line sets the yardstick for the lines after it.

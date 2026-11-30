@@ -1,0 +1,2 @@
+rate squads/factions/krals-chosen.json squads/factions/mercenaries.json squads/factions/reavers.json squads/factions/shek.json squads/factions/slavers.json  --fights 12
+rate squads/factions/shek.json --fights 10
