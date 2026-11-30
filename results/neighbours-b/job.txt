@@ -1,0 +1,4 @@
+compare squads/factions/shek.json squads/factions/fogmen.json --fights 20
+compare squads/factions/united-cities.json squads/factions/anti-slavers.json --fights 20
+compare squads/factions/united-cities.json squads/factions/western-hive.json --fights 20
+compare squads/factions/slavers.json squads/factions/anti-slavers.json --fights 20

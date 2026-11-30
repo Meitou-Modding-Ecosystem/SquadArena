@@ -1,0 +1,13 @@
+name,key,rating,low90,high90,fights,score
+"Leviathan",squad:Leviathan#e3fee6faca,172.00,28.45,1039.90,12,12
+"Security Spider",squad:Security Spider#64c451a2b8,30.15,9.39,96.85,12,10
+"Iron Spider",squad:Iron Spider#a1af59251f,15.58,5.85,41.48,12,9
+"Wild Bull",squad:Wild Bull#7df36f61a0,8.76,4.01,19.12,12,9
+"Mountain Dog",squad:Mountain Dog#1e8e9c2dbb,7.56,3.64,15.70,12,9
+"Landbat",squad:Landbat#abeae4a12c,7.55,3.63,15.70,12,9
+"Skin Spider",squad:Skin Spider#2a95a45f9c,6.18,3.13,12.19,12,9
+"Skimmer",squad:Skimmer#7e3e65328b,6.17,3.06,12.44,12,8
+"Swamp Raptor",squad:Swamp Raptor#67d12e3a33,3.38,1.94,5.89,12,7
+"Pack Beast",squad:Pack Beast#c0405be3f5,3.29,1.90,5.69,12,7
+"Swamp Turtle",squad:Swamp Turtle#d8fe777dc4,2.50,1.51,4.14,12,7.5
+"River Raptor",squad:River Raptor#c200dc5ae4,1.87,1.19,2.94,12,7

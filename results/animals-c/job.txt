@@ -1,0 +1,2 @@
+rate squads/animals/paracer.json squads/animals/river-raptor.json squads/animals/security-spider.json squads/animals/skimmer.json squads/animals/skin-spider.json squads/animals/swamp-raptor.json squads/animals/swamp-turtle.json squads/animals/wild-bull.json  --fights 10
+rate squads/animals/paracer.json squads/animals/security-spider.json squads/animals/skimmer.json squads/animals/skin-spider.json squads/animals/swamp-raptor.json squads/animals/swamp-turtle.json squads/animals/wild-bull.json --fights 10
