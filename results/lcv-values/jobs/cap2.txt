@@ -1,0 +1,5 @@
+yardstick lcv/armour/medium-50.json
+rate lcv/race/skeleton-50.json --fights 16
+rate lcv/race/soldierbot-50.json --fights 16
+rate lcv/weapon/g4-edge1-50.json --fights 16
+rate lcv/weapon/g5-meitou-50.json --fights 16

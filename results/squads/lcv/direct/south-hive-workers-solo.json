@@ -1,0 +1,8 @@
+{
+  "name": "LCV template south-hive-workers-solo",
+  "members": [
+    {
+      "template": "62785-rebirth.mod"
+    }
+  ]
+}

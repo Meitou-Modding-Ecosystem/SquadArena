@@ -1,0 +1,6 @@
+rate lcv/direct/error-police-library-hidden.json --fights 24
+rate lcv/direct/reaver-residents-camp.json --fights 24
+rate lcv/armour/light-30.json --fights 24
+rate lcv/race/cannibal-50.json --fights 24
+rate lcv/weapon/g1-rusted-junk-30.json --fights 24
+rate lcv/weapon/g5-meitou-50.json --fights 24

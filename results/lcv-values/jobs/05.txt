@@ -1,0 +1,6 @@
+rate lcv/direct/drifters.json --fights 24
+rate lcv/direct/manhunter-barracks.json --fights 24
+rate lcv/armour/heavy-50.json --fights 24
+rate lcv/armour/none-50.json --fights 24
+rate lcv/race/soldierbot-50.json --fights 24
+rate lcv/weapon/g4-edge1-70.json --fights 24

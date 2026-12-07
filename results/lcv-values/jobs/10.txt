@@ -1,0 +1,5 @@
+rate lcv/direct/hive-workers.json --fights 24
+rate lcv/direct/south-hive-workers-solo.json --fights 24
+rate lcv/armour/medium-30.json --fights 24
+rate lcv/race/hive-soldier-50.json --fights 24
+rate lcv/weapon/g2-refitted-30.json --fights 24

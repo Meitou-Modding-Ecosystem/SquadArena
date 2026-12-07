@@ -1,0 +1,42 @@
+{
+  "name": "LCV armour light s70 x2",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "race": "17-gamedata.quack",
+      "count": 2,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "1057-gamedata.base",
+          "model": "1060-gamedata.base",
+          "level": 40
+        },
+        {
+          "item": "1169-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "1394-gamedata.base",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 70,
+        "toughness": 70,
+        "dexterity": 70,
+        "melee attack": 70,
+        "melee defence": 70,
+        "dodge": 70,
+        "athletics": 70,
+        "katanas": 70,
+        "sabres": 70,
+        "hackers": 70,
+        "heavy weapons": 70,
+        "blunt": 70,
+        "polearms": 70,
+        "martial arts": 70
+      }
+    }
+  ]
+}

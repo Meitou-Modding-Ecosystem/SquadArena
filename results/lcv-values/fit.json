@@ -1,0 +1,277 @@
+{
+ "fights": 1843,
+ "beta": 5.158112047214406,
+ "params": {
+  "logbeta": [
+   1.6405706302194134,
+   0.05875227801513895
+  ],
+  "k": [
+   1.3258121837994699,
+   0.009162301528228623
+  ],
+  "T30": [
+   1.1039246033333467,
+   0.03421243384515556
+  ],
+  "T50": [
+   1.9363279153891182,
+   0.020541612530807093
+  ],
+  "T70": [
+   2.6141488072253423,
+   0.03730190333880908
+  ],
+  "g1": [
+   -0.4362717773765335,
+   0.05906426511427251
+  ],
+  "g2": [
+   -0.3198254426555896,
+   0.05802469244435785
+  ],
+  "g4": [
+   0.295602433722477,
+   0.06120010214374499
+  ],
+  "g5": [
+   0.497570342736216,
+   0.06462205980782788
+  ],
+  "none": [
+   -0.3936115977288501,
+   0.05368637153133392
+  ],
+  "light": [
+   -0.2696076580032117,
+   0.05442395964718123
+  ],
+  "heavy": [
+   -0.41742301393257236,
+   0.05520410384494434
+  ],
+  "r:cannibal": [
+   -0.05346072721972998,
+   0.09352560099199381
+  ],
+  "r:fogman": [
+   -0.5931286827233643,
+   0.09476011939923572
+  ],
+  "r:hive-prince": [
+   -0.1110311078919177,
+   0.09660169668468063
+  ],
+  "r:hive-soldier": [
+   0.06659849568424939,
+   0.09896359322978307
+  ],
+  "r:hive-worker": [
+   -0.203672625538311,
+   0.10509622671934499
+  ],
+  "r:scorchlander": [
+   -0.06793273078703196,
+   0.09159214730218423
+  ],
+  "r:shek": [
+   0.17083540967475686,
+   0.11393108690021428
+  ],
+  "r:skeleton": [
+   1.1744826678291034,
+   0.12385733600854752
+  ],
+  "r:soldierbot": [
+   0.9760880200008708,
+   0.11325505993852115
+  ],
+  "r:south-hive-soldier": [
+   0.2226945281568004,
+   0.11080264432952112
+  ],
+  "t:Anti-Slavers: base attack weak": [
+   7.529938288250558,
+   0.12412027364053786
+  ],
+  "t:Cannibals: Cannibal raid 1": [
+   2.9604392298641904,
+   0.0963150650458037
+  ],
+  "t:Dust Bandits: Dust Bandit squad": [
+   2.559755686367352,
+   0.09554795658998462
+  ],
+  "t:Flotsam Ninjas: flotsam patrol": [
+   3.429295378998249,
+   0.09504749541658171
+  ],
+  "t:Holy Nation: Holy Army Patrol": [
+   3.984149357989543,
+   0.09604228684215053
+  ],
+  "t:LCV template barracks-uc": [
+   5.442753742362301,
+   0.11226886514250826
+  ],
+  "t:LCV template cannibal-home-guards": [
+   2.948520503640623,
+   0.09064370913139179
+  ],
+  "t:LCV template cannibal-scrawny": [
+   2.6542893282874265,
+   0.09540748092981027
+  ],
+  "t:LCV template crab-infestation": [
+   5.86607812673663,
+   0.11213047506775815
+  ],
+  "t:LCV template drifters": [
+   3.7410726037940734,
+   0.0957875460059062
+  ],
+  "t:LCV template empire-gate-guard": [
+   5.4944158097373945,
+   0.11875935095970121
+  ],
+  "t:LCV template error-police-library-hidden": [
+   4.108239619504602,
+   0.10214411802131561
+  ],
+  "t:LCV template fogmen": [
+   2.3814323825287964,
+   0.091921284515323
+  ],
+  "t:LCV template gurgler-town-squad": [
+   2.2080964006695982,
+   0.08749344229592161
+  ],
+  "t:LCV template hive-workers": [
+   3.1114133174504883,
+   0.07510310144102564
+  ],
+  "t:LCV template holy-gate-guards": [
+   3.834838169947906,
+   0.09486925759656781
+  ],
+  "t:LCV template holy-guards": [
+   4.981610307797638,
+   0.124702417984375
+  ],
+  "t:LCV template krals-chosen": [
+   4.02701371801554,
+   0.0987467453978246
+  ],
+  "t:LCV template library-canyon-spiders": [
+   2.8858496460323515,
+   0.09619846177728958
+  ],
+  "t:LCV template manhunter-barracks": [
+   2.832535528178011,
+   0.09456490296407848
+  ],
+  "t:LCV template police-station-tower": [
+   5.134941385761769,
+   0.11206037886593846
+  ],
+  "t:LCV template reaver-residents-camp": [
+   3.2126457776512654,
+   0.0983874777411142
+  ],
+  "t:LCV template skin-house": [
+   4.202267094329248,
+   0.10437050084103874
+  ],
+  "t:LCV template south-hive-workers-guards": [
+   2.840402971980619,
+   0.10324896837225746
+  ],
+  "t:LCV template south-hive-workers-solo": [
+   3.0943857093892433,
+   0.09237035048258162
+  ],
+  "t:LCV template swamp-gate-guards": [
+   5.728756176846944,
+   0.11114221399157143
+  ],
+  "t:LCV template thieves-guild": [
+   3.7730679789772648,
+   0.09389492056813882
+  ],
+  "t:LCV template work-camp-gate-guard": [
+   2.6010355847643507,
+   0.0922277892409207
+  ],
+  "t:Mercenary patrol": [
+   3.064059714165662,
+   0.09437282438624144
+  ],
+  "t:Reavers: reaver patrol": [
+   3.487886432479174,
+   0.09718151740179004
+  ],
+  "t:Shek Kingdom: Shek Patrol": [
+   5.106085505872278,
+   0.11691022949229112
+  ],
+  "t:Slave Traders: slaver town guard patrol": [
+   3.4764405423974876,
+   0.07140088490971687
+  ],
+  "t:Southern Hive: south hive patrol": [
+   4.511720565016263,
+   0.17882816276899294
+  ],
+  "t:Swamp Ninjas: genins": [
+   3.2113547768018784,
+   0.0943066331264555
+  ],
+  "t:United Cities: Empire army": [
+   4.385146502088402,
+   0.16455946899968993
+  ],
+  "t:Western Hive: hive soldiers campaign": [
+   4.511720511788248,
+   0.17882816276899294
+  ]
+ },
+ "heads": {
+  "LCV template barracks-uc": 20.475,
+  "LCV template holy-gate-guards": 9.0,
+  "LCV template swamp-gate-guards": 7.0,
+  "LCV template cannibal-home-guards": 11.833333333333334,
+  "LCV template holy-guards": 13.0,
+  "LCV template thieves-guild": 9.5,
+  "LCV template cannibal-scrawny": 23.166666666666668,
+  "LCV template krals-chosen": 6.833333333333333,
+  "LCV template work-camp-gate-guard": 5.0,
+  "LCV template crab-infestation": 12.4,
+  "LCV template library-canyon-spiders": 10.416666666666666,
+  "LCV template drifters": 5.083333333333333,
+  "LCV template manhunter-barracks": 10.875,
+  "LCV template empire-gate-guard": 7.9,
+  "LCV template police-station-tower": 13.1,
+  "LCV template error-police-library-hidden": 12.416666666666666,
+  "LCV template reaver-residents-camp": 5.75,
+  "LCV template fogmen": 13.625,
+  "LCV template skin-house": 9.791666666666666,
+  "LCV template gurgler-town-squad": 5.666666666666667,
+  "LCV template south-hive-workers-guards": 5.5,
+  "LCV template hive-workers": 13.297297297297296,
+  "LCV template south-hive-workers-solo": 11.041666666666666,
+  "Anti-Slavers: base attack weak": 10.0,
+  "Shek Kingdom: Shek Patrol": 7.875,
+  "Southern Hive: south hive patrol": 9.0,
+  "Western Hive: hive soldiers campaign": 9.0,
+  "United Cities: Empire army": 12.375,
+  "Cannibals: Cannibal raid 1": 13.083333333333334,
+  "Dust Bandits: Dust Bandit squad": 10.666666666666666,
+  "Flotsam Ninjas: flotsam patrol": 7.125,
+  "Holy Nation: Holy Army Patrol": 14.166666666666666,
+  "Mercenary patrol": 6.0,
+  "Reavers: reaver patrol": 7.208333333333333,
+  "Slave Traders: slaver town guard patrol": 14.0,
+  "Swamp Ninjas: genins": 9.25
+ },
+ "nll": 790.8995836006911
+}
