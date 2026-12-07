@@ -25,11 +25,14 @@ for n in names:
     m=pat.match(n)
     if m:
         kind,val,t,sz=m.group(1),m.group(2),int(m.group(3)),int(m.group(4))
+        bare=val.endswith(' no armour'); val=val.removesuffix(' no armour')  # weapon rung without armour (stats 10/20)
         meta[n]=dict(T=t,size=sz,grade=GR.get(val,'g3') if kind=='weapon' else 'g3',
-                     armour=val if kind=='armour' else 'medium',race=val if kind=='race' else 'greenlander')
+                     armour=val if kind=='armour' else 'none' if bare else 'medium',race=val if kind=='race' else 'greenlander')
     else: meta[n]=dict(template=True)
 # parameters
-P=['logbeta','k','T30','T50','T70','g1','g2','g4','g5','none','light','heavy']
+P=['logbeta','k','T10','T20','T30','T50','T70','g1','g2','g4','g5','none','light','heavy']
+# Stats 10/20 squads get their own gear factors (gear counts for less at low skill): lo:none, lo:light, lo:g1
+P+=['lo:none','lo:light','lo:g1']
 races=sorted({m['race'] for m in meta.values() if 'race' in m and m['race']!='greenlander'})
 P+=['r:'+r for r in races]
 templ=[n for n in names if meta[n].get('template')]
@@ -57,8 +60,9 @@ def side_row(s):
     m=meta[s['name']]
     if m.get('template'): r[idx['t:'+s['name']]]=1; return r,c
     r[idx['k']]=math.log(m['size']); r[idx['T%d'%m['T']]]=1
-    if m['grade']!='g3': r[idx[m['grade']]]=1
-    if m['armour']!='medium': r[idx[m['armour']]]=1
+    lo='lo:' if m['T']<=20 else ''
+    if m['grade']!='g3': r[idx[lo+m['grade']]]=1
+    if m['armour']!='medium': r[idx[lo+m['armour']]]=1
     if m['race']!='greenlander': r[idx['r:'+m['race']]]=1
     return r,c
 D=[];Cc=[];Y=[]
@@ -70,7 +74,7 @@ def nll(x):
     b=math.exp(x[0]); z=np.clip(b*(D@x+Cc),-30,30)
     lp=-np.logaddexp(0,-z); lq=-np.logaddexp(0,z)
     return float(-(Y*lp+(1-Y)*lq).sum()+0.01*np.sum(x[2:]**2))
-x0=np.zeros(len(P)); x0[0]=math.log(1.3); x0[1]=1; x0[idx['T30']]=0.6; x0[idx['T50']]=1.6; x0[idx['T70']]=2.4
+x0=np.zeros(len(P)); x0[0]=math.log(1.3); x0[1]=1; x0[idx['T10']]=-0.6; x0[idx['T20']]=0; x0[idx['T30']]=0.6; x0[idx['T50']]=1.6; x0[idx['T70']]=2.4
 for n in templ: x0[idx['t:'+n]]=2.5
 res=minimize(nll,x0,method='L-BFGS-B',options={'maxiter':5000})
 x=res.x

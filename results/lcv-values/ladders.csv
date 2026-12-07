@@ -34,3 +34,11 @@ LCV weapon Refitted Blade s70 x2,21.7,24,17
 LCV weapon Rusted Junk s30 x5,20.3,24,13
 LCV weapon Rusted Junk s50 x5,39.9,24,15
 LCV weapon Rusted Junk s70 x2,16.6,24,14.5
+LCV armour medium s10 x5,9.2,24,14
+LCV armour none s10 x5,7.4,24,11
+LCV armour light s10 x5,7.2,24,12
+LCV weapon Rusted Junk no armour s10 x5,5.9,24,12
+LCV armour medium s20 x5,13.9,24,14
+LCV armour light s20 x5,12.0,24,13
+LCV armour none s20 x5,10.7,24,13
+LCV weapon Rusted Junk no armour s20 x5,9.1,24,12
