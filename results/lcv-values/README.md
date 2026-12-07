@@ -1,13 +1,17 @@
 # Squad values for Logistics Core
 
-Base game data, Meitou v0.26.3-nightly.20261206 (SquadArena 5078678), cloud, 2026-12-07. 1,843 fights, Dust Bandit yardstick (100 points = 1 Dust Bandit); squads that beat 60 Dust Bandits were rated again against 5 veterans (medium armour, Catun No.3 katana, stats 50) as the yardstick unit. One joint Bradley-Terry fit ([analysis/fit.py](analysis/fit.py), result [fit.json](fit.json)): a squad's rating is `size^k x tier x grade x armour x race`, every fight counts, ranges are 90%.
+Base game data, Meitou v0.26.3-nightly.20261206 (SquadArena 5078678), cloud, 2026-12-07. 2,035 fights, Dust Bandit yardstick (100 points = 1 Dust Bandit); squads that beat 60 Dust Bandits were rated again against 5 veterans (medium armour, Catun No.3 katana, stats 50) as the yardstick unit. One joint Bradley-Terry fit ([analysis/fit.py](analysis/fit.py), result [fit.json](fit.json)): a squad's rating is `size^k x tier x grade x armour x race`, every fight counts, ranges are 90%. Stats 10 and 20 squads have their own
+armour and grade factors (below).
 
 ## Ladders
 
-Baseline fighter: Dust Bandit body, Greenlander, every combat stat at the tier, Catun No.3 katana (level 40), medium armour (Chain Shirt, Mercenary Leather Armour, Cargopants [reinforced], quality 50). Each ladder changes one thing. 5-man squads at stats 30 and 50, 2-man at 70 (5 elites beat the 60-bandit ladder), and a 2-man stats 50 squad to measure size.
+Baseline fighter: Dust Bandit body, Greenlander, every combat stat at the tier, Catun No.3 katana (level 40), medium armour (Chain Shirt, Mercenary Leather Armour, Cargopants [reinforced], quality 50). Each ladder changes one thing. 5-man squads at stats 10, 20, 30 and 50, 2-man at 70 (5 elites beat the 60-bandit ladder), and a 2-man stats 50 squad to measure size.
 
-- **Size**: rating grows as size^1.33 (5 men are worth 3.4 x 2 men, not 2.5 x).
-- **Stats tier** (per head in a 5-man squad): 30: 510, 50: 1,171, 70: 2,307 points. 30 to 50 is x2.30, 50 to 70 x1.97.
+- **Size**: rating grows as size^1.30 (5 men are worth 3.3 x 2 men, not 2.5 x).
+- **Stats tier** (per head in a 5-man squad, 90% about x1.07 at 10, 20 and 70, x1.03 at 50): 10: 177, 20: 270, 30: 507, 50: 1,158,
+  70: 2,233 points. 10 to 20 is x1.53, 20 to 30 x1.88, 30 to 50 x2.28, 50 to 70 x1.93.
+- **Gear at stats 10 and 20** counts for less: no armour x0.82 (0.77-0.88), light x0.85 (0.77-0.94), Rusted Junk with no armour x0.82
+  (0.75-0.91) a Catun No.3 with no armour. The tables below are stats 30 to 70.
 
 | Weapon grade (katana) | Level | Factor | 90% |
 | --- | --- | --- | --- |
@@ -93,7 +97,7 @@ Each fight rolls the template once at full size; per head = rating x 100 / mean 
   estimate scores x1.59 on the 18 garrison types. Race is the one record field that helps every time; the weapon maker and the clothing lists
   describe what a character may wear, not what it wears, so they add little. Keep the stats estimate for unmeasured types, add the race factor.
 - **The ladders price kit exactly** where the kit is known: a dependent that defines its own squad type (`DefineSquadType`) with set stats
-  and gear can price it as tier x grade x armour x race, scaled by size^1.33 for its head count.
+  and gear can price it as tier x grade x armour x race, scaled by size^1.30 for its head count (at stats 10 and 20, with the low-stats gear factors).
 
 ## Findings worth a look
 
@@ -109,10 +113,10 @@ Each fight rolls the template once at full size; per head = rating x 100 / mean 
 
 | File | What |
 | --- | --- |
-| `fights.jsonl` | 1,603 fights against Dust Bandits (jobs `01`-`10`, `patrols`) |
+| `fights.jsonl` | 1,795 fights against Dust Bandits (jobs `01`-`10`, `patrols`, `low-a`, `low-b`) |
 | `fights-vets.jsonl` | 240 fights against the 5-veteran unit (`cap`, `cap2`, `cap3`): squads that beat 60 Dust Bandits |
 | `heads.json` | mean fighters per template roll |
-| `fit.json`, `templates.csv`, `ladders.csv` | the joint fit, the template values, each ladder squad rated on its own fights (squads at 60 are floors) |
+| `fit.json`, `templates.csv`, `ladders.csv` | the joint fit, the template values (from the 1,843-fight fit; the refit moves none by more than 9%), each ladder squad rated on its own fights (squads at 60 are floors) |
 | `jobs/` | the `job.sh` lines each cloud worker ran (`rate <squad> --fights 24`, 16 against the veterans) |
 | `analysis/` | `fit.py` (numpy, scipy), `templates.py` (the fit column; needs `KENSHI_PATH`) |
 
