@@ -1,0 +1,6 @@
+{
+  "name": "Vanilla Samurai Conscripts Benchmark x5",
+  "members": [
+    { "character": "54292-rebirth.mod", "count": 5, "name": "Samurai Conscript as the base game spawns it: record race, gear and stats" }
+  ]
+}
