@@ -1,0 +1,46 @@
+{
+  "name": "LCV weapon Edge Type 1 s50 x5",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "race": "17-gamedata.quack",
+      "count": 5,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "1070-gamedata.base",
+          "model": "1068-gamedata.base",
+          "level": 70
+        },
+        {
+          "item": "544-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "2283-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "1393-gamedata.base",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 50,
+        "toughness": 50,
+        "dexterity": 50,
+        "melee attack": 50,
+        "melee defence": 50,
+        "dodge": 50,
+        "athletics": 50,
+        "katanas": 50,
+        "sabres": 50,
+        "hackers": 50,
+        "heavy weapons": 50,
+        "blunt": 50,
+        "polearms": 50,
+        "martial arts": 50
+      }
+    }
+  ]
+}

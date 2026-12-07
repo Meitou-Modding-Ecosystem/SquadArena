@@ -1,0 +1,7 @@
+yardstick lcv/armour/medium-50.json
+rate lcv/direct/barracks-uc.json --fights 16
+rate lcv/direct/crab-infestation.json --fights 16
+rate lcv/direct/empire-gate-guard.json --fights 16
+rate lcv/direct/holy-guards.json --fights 16
+rate lcv/direct/police-station-tower.json --fights 16
+rate lcv/direct/swamp-gate-guards.json --fights 16
