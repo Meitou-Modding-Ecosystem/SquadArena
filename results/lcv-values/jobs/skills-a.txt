@@ -1,0 +1,3 @@
+rate lcv/skills/raiders.json --fights 24
+rate lcv/skills/raiders-dodge.json --fights 24
+rate lcv/skills/watch.json --fights 24

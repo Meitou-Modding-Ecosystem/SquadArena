@@ -1,15 +1,15 @@
 # Squad values for Logistics Core
 
-Base game data, Meitou v0.26.3-nightly.20261206 (SquadArena 5078678), cloud, 2026-12-07. 2,059 fights, Dust Bandit yardstick (100 points = 1 Dust Bandit); squads that beat 60 Dust Bandits were rated again against 5 veterans (medium armour, Catun No.3 katana, stats 50) as the yardstick unit. One joint Bradley-Terry fit ([analysis/fit.py](analysis/fit.py), result [fit.json](fit.json)): a squad's rating is `size^k x tier x grade x armour x race`, every fight counts, ranges are 90%. Stats 10 and 20 squads have their own
+Base game data, Meitou v0.26.3-nightly.20261206 (SquadArena 5078678), cloud, 2026-12-07 and 08. 2,203 fights, Dust Bandit yardstick (100 points = 1 Dust Bandit); squads that beat 60 Dust Bandits were rated again against 5 veterans (medium armour, Catun No.3 katana, stats 50) as the yardstick unit. One joint Bradley-Terry fit ([analysis/fit.py](analysis/fit.py), result [fit.json](fit.json)): a squad's rating is `size^k x tier x grade x armour x race`, every fight counts, ranges are 90%. Stats 10 and 20 squads have their own
 armour and grade factors (below).
 
 ## Ladders
 
 Baseline fighter: Dust Bandit body, Greenlander, every combat stat at the tier, Catun No.3 katana (level 40), medium armour (Chain Shirt, Mercenary Leather Armour, Cargopants [reinforced], quality 50). Each ladder changes one thing. 5-man squads at stats 10, 20, 30 and 50, 2-man at 70 (5 elites beat the 60-bandit ladder), and a 2-man stats 50 squad to measure size.
 
-- **Size**: rating grows as size^1.30 (5 men are worth 3.3 x 2 men, not 2.5 x).
-- **Stats tier** (per head in a 5-man squad, 90% about x1.07 at 10, 20 and 70, x1.03 at 50): 10: 177, 20: 270, 30: 507, 50: 1,158,
-  70: 2,227 points. 10 to 20 is x1.53, 20 to 30 x1.88, 30 to 50 x2.28, 50 to 70 x1.93.
+- **Size**: rating grows as size^1.28 (5 men are worth 3.2 x 2 men, not 2.5 x).
+- **Stats tier** (per head in a 5-man squad, 90% about x1.07 at 10, 20 and 70, x1.03 at 50): 10: 177, 20: 270, 30: 506, 50: 1,152,
+  70: 2,199 points. 10 to 20 is x1.53, 20 to 30 x1.87, 30 to 50 x2.28, 50 to 70 x1.91.
 - **Gear at stats 10 and 20** counts for less: no armour x0.82 (0.77-0.88), light x0.85 (0.77-0.94), Rusted Junk with no armour x0.82
   (0.75-0.91) a Catun No.3 with no armour. The tables below are stats 30 to 70.
 
@@ -93,6 +93,20 @@ Each fight rolls the template once at full size; per head = rating x 100 / mean 
 
 Rated as a free squad in the joint fit (24 fights; alone they give 17.8, 2.7-119.1). `Formula` is the Logistics Core plan's estimate.
 
+## Skill goods
+
+Logistics Core role squads (Greenlanders, every combat stat, athletics and strength at the role's level) with and without +20 in one skill:
+Flotsam Ninjas' instructors (+20 dodge on a node's raiders) and Skin Bandits' Dread (+20 melee attack on a node's defenders). City watch
+is vanilla Dust Bandits (`510-gamedata.base`, own gear) with stats set to 15. Free squads in the joint fit, 24 fights each.
+
+| Squad | Heads | Without (per head, 90%) | With +20 | Ratio |
+| --- | --- | --- | --- | --- |
+| City raiders, stats 11, light, Catun No.3; +20 dodge | 6 | 160 (140-182) | 168 (146-194) | x1.05 (0.87-1.28) |
+| City guard, stats 15, medium, Catun No.3; +20 melee attack | 8 | 220 (193-250) | 344 (302-393) | x1.57 (1.30-1.89) |
+| City watch, Dust Bandits, stats 15; +20 melee attack | 12 | 105 (93-120) | 189 (165-215) | x1.79 (1.49-2.15) |
+
++20 dodge at stats 11 makes no measurable difference; +20 melee attack at stats 15 is worth about the step from stats 15 to stats 25.
+
 ## What it means for Logistics Core
 
 - **Measured coverage**: these 36 templates are 55% of the base game's stocked people (4,569 of 8,260) and about half their points; before,
@@ -105,7 +119,7 @@ Rated as a free squad in the joint fit (24 fights; alone they give 17.8, 2.7-119
   estimate scores x1.59 on the 18 garrison types. Race is the one record field that helps every time; the weapon maker and the clothing lists
   describe what a character may wear, not what it wears, so they add little. Keep the stats estimate for unmeasured types, add the race factor.
 - **The ladders price kit exactly** where the kit is known: a dependent that defines its own squad type (`DefineSquadType`) with set stats
-  and gear can price it as tier x grade x armour x race, scaled by size^1.30 for its head count (at stats 10 and 20, with the low-stats gear factors).
+  and gear can price it as tier x grade x armour x race, scaled by size^1.28 for its head count (at stats 10 and 20, with the low-stats gear factors).
 
 ## Findings worth a look
 
@@ -121,7 +135,7 @@ Rated as a free squad in the joint fit (24 fights; alone they give 17.8, 2.7-119
 
 | File | What |
 | --- | --- |
-| `fights.jsonl` | 1,819 fights against Dust Bandits (jobs `01`-`10`, `patrols`, `low-a`, `low-b`, `conscripts`) |
+| `fights.jsonl` | 1,963 fights against Dust Bandits (jobs `01`-`10`, `patrols`, `low-a`, `low-b`, `conscripts`, `skills-a`, `skills-b`) |
 | `fights-vets.jsonl` | 240 fights against the 5-veteran unit (`cap`, `cap2`, `cap3`): squads that beat 60 Dust Bandits |
 | `heads.json` | mean fighters per template roll |
 | `fit.json`, `templates.csv`, `ladders.csv` | the joint fit, the template values (from the 1,843-fight fit; the refit moves none by more than 9%), each ladder squad rated on its own fights (squads at 60 are floors) |
