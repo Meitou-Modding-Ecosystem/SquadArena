@@ -1,0 +1,26 @@
+{
+  "name": "LCV city watch Dust Bandit s15 x12",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "count": 12,
+      "stats": {
+        "strength": 15,
+        "toughness": 15,
+        "dexterity": 15,
+        "melee attack": 15,
+        "melee defence": 15,
+        "dodge": 15,
+        "athletics": 15,
+        "katanas": 15,
+        "sabres": 15,
+        "hackers": 15,
+        "heavy weapons": 15,
+        "blunt": 15,
+        "polearms": 15,
+        "martial arts": 15
+      },
+      "name": "Dust Bandit as the base game spawns it (own gear), stats set to 15"
+    }
+  ]
+}
