@@ -2,7 +2,7 @@
   "id": "squad.arena",
   "version": "0.3.1",
   "apiVersion": 2,
-  "gameVersion": ">=0.27.0",
+  "gameVersion": ">=0.27.1",
   "assemblies": [
     "SquadArena.dll"
   ],
