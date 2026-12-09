@@ -1,0 +1,46 @@
+{
+  "name": "LCV city watch s15 standard medium x12",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "race": "17-gamedata.quack",
+      "count": 12,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "1057-gamedata.base",
+          "model": "1060-gamedata.base",
+          "level": 40
+        },
+        {
+          "item": "544-gamedata.base",
+          "quality": 40
+        },
+        {
+          "item": "2283-gamedata.base",
+          "quality": 40
+        },
+        {
+          "item": "1393-gamedata.base",
+          "quality": 40
+        }
+      ],
+      "stats": {
+        "strength": 15,
+        "toughness": 15,
+        "dexterity": 15,
+        "melee attack": 15,
+        "melee defence": 15,
+        "dodge": 15,
+        "athletics": 15,
+        "katanas": 15,
+        "sabres": 15,
+        "hackers": 15,
+        "heavy weapons": 15,
+        "blunt": 15,
+        "polearms": 15,
+        "martial arts": 15
+      }
+    }
+  ]
+}
