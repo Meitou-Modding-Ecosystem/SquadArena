@@ -1,0 +1,46 @@
+{
+  "name": "LCV city guard s15 shoddy medium mid-grade x8",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "race": "17-gamedata.quack",
+      "count": 8,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "917-gamedata.base",
+          "model": "918-gamedata.base",
+          "level": 15
+        },
+        {
+          "item": "544-gamedata.base",
+          "quality": 20
+        },
+        {
+          "item": "2283-gamedata.base",
+          "quality": 20
+        },
+        {
+          "item": "1393-gamedata.base",
+          "quality": 20
+        }
+      ],
+      "stats": {
+        "strength": 15,
+        "toughness": 15,
+        "dexterity": 15,
+        "melee attack": 15,
+        "melee defence": 15,
+        "dodge": 15,
+        "athletics": 15,
+        "katanas": 15,
+        "sabres": 15,
+        "hackers": 15,
+        "heavy weapons": 15,
+        "blunt": 15,
+        "polearms": 15,
+        "martial arts": 15
+      }
+    }
+  ]
+}

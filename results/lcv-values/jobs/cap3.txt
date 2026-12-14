@@ -1,0 +1,6 @@
+yardstick lcv/armour/medium-50.json
+rate factions/anti-slavers.json --fights 16
+rate factions/shek.json --fights 16
+rate factions/southern-hive.json --fights 16
+rate factions/western-hive.json --fights 16
+rate factions/united-cities.json --fights 16

@@ -1,0 +1,1 @@
+rate squads/animals/beak-thing.json squads/animals/black-gorillo.json squads/animals/blood-spider.json squads/animals/bonedog.json squads/animals/boneyard-wolf.json squads/animals/cage-beast.json squads/animals/cleanser.json squads/animals/crab.json squads/animals/crimper.json squads/animals/garru.json squads/animals/goat.json squads/animals/gorillo.json --fights 12

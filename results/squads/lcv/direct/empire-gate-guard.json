@@ -1,0 +1,8 @@
+{
+  "name": "LCV template empire-gate-guard",
+  "members": [
+    {
+      "template": "1196-gamedata.base"
+    }
+  ]
+}

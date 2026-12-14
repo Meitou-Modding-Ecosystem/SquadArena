@@ -27,9 +27,13 @@ sealed record SideKey(string Key, string Name)
 /// <param name="Id">The fight's id; its full result with the log is <c>&lt;runs&gt;/results/&lt;id&gt;.json</c>.</param>
 /// <param name="Sides">Side 0 and side 1.</param>
 /// <param name="Winner">0, 1, or -1 for a draw.</param>
-/// <param name="Outcome">"decided" or "timeout".</param>
+/// <param name="Outcome">"decided", "timeout" or (a chase) "escaped".</param>
 /// <param name="Seconds">Game seconds the fight took.</param>
-sealed record FightRecord(string Id, SideKey[] Sides, int Winner, string Outcome, float Seconds)
+/// <param name="Scenario">A chase's rules (<see cref="ChaseTally.ScenarioOf"/>), <paramref name="Runner"/> the side that ran; null for a plain fight, the only kind ratings are fitted from.</param>
+/// <param name="Runner">A chase's running side.</param>
+/// <param name="CaughtSeconds">A chase's catch, in game seconds; null when the runners were never caught.</param>
+sealed record FightRecord(string Id, SideKey[] Sides, int Winner, string Outcome, float Seconds, string? Scenario = null, int? Runner = null,
+    float? CaughtSeconds = null)
 {
     /// <summary>
     /// The score of side <paramref name="side"/>: 1 for a win, 0.5 for a draw, 0 for a loss.
@@ -53,13 +57,23 @@ sealed class FightHistory(string runsDir)
     public string ResultsDir => Path.Combine(runsDir, "results");
 
     /// <summary>
-    /// Every fight on the list, oldest first.
+    /// Every plain fight on the list, oldest first: what ratings are fitted from (a chase is no measure of strength).
     /// </summary>
-    public List<FightRecord> All() =>
+    public List<FightRecord> All() => [.. Everything().Where(f => f.Scenario is null)];
+
+    /// <summary>
+    /// Every chase on the list, oldest first.
+    /// </summary>
+    public List<FightRecord> Chases() => [.. Everything().Where(f => f.Scenario?.StartsWith("chase", StringComparison.Ordinal) == true)];
+
+    /// <summary>
+    /// Every line of the list, oldest first.
+    /// </summary>
+    IEnumerable<FightRecord> Everything() =>
         File.Exists(ListPath)
-            ? [.. File.ReadLines(ListPath)
+            ? File.ReadLines(ListPath)
                 .Where(l => l.Length > 0)
-                .Select(l => JsonSerializer.Deserialize<FightRecord>(l, FightRequest.Json)!)]
+                .Select(l => JsonSerializer.Deserialize<FightRecord>(l, FightRequest.Json)!)
             : [];
 
     /// <summary>

@@ -1,0 +1,3 @@
+rate lcv/skills/guard.json --fights 24
+rate lcv/skills/guard-attack.json --fights 24
+rate lcv/skills/watch-attack.json --fights 24

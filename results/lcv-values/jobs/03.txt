@@ -1,0 +1,6 @@
+rate lcv/direct/cannibal-scrawny.json --fights 24
+rate lcv/direct/krals-chosen.json --fights 24
+rate lcv/direct/work-camp-gate-guard.json --fights 24
+rate lcv/armour/medium-70.json --fights 24
+rate lcv/race/shek-50.json --fights 24
+rate lcv/weapon/g4-edge1-30.json --fights 24

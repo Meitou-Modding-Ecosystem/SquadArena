@@ -1,0 +1,6 @@
+rate lcv/direct/crab-infestation.json --fights 24
+rate lcv/direct/library-canyon-spiders.json --fights 24
+rate lcv/armour/heavy-30.json --fights 24
+rate lcv/armour/none-30.json --fights 24
+rate lcv/race/skeleton-50.json --fights 24
+rate lcv/weapon/g4-edge1-50.json --fights 24

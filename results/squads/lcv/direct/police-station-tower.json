@@ -1,0 +1,8 @@
+{
+  "name": "LCV template police-station-tower",
+  "members": [
+    {
+      "template": "1120-gamedata.base"
+    }
+  ]
+}

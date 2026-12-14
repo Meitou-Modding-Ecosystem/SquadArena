@@ -1,0 +1,46 @@
+{
+  "name": "LCV weapon Rusted Junk s70 x2",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "race": "17-gamedata.quack",
+      "count": 2,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "912-gamedata.base",
+          "model": "913-gamedata.base",
+          "level": 5
+        },
+        {
+          "item": "544-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "2283-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "1393-gamedata.base",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 70,
+        "toughness": 70,
+        "dexterity": 70,
+        "melee attack": 70,
+        "melee defence": 70,
+        "dodge": 70,
+        "athletics": 70,
+        "katanas": 70,
+        "sabres": 70,
+        "hackers": 70,
+        "heavy weapons": 70,
+        "blunt": 70,
+        "polearms": 70,
+        "martial arts": 70
+      }
+    }
+  ]
+}

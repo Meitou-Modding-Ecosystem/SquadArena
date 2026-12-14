@@ -1,0 +1,4 @@
+rate lcv/low/light-20.json --fights 24
+rate lcv/low/medium-20.json --fights 24
+rate lcv/low/none-20.json --fights 24
+rate lcv/low/none-rj-20.json --fights 24

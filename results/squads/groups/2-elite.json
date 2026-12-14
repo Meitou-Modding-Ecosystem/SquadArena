@@ -1,0 +1,37 @@
+{
+  "name": "2 elites",
+  "members": [
+    {
+      "character": "Dust Bandit",
+      "race": "Greenlander",
+      "count": 2,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "Edgewalkers",
+          "model": "Edge Type 1",
+          "level": 30
+        },
+        {
+          "item": "Rag Shirt",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 70,
+        "toughness": 70,
+        "dexterity": 70,
+        "melee attack": 70,
+        "melee defence": 70,
+        "dodge": 70,
+        "athletics": 70,
+        "katanas": 70,
+        "sabres": 70,
+        "hackers": 70,
+        "heavy weapons": 70,
+        "blunt": 70,
+        "polearms": 70
+      }
+    }
+  ]
+}

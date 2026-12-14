@@ -1,0 +1,6 @@
+rate lcv/direct/fogmen.json --fights 24
+rate lcv/direct/skin-house.json --fights 24
+rate lcv/armour/light-50.json --fights 24
+rate lcv/race/fogman-50.json --fights 24
+rate lcv/weapon/g1-rusted-junk-50.json --fights 24
+rate lcv/weapon/g5-meitou-70.json --fights 24

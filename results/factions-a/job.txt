@@ -1,0 +1,2 @@
+rate squads/factions/anti-slavers.json squads/factions/cannibals.json squads/factions/dust-bandits.json squads/factions/flotsam.json squads/factions/fogmen.json squads/factions/holy-nation.json  --fights 12
+rate squads/factions/anti-slavers.json squads/factions/holy-nation.json --fights 10

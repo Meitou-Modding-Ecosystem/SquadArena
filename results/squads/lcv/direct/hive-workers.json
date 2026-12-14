@@ -1,0 +1,8 @@
+{
+  "name": "LCV template hive-workers",
+  "members": [
+    {
+      "template": "42193-rebirth.mod"
+    }
+  ]
+}
