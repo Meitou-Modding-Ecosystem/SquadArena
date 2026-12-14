@@ -1,0 +1,1 @@
+rate lcv/bench/samurai-conscripts-5.json --fights 24

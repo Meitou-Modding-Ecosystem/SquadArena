@@ -1,0 +1,54 @@
+{
+  "name": "LCV armour heavy s30 x5",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "race": "17-gamedata.quack",
+      "count": 5,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "1057-gamedata.base",
+          "model": "1060-gamedata.base",
+          "level": 40
+        },
+        {
+          "item": "544-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "2122-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "2145-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "2150-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "549-gamedata.base",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 30,
+        "toughness": 30,
+        "dexterity": 30,
+        "melee attack": 30,
+        "melee defence": 30,
+        "dodge": 30,
+        "athletics": 30,
+        "katanas": 30,
+        "sabres": 30,
+        "hackers": 30,
+        "heavy weapons": 30,
+        "blunt": 30,
+        "polearms": 30,
+        "martial arts": 30
+      }
+    }
+  ]
+}

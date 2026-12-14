@@ -1,0 +1,6 @@
+rate lcv/direct/barracks-uc.json --fights 24
+rate lcv/direct/holy-gate-guards.json --fights 24
+rate lcv/direct/swamp-gate-guards.json --fights 24
+rate lcv/armour/medium-50-x2.json --fights 24
+rate lcv/race/hive-worker-50.json --fights 24
+rate lcv/weapon/g2-refitted-50.json --fights 24

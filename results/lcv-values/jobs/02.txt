@@ -1,0 +1,6 @@
+rate lcv/direct/cannibal-home-guards.json --fights 24
+rate lcv/direct/holy-guards.json --fights 24
+rate lcv/direct/thieves-guild.json --fights 24
+rate lcv/armour/medium-50.json --fights 24
+rate lcv/race/scorchlander-50.json --fights 24
+rate lcv/weapon/g2-refitted-70.json --fights 24

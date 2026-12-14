@@ -1,0 +1,46 @@
+{
+  "name": "LCV armour medium s10 x5",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "race": "17-gamedata.quack",
+      "count": 5,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "1057-gamedata.base",
+          "model": "1060-gamedata.base",
+          "level": 40
+        },
+        {
+          "item": "544-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "2283-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "1393-gamedata.base",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 10,
+        "toughness": 10,
+        "dexterity": 10,
+        "melee attack": 10,
+        "melee defence": 10,
+        "dodge": 10,
+        "athletics": 10,
+        "katanas": 10,
+        "sabres": 10,
+        "hackers": 10,
+        "heavy weapons": 10,
+        "blunt": 10,
+        "polearms": 10,
+        "martial arts": 10
+      }
+    }
+  ]
+}

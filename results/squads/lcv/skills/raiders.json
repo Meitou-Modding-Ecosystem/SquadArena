@@ -1,0 +1,42 @@
+{
+  "name": "LCV city raiders s11 light x6",
+  "members": [
+    {
+      "character": "510-gamedata.base",
+      "race": "17-gamedata.quack",
+      "count": 6,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "1057-gamedata.base",
+          "model": "1060-gamedata.base",
+          "level": 40
+        },
+        {
+          "item": "1169-gamedata.base",
+          "quality": 50
+        },
+        {
+          "item": "1394-gamedata.base",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 11,
+        "toughness": 11,
+        "dexterity": 11,
+        "melee attack": 11,
+        "melee defence": 11,
+        "dodge": 11,
+        "athletics": 11,
+        "katanas": 11,
+        "sabres": 11,
+        "hackers": 11,
+        "heavy weapons": 11,
+        "blunt": 11,
+        "polearms": 11,
+        "martial arts": 11
+      }
+    }
+  ]
+}

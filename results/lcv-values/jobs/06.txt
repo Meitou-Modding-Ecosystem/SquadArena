@@ -1,0 +1,6 @@
+rate lcv/direct/empire-gate-guard.json --fights 24
+rate lcv/direct/police-station-tower.json --fights 24
+rate lcv/armour/heavy-70.json --fights 24
+rate lcv/armour/none-70.json --fights 24
+rate lcv/race/south-hive-soldier-50.json --fights 24
+rate lcv/weapon/g5-meitou-30.json --fights 24

@@ -1,0 +1,1 @@
+rate squads/factions/reavers.json squads/factions/shek.json squads/factions/slavers.json squads/factions/southern-hive.json squads/factions/swamp-ninjas.json squads/factions/tech-hunters.json squads/factions/united-cities.json squads/factions/western-hive.json --fights 12

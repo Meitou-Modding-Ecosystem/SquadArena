@@ -1,0 +1,7 @@
+name,key,rating,low90,high90,fights,score
+"1 elite",squad:1 elite#1cf94c832f,33.36,7.36,151.10,22,19
+"2 elites",squad:2 elites#d37e371f7a,27.41,5.39,139.34,12,11
+"3 veterans",squad:3 veterans#978ce27abb,23.03,4.54,116.79,12,10
+"2 veterans",squad:2 veterans#9fea37e5a7,19.80,4.57,85.71,32,23
+"1 veteran",squad:1 veteran#632a63fe75,6.88,2.56,18.45,12,10
+"3 recruits",squad:3 recruits#dc9853f901,0.59,0.01,66.96,10,0

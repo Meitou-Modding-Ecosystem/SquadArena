@@ -19,6 +19,7 @@
 
   <ItemGroup>
     <None Include="meitou.json" CopyToOutputDirectory="PreserveNewest" />
+    <InternalsVisibleTo Include="SquadRating.Tests" />
   </ItemGroup>
 
 </Project>

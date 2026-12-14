@@ -1,0 +1,32 @@
+group,option,points,low90,high90,factor,fights
+"baseline","baseline",268.1,222.4,323.2,1.000,40
+"race","Shek",43.9,-17.0,104.8,1.164,40
+"race","Scorchlander",-7.2,-61.3,47.0,0.973,40
+"race","Hive Soldier Drone",21.7,-35.0,78.3,1.081,40
+"race","Skeleton",136.3,59.8,212.8,1.508,40
+"gear: weapon","Nodachi",61.9,-2.6,126.3,1.231,40
+"gear: weapon","Wakizashi",5.8,-49.8,61.3,1.021,40
+"gear: weapon","Desert Sabre",14.0,-42.9,70.9,1.052,40
+"gear: weapon","Fragment Axe",3.9,-51.7,59.4,1.014,40
+"gear: weapon","Falling Sun",-18.5,-71.5,34.5,0.931,40
+"gear: weapon","Heavy Jitte",-70.2,-122.0,-18.4,0.738,40
+"gear: weapon","Iron Club",-58.4,-109.3,-7.5,0.782,40
+"gear: weapon","Naginata",-1.5,-56.8,53.7,0.994,40
+"gear: weapon","Plank",-41.9,-95.4,11.6,0.844,40
+"gear: body","Leather Shirt",10.8,-45.3,67.0,1.040,40
+"gear: body","Chainmail",-24.6,-78.7,29.4,0.908,40
+"gear: body","Samurai Armour",-31.5,-84.3,21.2,0.882,40
+"gear: head","Samurai Helmet",-4.7,-59.8,50.3,0.982,40
+"gear: legs","Samurai Legplates",17.8,-38.6,74.2,1.066,40
+"weapon skills","weapon skills 10",-159.9,-212.0,-107.9,0.403,40
+"weapon skills","weapon skills 50",45.3,-16.1,106.6,1.169,40
+"weapon skills","weapon skills 70",8.0,-51.2,67.2,1.030,40
+"weapon skills","weapon skills 90",186.1,96.1,276.1,1.694,40
+"body stats","body stats 10",-52.0,-103.7,-0.3,0.806,40
+"body stats","body stats 50",103.3,33.1,173.4,1.385,40
+"body stats","body stats 70",159.9,75.5,244.3,1.596,40
+"body stats","body stats 90",375.5,226.9,524.0,2.400,40
+"dodge and athletics","dodge and athletics 10",9.1,-46.8,65.0,1.034,40
+"dodge and athletics","dodge and athletics 50",21.3,-36.0,78.6,1.079,40
+"dodge and athletics","dodge and athletics 70",69.3,4.9,133.7,1.259,40
+"dodge and athletics","dodge and athletics 90",30.9,-27.2,89.1,1.115,40

@@ -1,0 +1,1 @@
+rate lcv/defgear/watch-standard.json --fights 24

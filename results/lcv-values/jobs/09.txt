@@ -1,0 +1,5 @@
+rate lcv/direct/gurgler-town-squad.json --fights 24
+rate lcv/direct/south-hive-workers-guards.json --fights 24
+rate lcv/armour/light-70.json --fights 24
+rate lcv/race/hive-prince-50.json --fights 24
+rate lcv/weapon/g1-rusted-junk-70.json --fights 24

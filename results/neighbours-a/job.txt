@@ -1,0 +1,4 @@
+compare squads/factions/holy-nation.json squads/factions/shek.json --fights 20
+compare squads/factions/holy-nation.json squads/factions/flotsam.json --fights 20
+compare squads/factions/holy-nation.json squads/factions/united-cities.json --fights 20
+compare squads/factions/shek.json squads/factions/krals-chosen.json --fights 20

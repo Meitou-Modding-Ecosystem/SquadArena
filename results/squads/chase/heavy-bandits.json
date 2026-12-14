@@ -1,0 +1,46 @@
+{
+  "name": "Heavy bandits",
+  "members": [
+    {
+      "name": "bandit",
+      "character": "Dust Bandit",
+      "race": "Greenlander",
+      "count": 5,
+      "gear": [
+        {
+          "item": "Katana",
+          "maker": "Edgewalkers",
+          "model": "Edge Type 1",
+          "level": 30
+        },
+        {
+          "item": "Samurai Armour",
+          "quality": 50
+        },
+        {
+          "item": "Samurai Helmet",
+          "quality": 50
+        },
+        {
+          "item": "Samurai Legplates",
+          "quality": 50
+        }
+      ],
+      "stats": {
+        "strength": 40,
+        "toughness": 40,
+        "dexterity": 40,
+        "melee attack": 40,
+        "melee defence": 40,
+        "dodge": 40,
+        "athletics": 40,
+        "katanas": 40,
+        "sabres": 40,
+        "hackers": 40,
+        "heavy weapons": 40,
+        "blunt": 40,
+        "polearms": 40
+      }
+    }
+  ]
+}
