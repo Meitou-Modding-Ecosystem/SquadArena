@@ -41,7 +41,7 @@ sealed class GameSession : IDisposable
     }
 
     /// <summary>
-    /// Starts the game on the arena save with a fresh control folder and waits for the world.
+    /// Starts the game on the arena save with the control channel on <see cref="Settings.ControlPort"/> (0: a free port) and waits for the world.
     /// </summary>
     public static GameSession Start(Settings settings)
     {
@@ -49,10 +49,12 @@ sealed class GameSession : IDisposable
         string saveFolder = Settings.SaveFolder(settings.Save);
         if (!Directory.Exists(saveFolder)) throw new UsageException($"no save '{settings.Save}' in {Path.GetDirectoryName(saveFolder)}");
 
-        var channel = new ControlChannel(settings.ControlDir);
-        channel.Clear();
+        int port = settings.ControlPort > 0 ? settings.ControlPort : ControlChannel.FreePort();
+        var channel = new ControlChannel(port);
         var start = new ProcessStartInfo(exe) { WorkingDirectory = Path.GetDirectoryName(Path.GetFullPath(exe))!, UseShellExecute = false };
-        foreach (string a in new[] { "--control-dir", channel.Directory, "--load", saveFolder, settings.Headless ? "--headless" : "--windowed" })
+        string[] args = ["--control-port", port.ToString(System.Globalization.CultureInfo.InvariantCulture), "--load", saveFolder,
+            settings.Headless ? "--headless" : "--windowed"];
+        foreach (string a in args)
             start.ArgumentList.Add(a);
         foreach (string a in settings.GameArgs) start.ArgumentList.Add(a);
 
@@ -72,12 +74,14 @@ sealed class GameSession : IDisposable
     }
 
     /// <summary>
-    /// Attaches to a game already running with <c>--control-dir</c> on <paramref name="controlDir"/>.
+    /// Attaches to a game already running with <c>--control-port</c> <paramref name="port"/>.
     /// </summary>
-    public static GameSession Attach(Settings settings, string controlDir)
+    public static GameSession Attach(Settings settings, string port)
     {
-        var channel = new ControlChannel(controlDir);
-        if (!channel.Answers()) throw new UsageException($"no game answers on {channel.Directory}; start Meitou with --control-dir \"{channel.Directory}\"");
+        if (!int.TryParse(port, out int number) || number is < 1 or > 65535) throw new UsageException($"--attach takes the game's control port, not '{port}'");
+
+        var channel = new ControlChannel(number);
+        if (!channel.Answers()) throw new UsageException($"no game answers on port {number}; start Meitou with --control-port {number}");
         return new GameSession(channel, settings, null);
     }
 
@@ -141,11 +145,15 @@ sealed class GameSession : IDisposable
     }
 
     /// <summary>
-    /// Quits a game this tool started.
+    /// Quits a game this tool started and closes the connection.
     /// </summary>
     public void Dispose()
     {
-        if (_process is null || _process.HasExited) return;
+        if (_process is null || _process.HasExited)
+        {
+            Channel.Dispose();
+            return;
+        }
 
         try
         {
@@ -154,6 +162,8 @@ sealed class GameSession : IDisposable
         catch (ChannelException)
         {
         }
+
+        Channel.Dispose();
 
         // A game still loading may not take the quit; it is ours, so it is stopped rather than left running.
         if (!_process.WaitForExit(TimeSpan.FromSeconds(15))) _process.Kill();

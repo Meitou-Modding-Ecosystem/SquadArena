@@ -6,7 +6,7 @@ namespace SquadRating;
 
 /// <summary>
 /// The tool's commands (docs/squad-rating.md "Commands"). The ones that fight start the game on the arena save (or attach to one with
-/// <c>--attach &lt;control folder&gt;</c>), run their fights, quit the game they started and print the ratings of the squads they touched.
+/// <c>--attach &lt;control port&gt;</c>), run their fights, quit the game they started and print the ratings of the squads they touched.
 /// </summary>
 static class Commands
 {
@@ -27,7 +27,7 @@ static class Commands
           price <price sheet> [--fights 10] [--mixes 0] [--shard k/n] [--plan] [--table] [--csv <file>]   price each option of a point-buy sheet
           write-mod <file>                       write SquadArena.mod (the two arena factions)
 
-        Options for commands that fight: --game <MeitouClient exe> --save <arena save> --headless --attach <control folder>
+        Options for commands that fight: --game <MeitouClient exe> --save <arena save> --headless --attach <control port>
         Settings file: squad-rating.json in the working folder (docs/squad-rating.md "Settings").
         """;
 
@@ -204,7 +204,7 @@ static class Commands
     static void Fight(CommandLine line, Settings settings, GameLookup game, Action<FightRunner, Ladder> work)
     {
         var (yardstick, yardstickName) = YardstickOf(settings, game);
-        using var session = line.Flag("attach") is { } dir ? GameSession.Attach(settings, dir) : GameSession.Start(settings);
+        using var session = line.Flag("attach") is { } port ? GameSession.Attach(settings, port) : GameSession.Start(settings);
         var runner = new FightRunner(session, settings.Arena(), new FightHistory(settings.RunsDir), settings);
         work(runner, new Ladder(runner, yardstick, yardstickName));
     }

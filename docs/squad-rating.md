@@ -41,8 +41,8 @@ Run the tool from that folder as `dotnet run --project ..\SquadArena\SquadRating
 | `price <sheet> [--fights 10] [--mixes 0] [--shard k/n] [--plan] [--table] [--csv <file>]` | prices each option of a point-buy sheet ([Price lists](#price-lists)) |
 | `write-mod <file>` | writes `SquadArena.mod` |
 
-Fighting commands start Meitou on the arena save and quit it at the end. `--attach <folder>` uses a Meitou you started yourself with
-`--control-dir <folder>`; `--headless` starts it without a window; `--save <name>` picks another arena save.
+Fighting commands start Meitou on the arena save and quit it at the end. `--attach <port>` uses a Meitou you started yourself with
+`--control-port <port>`; `--headless` starts it without a window; `--save <name>` picks another arena save.
 
 ## Squad files
 
@@ -205,6 +205,6 @@ population, relation -100 to each other. `write-mod` writes it; it holds no game
 
 `squad-rating.json` (all optional; the flags `--game`, `--kenshi`, `--save`, `--headless`, `--arena`, `--runs` win): `gameExe`, `kenshiDir` (else
 found as the game finds it), `save`
-(`squad-arena`), `headless`, `controlDir`, `arenaDir`, `runsDir` (`squad-rating-runs`), `fightsPerLoad` (8), `spotDistance` (250),
+(`squad-arena`), `headless`, `controlPort` (0: a free port each start), `arenaDir`, `runsDir` (`squad-rating-runs`), `fightsPerLoad` (8), `spotDistance` (250),
 `timeoutSeconds` (300), `loadMinutes` (3: how long a load of the arena save may take), `fightWaitMinutes` (real minutes to wait for a result; default twice the fight's game time at speed 5 plus a minute), `gameArgs` (extra
 arguments for the game the tool starts), `yardstick` (`Dust Bandit`; a character or a squad file).

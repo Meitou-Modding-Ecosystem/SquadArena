@@ -1,19 +1,22 @@
 using System.Diagnostics;
+using System.Net;
+using System.Net.Sockets;
+using System.Text;
 using System.Text.Json;
 
 namespace SquadRating;
 
 /// <summary>
-/// A client of Meitou's agent control channel (engine docs/agent-playtest.md "The control channel"): one command line is written to
-/// <c>&lt;dir&gt;/cmd</c> through a temporary file and a rename, and the game's reply is the line of <c>&lt;dir&gt;/out</c> that starts with the
-/// command's id.
+/// A client of Meitou's agent control channel (engine docs/agent-playtest.md "The control channel"): a loopback TCP socket the game opens with
+/// <c>--control-port</c>. A command is the line <c>&lt;id&gt; &lt;console command&gt;</c>; its reply is the JSON line carrying the same id. Broadcast lines
+/// (<c>event</c>) and replies to other ids are skipped. The connection is opened on the first command and opened again after it drops.
 /// </summary>
-sealed class ControlChannel(string directory)
+sealed class ControlChannel(int port) : IDisposable
 {
     /// <summary>
-    /// The control folder (absolute).
+    /// The game's control port on 127.0.0.1.
     /// </summary>
-    public string Directory { get; } = Path.GetFullPath(directory);
+    public int Port { get; } = port;
 
     /// <summary>
     /// The last id used; ids only grow.
@@ -21,42 +24,46 @@ sealed class ControlChannel(string directory)
     long _lastId;
 
     /// <summary>
+    /// The open connection, or null before the first command and after a drop.
+    /// </summary>
+    TcpClient? _client;
+
+    /// <summary>
+    /// The connection's reader.
+    /// </summary>
+    StreamReader? _reader;
+
+    /// <summary>
+    /// A free port on 127.0.0.1 for a game about to start.
+    /// </summary>
+    public static int FreePort()
+    {
+        var listener = new TcpListener(IPAddress.Loopback, 0);
+        listener.Start();
+        int port = ((IPEndPoint)listener.LocalEndpoint).Port;
+        listener.Stop();
+        return port;
+    }
+
+    /// <summary>
     /// Sends a command and returns its reply's <c>data</c>; throws <see cref="ChannelException"/> for an error reply or no reply in time.
     /// </summary>
     public JsonElement Send(string command, TimeSpan timeout)
     {
         long id = NextId();
-        var deadline = Stopwatch.StartNew();
-        string temp = Path.Combine(Directory, $".t{id}");
-        File.WriteAllText(temp, $"{id} {command}\n");
-        Hand(temp, deadline, timeout);
-        return AwaitReply(id, command, deadline, timeout);
-    }
-
-    /// <summary>
-    /// Renames the command file to <c>cmd</c> once the game has taken the previous one. A command that timed out can still be waiting, and on a
-    /// slow machine the game may take it only just before the rename, so a rename that finds <c>cmd</c> there again waits once more.
-    /// </summary>
-    void Hand(string temp, Stopwatch elapsed, TimeSpan timeout)
-    {
-        string cmd = Path.Combine(Directory, "cmd");
-        while (true)
+        var elapsed = Stopwatch.StartNew();
+        try
         {
-            try
-            {
-                WaitWhileCommandPending(elapsed, timeout);
-                File.Move(temp, cmd);
-                return;
-            }
-            catch (IOException) when (File.Exists(cmd) && elapsed.Elapsed <= timeout)
-            {
-                Thread.Sleep(100);
-            }
-            catch (Exception e) when (e is ChannelException or IOException)
-            {
-                File.Delete(temp);
-                throw new ChannelException("the game did not take the previous command");
-            }
+            var stream = Connect(timeout);
+            byte[] bytes = Encoding.UTF8.GetBytes($"{id} {command}\n");
+            stream.Write(bytes);
+            return AwaitReply(id, command, elapsed, timeout);
+        }
+        catch (Exception e) when (e is IOException or SocketException or ObjectDisposedException or AggregateException)
+        {
+            // A refused connect or a dropped read comes out of a task's Wait as an AggregateException.
+            Drop();
+            throw new ChannelException($"'{command}': {(e as AggregateException)?.InnerException?.Message ?? e.Message}");
         }
     }
 
@@ -77,13 +84,43 @@ sealed class ControlChannel(string directory)
     }
 
     /// <summary>
-    /// Empties the folder's command and reply files, for a game about to start on it.
+    /// Closes the connection.
     /// </summary>
-    public void Clear()
+    public void Dispose() => Drop();
+
+    /// <summary>
+    /// The open connection's stream, connecting first when there is none.
+    /// </summary>
+    NetworkStream Connect(TimeSpan timeout)
     {
-        System.IO.Directory.CreateDirectory(Directory);
-        foreach (string name in new[] { "cmd", "out" })
-            if (File.Exists(Path.Combine(Directory, name))) File.Delete(Path.Combine(Directory, name));
+        if (_client is { Connected: true }) return _client.GetStream();
+
+        Drop();
+        var client = new TcpClient { NoDelay = true };
+        try
+        {
+            if (!client.ConnectAsync(IPAddress.Loopback, Port).Wait(timeout)) throw new ChannelException($"no game listens on port {Port}");
+        }
+        catch
+        {
+            client.Dispose();
+            throw;
+        }
+
+        _client = client;
+        _reader = new StreamReader(client.GetStream(), Encoding.UTF8);
+        return client.GetStream();
+    }
+
+    /// <summary>
+    /// Forgets the connection, so the next command opens a new one.
+    /// </summary>
+    void Drop()
+    {
+        _reader?.Dispose();
+        _client?.Dispose();
+        _reader = null;
+        _client = null;
     }
 
     /// <summary>
@@ -96,52 +133,53 @@ sealed class ControlChannel(string directory)
     }
 
     /// <summary>
-    /// Waits while the game has not yet taken the previous command (it deletes <c>cmd</c> once read).
-    /// </summary>
-    void WaitWhileCommandPending(Stopwatch elapsed, TimeSpan timeout)
-    {
-        while (File.Exists(Path.Combine(Directory, "cmd")))
-        {
-            if (elapsed.Elapsed > timeout) throw new ChannelException("the game did not take the previous command");
-            Thread.Sleep(100);
-        }
-    }
-
-    /// <summary>
-    /// Waits for the reply line of <paramref name="id"/> and returns its data.
+    /// Reads lines until the reply of <paramref name="id"/> and returns its data.
     /// </summary>
     JsonElement AwaitReply(long id, string command, Stopwatch elapsed, TimeSpan timeout)
     {
-        string prefix = $"{{\"id\":{id},";
-        string outPath = Path.Combine(Directory, "out");
-        while (elapsed.Elapsed <= timeout)
+        while (true)
         {
-            if (ReplyLine(outPath, prefix) is { } line) return Data(line, command);
-            Thread.Sleep(100);
+            var left = timeout - elapsed.Elapsed;
+            if (left <= TimeSpan.Zero) break;
+
+            var read = _reader!.ReadLineAsync();
+            if (!read.Wait(left))
+            {
+                // A reader with a read still pending can't be used again: the next command reconnects.
+                Drop();
+                break;
+            }
+
+            if (read.Result is not { } line) throw new IOException("the game closed the connection");
+            if (ReplyId(line) == id) return Data(line, command);
         }
 
         throw new ChannelException($"no reply to '{command}' within {timeout.TotalSeconds:0} s");
     }
 
     /// <summary>
-    /// The reply line with the prefix, or null while there is none.
+    /// A reply line's numeric id, or null for a broadcast, another kind of id or a line that is not JSON.
     /// </summary>
-    static string? ReplyLine(string outPath, string prefix)
+    internal static long? ReplyId(string line)
     {
-        if (!File.Exists(outPath)) return null;
+        try
+        {
+            using var doc = JsonDocument.Parse(line);
+            var root = doc.RootElement;
+            if (root.ValueKind != JsonValueKind.Object || !root.TryGetProperty("id", out var id)) return null;
 
-        using var stream = new FileStream(outPath, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
-        using var reader = new StreamReader(stream);
-        while (reader.ReadLine() is { } line)
-            if (line.StartsWith(prefix, StringComparison.Ordinal)) return line;
-
-        return null;
+            return id.ValueKind == JsonValueKind.Number && id.TryGetInt64(out long n) ? n : null;
+        }
+        catch (JsonException)
+        {
+            return null;
+        }
     }
 
     /// <summary>
     /// A reply's data; throws for an error reply.
     /// </summary>
-    static JsonElement Data(string line, string command)
+    internal static JsonElement Data(string line, string command)
     {
         using var doc = JsonDocument.Parse(line);
         var root = doc.RootElement;
