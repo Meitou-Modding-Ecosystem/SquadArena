@@ -36,9 +36,9 @@ sealed record Settings
     public bool Headless { get; init; }
 
     /// <summary>
-    /// The control folder the started game listens on.
+    /// The control port the started game listens on (127.0.0.1); 0 picks a free one for each start.
     /// </summary>
-    public string ControlDir { get; init; } = Path.Combine(Path.GetTempPath(), "squad-rating-control");
+    public int ControlPort { get; init; }
 
     /// <summary>
     /// The arena's exchange folder; null: <c>&lt;Kenshi&gt;/mods/SquadArena/arena</c>.
