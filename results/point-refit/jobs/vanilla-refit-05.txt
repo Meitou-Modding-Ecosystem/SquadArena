@@ -1,0 +1,5 @@
+rate refit/squads/cls-blunt-30.json --fights 24
+rate refit/squads/race-hive_soldier-20.json --fights 24
+rate refit/squads/mix-70-9x15.json --fights 24
+rate lcv/armour/medium-30.json --fights 24
+rate lcv/low/none-10.json --fights 24

@@ -1,0 +1,91 @@
+{
+ "name": "RF hold-09",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17946-stick_people.mod",
+   "count": 4,
+   "gear": [
+    {
+     "item": "52308-rebirth.mod",
+     "maker": "912-gamedata.base",
+     "model": "913-gamedata.base",
+     "level": 5
+    },
+    {
+     "item": "1169-gamedata.base",
+     "quality": 80
+    },
+    {
+     "item": "1394-gamedata.base",
+     "quality": 80
+    }
+   ],
+   "stats": {
+    "strength": 55,
+    "toughness": 55,
+    "dexterity": 55,
+    "melee attack": 55,
+    "melee defence": 55,
+    "dodge": 55,
+    "athletics": 55,
+    "katanas": 55,
+    "sabres": 55,
+    "hackers": 55,
+    "heavy weapons": 55,
+    "blunt": 55,
+    "polearms": 55,
+    "martial arts": 55
+   }
+  },
+  {
+   "character": "510-gamedata.base",
+   "race": "2603-gamedata.base",
+   "count": 8,
+   "gear": [
+    {
+     "item": "52308-rebirth.mod",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "2122-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "2145-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "2150-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "549-gamedata.base",
+     "quality": 20
+    }
+   ],
+   "stats": {
+    "strength": 34,
+    "toughness": 34,
+    "dexterity": 34,
+    "melee attack": 34,
+    "melee defence": 34,
+    "dodge": 34,
+    "athletics": 34,
+    "katanas": 34,
+    "sabres": 34,
+    "hackers": 34,
+    "heavy weapons": 34,
+    "blunt": 34,
+    "polearms": 34,
+    "martial arts": 34
+   }
+  }
+ ]
+}

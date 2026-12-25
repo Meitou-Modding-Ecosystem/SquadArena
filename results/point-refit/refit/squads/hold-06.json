@@ -1,0 +1,46 @@
+{
+ "name": "RF hold-06",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "2603-gamedata.base",
+   "count": 4,
+   "gear": [
+    {
+     "item": "Long Cleaver",
+     "maker": "917-gamedata.base",
+     "model": "926-gamedata.base",
+     "level": 25
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2283-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1393-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 34,
+    "toughness": 34,
+    "dexterity": 34,
+    "melee attack": 34,
+    "melee defence": 34,
+    "dodge": 34,
+    "athletics": 34,
+    "katanas": 34,
+    "sabres": 34,
+    "hackers": 34,
+    "heavy weapons": 34,
+    "blunt": 34,
+    "polearms": 34,
+    "martial arts": 34
+   }
+  }
+ ]
+}

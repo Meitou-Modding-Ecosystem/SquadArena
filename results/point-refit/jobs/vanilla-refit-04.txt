@@ -1,0 +1,5 @@
+rate refit/squads/cls-heavy-30.json --fights 24
+rate refit/squads/race-shek-20.json --fights 24
+rate refit/squads/mix-2x50-6x10.json --fights 24
+rate lcv/armour/light-70.json --fights 24
+rate lcv/low/medium-20.json --fights 24

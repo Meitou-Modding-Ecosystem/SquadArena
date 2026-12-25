@@ -1,0 +1,6 @@
+rate val/squads/s50-x3.json --fights 24
+rate val/squads/naginata-30.json --fights 24
+rate lcv/armour/none-30.json --fights 24
+rate lcv/direct/drifters.json --fights 24
+compare val/squads/hacker-30.json val/squads/sabre-30.json --fights 20
+compare val/squads/elite-mix.json lcv/weapon/g5-meitou-30.json --fights 20

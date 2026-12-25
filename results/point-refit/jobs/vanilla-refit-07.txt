@@ -1,0 +1,5 @@
+rate refit/squads/cls-sabre-20.json --fights 24
+rate refit/squads/race-scorchlander-20.json --fights 24
+rate refit/squads/hold-03.json --fights 24
+rate lcv/armour/medium-70.json --fights 24
+rate lcv/low/none-rj-10.json --fights 24

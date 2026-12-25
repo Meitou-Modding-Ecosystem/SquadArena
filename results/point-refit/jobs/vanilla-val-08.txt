@@ -1,0 +1,6 @@
+rate val/squads/elite-mix.json --fights 24
+rate val/squads/shoddy-30.json --fights 24
+rate lcv/armour/heavy-30.json --fights 24
+rate factions/mercenaries.json --fights 24
+compare val/squads/naginata-30.json val/squads/sabre-30.json --fights 20
+compare val/squads/s30-x10.json lcv/armour/medium-50.json --fights 20

@@ -1,0 +1,63 @@
+{
+ "name": "RF hold-10",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 3,
+   "gear": [
+    {
+     "item": "Long Cleaver",
+     "maker": "912-gamedata.base",
+     "model": "913-gamedata.base",
+     "level": 5
+    }
+   ],
+   "stats": {
+    "strength": 24,
+    "toughness": 24,
+    "dexterity": 24,
+    "melee attack": 24,
+    "melee defence": 24,
+    "dodge": 24,
+    "athletics": 24,
+    "katanas": 24,
+    "sabres": 24,
+    "hackers": 24,
+    "heavy weapons": 24,
+    "blunt": 24,
+    "polearms": 24,
+    "martial arts": 24
+   }
+  },
+  {
+   "character": "510-gamedata.base",
+   "race": "18960-gamedata.base",
+   "count": 6,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    }
+   ],
+   "stats": {
+    "strength": 30,
+    "toughness": 30,
+    "dexterity": 30,
+    "melee attack": 30,
+    "melee defence": 30,
+    "dodge": 30,
+    "athletics": 30,
+    "katanas": 30,
+    "sabres": 30,
+    "hackers": 30,
+    "heavy weapons": 30,
+    "blunt": 30,
+    "polearms": 30,
+    "martial arts": 30
+   }
+  }
+ ]
+}

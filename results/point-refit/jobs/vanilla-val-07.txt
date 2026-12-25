@@ -1,0 +1,6 @@
+rate val/squads/warlord-rabble.json --fights 24
+rate val/squads/nodachi-30.json --fights 24
+rate lcv/armour/light-30.json --fights 24
+rate lcv/direct/krals-chosen.json --fights 24
+compare val/squads/blunt-30.json val/squads/sabre-30.json --fights 20
+compare val/squads/s20-x15.json lcv/armour/medium-50.json --fights 20

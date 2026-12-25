@@ -1,0 +1,42 @@
+{
+ "name": "VAL hive-soldier-40-light-x6",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "18961-gamedata.base",
+   "count": 6,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    },
+    {
+     "item": "1169-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1394-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 40,
+    "toughness": 40,
+    "dexterity": 40,
+    "melee attack": 40,
+    "melee defence": 40,
+    "dodge": 40,
+    "athletics": 40,
+    "katanas": 40,
+    "sabres": 40,
+    "hackers": 40,
+    "heavy weapons": 40,
+    "blunt": 40,
+    "polearms": 40,
+    "martial arts": 40
+   }
+  }
+ ]
+}

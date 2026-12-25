@@ -1,0 +1,46 @@
+{
+ "name": "RF q20-medium-50",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 5,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "2283-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "1393-gamedata.base",
+     "quality": 20
+    }
+   ],
+   "stats": {
+    "strength": 50,
+    "toughness": 50,
+    "dexterity": 50,
+    "melee attack": 50,
+    "melee defence": 50,
+    "dodge": 50,
+    "athletics": 50,
+    "katanas": 50,
+    "sabres": 50,
+    "hackers": 50,
+    "heavy weapons": 50,
+    "blunt": 50,
+    "polearms": 50,
+    "martial arts": 50
+   }
+  }
+ ]
+}

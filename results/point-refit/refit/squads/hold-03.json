@@ -1,0 +1,34 @@
+{
+ "name": "RF hold-03",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "18960-gamedata.base",
+   "count": 5,
+   "gear": [
+    {
+     "item": "Ringed Sabre",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    }
+   ],
+   "stats": {
+    "strength": 27,
+    "toughness": 27,
+    "dexterity": 27,
+    "melee attack": 27,
+    "melee defence": 27,
+    "dodge": 27,
+    "athletics": 27,
+    "katanas": 27,
+    "sabres": 27,
+    "hackers": 27,
+    "heavy weapons": 27,
+    "blunt": 27,
+    "polearms": 27,
+    "martial arts": 27
+   }
+  }
+ ]
+}

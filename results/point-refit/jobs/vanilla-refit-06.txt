@@ -1,0 +1,5 @@
+rate refit/squads/cls-polearm-30.json --fights 24
+rate refit/squads/race-cannibal-20.json --fights 24
+rate refit/squads/hold-02.json --fights 24
+rate lcv/armour/medium-50-x2.json --fights 24
+rate lcv/low/none-20.json --fights 24

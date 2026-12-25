@@ -1,0 +1,5 @@
+rate refit/squads/size-20-x10.json --fights 24
+rate refit/squads/q80-light-30.json --fights 24
+rate refit/squads/hold-16.json --fights 24
+rate lcv/weapon/g5-meitou-30.json --fights 24
+compare refit/squads/hold-18.json refit/squads/hold-09.json --fights 20

@@ -1,0 +1,5 @@
+rate refit/squads/cls-blunt-20.json --fights 24
+rate refit/squads/race-soldierbot-20.json --fights 24
+rate refit/squads/hold-06.json --fights 24
+rate lcv/armour/none-70.json --fights 24
+compare refit/squads/hold-15.json refit/squads/hold-05.json --fights 20

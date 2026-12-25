@@ -1,0 +1,6 @@
+rate val/squads/stats60-x3.json --fights 24
+rate val/squads/sabre-30.json --fights 24
+rate lcv/armour/medium-30.json --fights 24
+rate lcv/skills/guard.json --fights 24
+compare val/squads/cannibal-30-junk-x8.json lcv/armour/light-30.json --fights 20
+compare val/squads/s50-x3.json lcv/race/fogman-50.json --fights 20

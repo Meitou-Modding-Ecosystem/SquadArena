@@ -1,0 +1,5 @@
+rate refit/squads/cls-heavy-30-str60.json --fights 24
+rate refit/squads/q20-medium-20.json --fights 24
+rate refit/squads/hold-11.json --fights 24
+rate lcv/weapon/g2-refitted-30.json --fights 24
+compare refit/squads/hold-13.json refit/squads/hold-14.json --fights 20
