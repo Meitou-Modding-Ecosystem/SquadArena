@@ -1,0 +1,83 @@
+{
+ "name": "RF hold-08",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 6,
+   "gear": [
+    {
+     "item": "Fragment Axe",
+     "maker": "1070-gamedata.base",
+     "model": "1068-gamedata.base",
+     "level": 70
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2283-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1393-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 50,
+    "toughness": 50,
+    "dexterity": 50,
+    "melee attack": 50,
+    "melee defence": 50,
+    "dodge": 50,
+    "athletics": 50,
+    "katanas": 50,
+    "sabres": 50,
+    "hackers": 50,
+    "heavy weapons": 50,
+    "blunt": 50,
+    "polearms": 50,
+    "martial arts": 50
+   }
+  },
+  {
+   "character": "510-gamedata.base",
+   "race": "18960-gamedata.base",
+   "count": 7,
+   "gear": [
+    {
+     "item": "2064-gamedata.base",
+     "maker": "1070-gamedata.base",
+     "model": "1068-gamedata.base",
+     "level": 70
+    },
+    {
+     "item": "1169-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "1394-gamedata.base",
+     "quality": 20
+    }
+   ],
+   "stats": {
+    "strength": 28,
+    "toughness": 28,
+    "dexterity": 28,
+    "melee attack": 28,
+    "melee defence": 28,
+    "dodge": 28,
+    "athletics": 28,
+    "katanas": 28,
+    "sabres": 28,
+    "hackers": 28,
+    "heavy weapons": 28,
+    "blunt": 28,
+    "polearms": 28,
+    "martial arts": 28
+   }
+  }
+ ]
+}

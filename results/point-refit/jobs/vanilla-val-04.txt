@@ -1,0 +1,6 @@
+rate val/squads/s30-x10.json --fights 24
+rate val/squads/hacker-30.json --fights 24
+rate lcv/armour/medium-70.json --fights 24
+rate lcv/skills/watch.json --fights 24
+compare val/squads/sabre-30.json val/squads/heavy-axe-30.json --fights 20
+compare val/squads/hive-soldier-40-light-x6.json val/squads/stats60-x3.json --fights 20

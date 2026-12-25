@@ -1,0 +1,5 @@
+rate refit/squads/cls-polearm-20.json --fights 24
+rate refit/squads/race-shek-30.json --fights 24
+rate refit/squads/hold-07.json --fights 24
+rate lcv/weapon/g1-rusted-junk-30.json --fights 24
+compare refit/squads/hold-03.json refit/squads/hold-02.json --fights 20

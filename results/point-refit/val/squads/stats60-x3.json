@@ -1,0 +1,46 @@
+{
+ "name": "VAL stats60-x3",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 3,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2283-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1393-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 60,
+    "toughness": 60,
+    "dexterity": 60,
+    "melee attack": 60,
+    "melee defence": 60,
+    "dodge": 60,
+    "athletics": 60,
+    "katanas": 60,
+    "sabres": 60,
+    "hackers": 60,
+    "heavy weapons": 60,
+    "blunt": 60,
+    "polearms": 60,
+    "martial arts": 60
+   }
+  }
+ ]
+}

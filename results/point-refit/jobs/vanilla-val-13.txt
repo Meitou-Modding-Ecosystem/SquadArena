@@ -1,0 +1,5 @@
+yardstick lcv/armour/medium-50.json
+rate lcv/race/shek-50.json --fights 16
+rate lcv/race/scorchlander-50.json --fights 16
+rate val/squads/s30-x10.json --fights 16
+rate val/squads/s20-x15.json --fights 16

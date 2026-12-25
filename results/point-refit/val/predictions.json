@@ -1,0 +1,499 @@
+{
+ "VAL stats40": {
+  "file": "val/squads/stats40.json",
+  "points": 3831,
+  "heads": 5,
+  "note": "stats between rungs",
+  "kind": "novel"
+ },
+ "VAL stats60-x3": {
+  "file": "val/squads/stats60-x3.json",
+  "points": 4139,
+  "heads": 3,
+  "note": "stats between rungs, 3 heads",
+  "kind": "novel"
+ },
+ "VAL stats25-light": {
+  "file": "val/squads/stats25-light.json",
+  "points": 1487,
+  "heads": 5,
+  "note": "gear blend zone",
+  "kind": "novel"
+ },
+ "VAL s30-x10": {
+  "file": "val/squads/s30-x10.json",
+  "points": 6242,
+  "heads": 10,
+  "note": "size 10",
+  "kind": "novel"
+ },
+ "VAL s20-x15": {
+  "file": "val/squads/s20-x15.json",
+  "points": 5631,
+  "heads": 15,
+  "note": "size 15",
+  "kind": "novel"
+ },
+ "VAL s50-x3": {
+  "file": "val/squads/s50-x3.json",
+  "points": 2980,
+  "heads": 3,
+  "note": "size 3",
+  "kind": "novel"
+ },
+ "VAL warlord-rabble": {
+  "file": "val/squads/warlord-rabble.json",
+  "points": 2778,
+  "heads": 7,
+  "note": "mixed: leader and rabble",
+  "kind": "novel"
+ },
+ "VAL elite-mix": {
+  "file": "val/squads/elite-mix.json",
+  "points": 4487,
+  "heads": 5,
+  "note": "mixed stats and kit",
+  "kind": "novel"
+ },
+ "VAL race-mix-30": {
+  "file": "val/squads/race-mix-30.json",
+  "points": 2763,
+  "heads": 5,
+  "note": "mixed races",
+  "kind": "novel"
+ },
+ "VAL shek-20": {
+  "file": "val/squads/shek-20.json",
+  "points": 1606,
+  "heads": 5,
+  "note": "race factor away from stats 50",
+  "kind": "novel"
+ },
+ "VAL skeleton-20-x3": {
+  "file": "val/squads/skeleton-20-x3.json",
+  "points": 2252,
+  "heads": 3,
+  "note": "race factor away from stats 50",
+  "kind": "novel"
+ },
+ "VAL hive-soldier-40-light-x6": {
+  "file": "val/squads/hive-soldier-40-light-x6.json",
+  "points": 3949,
+  "heads": 6,
+  "note": "race x light x stats 40",
+  "kind": "novel"
+ },
+ "VAL cannibal-30-junk-x8": {
+  "file": "val/squads/cannibal-30-junk-x8.json",
+  "points": 1932,
+  "heads": 8,
+  "note": "race x junk kit",
+  "kind": "novel"
+ },
+ "VAL sabre-30": {
+  "file": "val/squads/sabre-30.json",
+  "points": 2535,
+  "heads": 5,
+  "note": "weapon class: sabre",
+  "kind": "novel"
+ },
+ "VAL heavy-axe-30": {
+  "file": "val/squads/heavy-axe-30.json",
+  "points": 2535,
+  "heads": 5,
+  "note": "weapon class: heavy weapon",
+  "kind": "novel"
+ },
+ "VAL hacker-30": {
+  "file": "val/squads/hacker-30.json",
+  "points": 2535,
+  "heads": 5,
+  "note": "weapon class: hacker",
+  "kind": "novel"
+ },
+ "VAL blunt-30": {
+  "file": "val/squads/blunt-30.json",
+  "points": 2535,
+  "heads": 5,
+  "note": "weapon class: blunt (Iron Club)",
+  "kind": "novel"
+ },
+ "VAL naginata-30": {
+  "file": "val/squads/naginata-30.json",
+  "points": 2535,
+  "heads": 5,
+  "note": "weapon class: polearm (Naginata)",
+  "kind": "novel"
+ },
+ "VAL nodachi-30": {
+  "file": "val/squads/nodachi-30.json",
+  "points": 2535,
+  "heads": 5,
+  "note": "katana class, other blade",
+  "kind": "novel"
+ },
+ "VAL shoddy-30": {
+  "file": "val/squads/shoddy-30.json",
+  "points": 2535,
+  "heads": 5,
+  "note": "armour quality 20 (Shoddy)",
+  "kind": "novel"
+ },
+ "VAL specialist-30": {
+  "file": "val/squads/specialist-30.json",
+  "points": 2535,
+  "heads": 5,
+  "note": "armour quality 80 (Specialist)",
+  "kind": "novel"
+ },
+ "VAL heavy-20": {
+  "file": "val/squads/heavy-20.json",
+  "points": 891,
+  "heads": 5,
+  "note": "heavy armour at stats 20 (unmeasured)",
+  "kind": "novel"
+ },
+ "VAL edge-20": {
+  "file": "val/squads/edge-20.json",
+  "points": 1809,
+  "heads": 5,
+  "note": "weapon above level 40 at stats 20 (unmeasured)",
+  "kind": "novel"
+ },
+ "LCV armour medium s10 x5": {
+  "file": "lcv/low/medium-10.json",
+  "points": 885,
+  "kind": "anchor"
+ },
+ "LCV armour medium s20 x5": {
+  "file": "lcv/low/medium-20.json",
+  "points": 1350,
+  "kind": "anchor"
+ },
+ "LCV armour medium s30 x5": {
+  "file": "lcv/armour/medium-30.json",
+  "points": 2535,
+  "kind": "anchor"
+ },
+ "LCV armour medium s50 x5": {
+  "file": "lcv/armour/medium-50.json",
+  "points": 5790,
+  "kind": "anchor"
+ },
+ "LCV armour medium s70 x2": {
+  "file": "lcv/armour/medium-70.json",
+  "points": 3393,
+  "kind": "anchor"
+ },
+ "LCV armour medium s50 x2": {
+  "file": "lcv/armour/medium-50-x2.json",
+  "points": 1759,
+  "kind": "anchor"
+ },
+ "LCV armour none s30 x5": {
+  "file": "lcv/armour/none-30.json",
+  "points": 1698,
+  "kind": "anchor"
+ },
+ "LCV armour light s30 x5": {
+  "file": "lcv/armour/light-30.json",
+  "points": 1927,
+  "kind": "anchor"
+ },
+ "LCV armour heavy s30 x5": {
+  "file": "lcv/armour/heavy-30.json",
+  "points": 1673,
+  "kind": "anchor"
+ },
+ "LCV weapon Rusted Junk s30 x5": {
+  "file": "lcv/weapon/g1-rusted-junk-30.json",
+  "points": 1648,
+  "kind": "anchor"
+ },
+ "LCV weapon Meitou s30 x5": {
+  "file": "lcv/weapon/g5-meitou-30.json",
+  "points": 4157,
+  "kind": "anchor"
+ },
+ "LCV race shek s50 x5": {
+  "file": "lcv/race/shek-50.json",
+  "points": 6890,
+  "kind": "anchor"
+ },
+ "LCV race fogman s50 x5": {
+  "file": "lcv/race/fogman-50.json",
+  "points": 3184,
+  "kind": "anchor"
+ },
+ "LCV race scorchlander s50 x5": {
+  "file": "lcv/race/scorchlander-50.json",
+  "points": 5385,
+  "kind": "anchor"
+ },
+ "LCV city guard s15 medium x8": {
+  "file": "lcv/skills/guard.json",
+  "points": 2014,
+  "kind": "anchor"
+ },
+ "LCV city raiders s11 light x6": {
+  "file": "lcv/skills/raiders.json",
+  "points": 995,
+  "kind": "anchor"
+ },
+ "LCV city watch Dust Bandit s15 x12": {
+  "file": "lcv/skills/watch.json",
+  "points": null,
+  "kind": "anchor"
+ },
+ "Vanilla Samurai Conscripts Benchmark x5": {
+  "file": "lcv/bench/samurai-conscripts-5.json",
+  "points": 1676,
+  "kind": "anchor"
+ },
+ "LCV template drifters": {
+  "file": "lcv/direct/drifters.json",
+  "points": null,
+  "kind": "anchor"
+ },
+ "LCV template krals-chosen": {
+  "file": "lcv/direct/krals-chosen.json",
+  "points": null,
+  "kind": "anchor"
+ },
+ "Mercenary patrol": {
+  "file": "factions/mercenaries.json",
+  "points": 2132,
+  "kind": "anchor"
+ },
+ "Dust Bandits: Dust Bandit squad": {
+  "file": "factions/dust-bandits.json",
+  "points": null,
+  "kind": "anchor"
+ },
+ "_pairs": [
+  {
+   "a": "VAL heavy-20",
+   "b": "LCV armour medium s10 x5",
+   "pa": 891,
+   "pb": 885,
+   "calc": 0.502,
+   "bt": 0.51
+  },
+  {
+   "a": "VAL stats25-light",
+   "b": "VAL shek-20",
+   "pa": 1487,
+   "pb": 1606,
+   "calc": 0.481,
+   "bt": 0.392
+  },
+  {
+   "a": "VAL shek-20",
+   "b": "LCV weapon Rusted Junk s30 x5",
+   "pa": 1606,
+   "pb": 1648,
+   "calc": 0.494,
+   "bt": 0.463
+  },
+  {
+   "a": "VAL edge-20",
+   "b": "LCV armour medium s50 x2",
+   "pa": 1809,
+   "pb": 1759,
+   "calc": 0.507,
+   "bt": 0.54
+  },
+  {
+   "a": "VAL cannibal-30-junk-x8",
+   "b": "LCV armour light s30 x5",
+   "pa": 1932,
+   "pb": 1927,
+   "calc": 0.501,
+   "bt": 0.504
+  },
+  {
+   "a": "VAL skeleton-20-x3",
+   "b": "Mercenary patrol",
+   "pa": 2252,
+   "pb": 2132,
+   "calc": 0.514,
+   "bt": 0.577
+  },
+  {
+   "a": "VAL sabre-30",
+   "b": "VAL heavy-axe-30",
+   "pa": 2535,
+   "pb": 2535,
+   "calc": 0.5,
+   "bt": 0.5
+  },
+  {
+   "a": "VAL heavy-axe-30",
+   "b": "VAL hacker-30",
+   "pa": 2535,
+   "pb": 2535,
+   "calc": 0.5,
+   "bt": 0.5
+  },
+  {
+   "a": "VAL hacker-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "calc": 0.5,
+   "bt": 0.5
+  },
+  {
+   "a": "VAL blunt-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "calc": 0.5,
+   "bt": 0.5
+  },
+  {
+   "a": "VAL naginata-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "calc": 0.5,
+   "bt": 0.5
+  },
+  {
+   "a": "VAL nodachi-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "calc": 0.5,
+   "bt": 0.5
+  },
+  {
+   "a": "VAL shoddy-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "calc": 0.5,
+   "bt": 0.5
+  },
+  {
+   "a": "VAL specialist-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "calc": 0.5,
+   "bt": 0.5
+  },
+  {
+   "a": "VAL race-mix-30",
+   "b": "VAL warlord-rabble",
+   "pa": 2763,
+   "pb": 2778,
+   "calc": 0.499,
+   "bt": 0.492
+  },
+  {
+   "a": "VAL warlord-rabble",
+   "b": "VAL s50-x3",
+   "pa": 2778,
+   "pb": 2980,
+   "calc": 0.482,
+   "bt": 0.401
+  },
+  {
+   "a": "VAL s50-x3",
+   "b": "LCV race fogman s50 x5",
+   "pa": 2980,
+   "pb": 3184,
+   "calc": 0.483,
+   "bt": 0.407
+  },
+  {
+   "a": "VAL stats40",
+   "b": "VAL hive-soldier-40-light-x6",
+   "pa": 3831,
+   "pb": 3949,
+   "calc": 0.492,
+   "bt": 0.457
+  },
+  {
+   "a": "VAL hive-soldier-40-light-x6",
+   "b": "VAL stats60-x3",
+   "pa": 3949,
+   "pb": 4139,
+   "calc": 0.488,
+   "bt": 0.433
+  },
+  {
+   "a": "VAL stats60-x3",
+   "b": "LCV weapon Meitou s30 x5",
+   "pa": 4139,
+   "pb": 4157,
+   "calc": 0.499,
+   "bt": 0.494
+  },
+  {
+   "a": "VAL elite-mix",
+   "b": "LCV weapon Meitou s30 x5",
+   "pa": 4487,
+   "pb": 4157,
+   "calc": 0.519,
+   "bt": 0.607
+  },
+  {
+   "a": "VAL s20-x15",
+   "b": "LCV armour medium s50 x5",
+   "pa": 5631,
+   "pb": 5790,
+   "calc": 0.493,
+   "bt": 0.46
+  },
+  {
+   "a": "VAL s30-x10",
+   "b": "LCV armour medium s50 x5",
+   "pa": 6242,
+   "pb": 5790,
+   "calc": 0.519,
+   "bt": 0.606
+  },
+  {
+   "a": "VAL stats40",
+   "b": "VAL s30-x10",
+   "pa": 3831,
+   "pb": 6242,
+   "calc": 0.38,
+   "bt": 0.058
+  },
+  {
+   "a": "VAL s50-x3",
+   "b": "VAL stats25-light",
+   "pa": 2980,
+   "pb": 1487,
+   "calc": 0.667,
+   "bt": 0.981
+  },
+  {
+   "a": "VAL elite-mix",
+   "b": "VAL shek-20",
+   "pa": 4487,
+   "pb": 1606,
+   "calc": 0.736,
+   "bt": 0.997
+  },
+  {
+   "a": "VAL warlord-rabble",
+   "b": "VAL cannibal-30-junk-x8",
+   "pa": 2778,
+   "pb": 1932,
+   "calc": 0.59,
+   "bt": 0.888
+  },
+  {
+   "a": "VAL heavy-20",
+   "b": "VAL edge-20",
+   "pa": 891,
+   "pb": 1809,
+   "calc": 0.33,
+   "bt": 0.017
+  }
+ ]
+}

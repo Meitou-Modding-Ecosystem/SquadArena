@@ -1,0 +1,263 @@
+{
+ "fights_fit": 3706,
+ "fights_holdout": 563,
+ "beta": 5.707611426924112,
+ "params": {
+  "lb": 1.741800622126402,
+  "k1": 1.0090241615601299,
+  "k2": 0.9731067815103988,
+  "p": 0.8371074240762431,
+  "T10": 4.97756587812204,
+  "T20": 5.4574945709660385,
+  "T30": 6.07979904261329,
+  "T50": 7.013421106719493,
+  "T70": 7.631158223903896,
+  "lo:sabre": -0.028566986677043847,
+  "lo:hacker": -0.1266226475045339,
+  "lo:heavy": -0.806569798301698,
+  "lo:blunt": -0.3036387859733334,
+  "lo:polearm": 0.17118389760509087,
+  "lo:g5": -0.10438747497412564,
+  "lo:g25": -0.0642701614689243,
+  "lo:g70": 0.10759621028626265,
+  "lo:g100": 0.06917473288429106,
+  "lo:a:none": -0.14753618693199738,
+  "lo:a:light": -0.07977581430228511,
+  "lo:a:heavy": -0.2603873353869683,
+  "lo:q": 0.19368336646448842,
+  "lo:r:skeleton": 0.34672053867029606,
+  "lo:r:soldierbot": 0.4343447679698874,
+  "lo:r:shek": -0.011989781378441424,
+  "lo:r:hive_soldier": 0.23567708936951368,
+  "lo:r:cannibal": -0.04759931833794265,
+  "lo:r:scorchlander": -0.034679017381217175,
+  "lo:r:hive_worker": 0.0,
+  "lo:r:fogman": -0.372845190646381,
+  "hi:sabre": 0.029025780644050096,
+  "hi:hacker": 0.20577293319350784,
+  "hi:heavy": -0.32952943555247655,
+  "hi:blunt": -0.38641259509026654,
+  "hi:polearm": 0.2850815119742568,
+  "hi:g5": -0.19728852245109355,
+  "hi:g25": -0.11725282136625167,
+  "hi:g70": 0.38382042442885733,
+  "hi:g100": 0.40462627974102405,
+  "hi:a:none": -0.3009235674965233,
+  "hi:a:light": -0.3206624005453382,
+  "hi:a:heavy": -0.2998530550403124,
+  "hi:q": 0.3516517205022954,
+  "hi:r:skeleton": 0.4689719004781177,
+  "hi:r:soldierbot": 0.4828796460009892,
+  "hi:r:shek": 0.23664350637030132,
+  "hi:r:hive_soldier": 0.212859742408117,
+  "hi:r:cannibal": 0.09431995574411921,
+  "hi:r:scorchlander": -0.005770084734039185,
+  "hi:r:hive_worker": -0.19355152473354603,
+  "hi:r:fogman": -0.4395250382076732,
+  "str": 0.6450019063594532,
+  "f:Dust Bandits: Dust Bandit squad": 2.5244167693981665,
+  "f:LCV city watch Dust Bandit s15 x12": 2.6407199279791853,
+  "f:LCV race hive-prince s50 x5": 3.824128984467632,
+  "f:LCV race south-hive-soldier s50 x5": 4.272953149083347,
+  "f:LCV template drifters": 3.721978588027684,
+  "f:LCV template krals-chosen": 4.334041982793405,
+  "f:Mercenary patrol": 3.0718873448326245,
+  "f:Vanilla Samurai Conscripts Benchmark x5": 2.845406675539827
+ },
+ "holdout": {
+  "RF hold-01": {
+   "measured": 5165,
+   "predicted": 3611,
+   "old_calc": 6326,
+   "fights": 16
+  },
+  "RF hold-02": {
+   "measured": 3585,
+   "predicted": 3529,
+   "old_calc": 1533,
+   "fights": 20
+  },
+  "RF hold-03": {
+   "measured": 1315,
+   "predicted": 1241,
+   "old_calc": 1225,
+   "fights": 24
+  },
+  "RF hold-04": {
+   "measured": 5026,
+   "predicted": 4366,
+   "old_calc": 7777,
+   "fights": 16
+  },
+  "RF hold-05": {
+   "measured": 770,
+   "predicted": 887,
+   "old_calc": 870,
+   "fights": 24
+  },
+  "RF hold-06": {
+   "measured": 2577,
+   "predicted": 2524,
+   "old_calc": 1552,
+   "fights": 24
+  },
+  "RF hold-07": {
+   "measured": 1052,
+   "predicted": 1051,
+   "old_calc": 2892,
+   "fights": 24
+  },
+  "RF hold-08": {
+   "measured": 9373,
+   "predicted": 7814,
+   "old_calc": 15960,
+   "fights": 16
+  },
+  "RF hold-09": {
+   "measured": 10866,
+   "predicted": 11047,
+   "old_calc": 15261,
+   "fights": 16
+  },
+  "RF hold-10": {
+   "measured": 2810,
+   "predicted": 2202,
+   "old_calc": 2696,
+   "fights": 24
+  },
+  "RF hold-11": {
+   "measured": 1076,
+   "predicted": 898,
+   "old_calc": 1539,
+   "fights": 22
+  },
+  "RF hold-12": {
+   "measured": 12119,
+   "predicted": 12160,
+   "old_calc": 18559,
+   "fights": 16
+  },
+  "RF hold-13": {
+   "measured": 5473,
+   "predicted": 3256,
+   "old_calc": 1577,
+   "fights": 23
+  },
+  "RF hold-14": {
+   "measured": 1882,
+   "predicted": 1471,
+   "old_calc": 1999,
+   "fights": 24
+  },
+  "RF hold-15": {
+   "measured": 576,
+   "predicted": 707,
+   "old_calc": 360,
+   "fights": 24
+  },
+  "RF hold-16": {
+   "measured": 2294,
+   "predicted": 2066,
+   "old_calc": 2399,
+   "fights": 24
+  },
+  "RF hold-17": {
+   "measured": 7562,
+   "predicted": 8423,
+   "old_calc": 7042,
+   "fights": 16
+  },
+  "RF hold-18": {
+   "measured": 5230,
+   "predicted": 5075,
+   "old_calc": 9006,
+   "fights": 16
+  }
+ },
+ "holdout_err": {
+  "n": 18,
+  "rms": 0.19630256901107707,
+  "bias": 0.09037007674374041,
+  "within25": 14,
+  "old_rms": 0.529069424083497,
+  "old_within25": 7
+ },
+ "pair_brier": {
+  "model": 0.007835034062207756,
+  "old_calc": 0.15862979331058671
+ },
+ "pairs": [
+  {
+   "a": "RF hold-15",
+   "b": "RF hold-05",
+   "fights": 20,
+   "actual": 0.0,
+   "model": 0.21502413054658448,
+   "old_calc": 0.2926829268292683
+  },
+  {
+   "a": "RF hold-03",
+   "b": "RF hold-02",
+   "fights": 34,
+   "actual": 0.08823529411764706,
+   "model": 0.002562519040878809,
+   "old_calc": 0.44416243654822335
+  },
+  {
+   "a": "RF hold-11",
+   "b": "RF hold-06",
+   "fights": 20,
+   "actual": 0.05,
+   "model": 0.0027365009330297557,
+   "old_calc": 0.4978971206729214
+  },
+  {
+   "a": "RF hold-13",
+   "b": "RF hold-14",
+   "fights": 20,
+   "actual": 1.0,
+   "model": 0.9893843227179071,
+   "old_calc": 0.44099552572706935
+  },
+  {
+   "a": "RF hold-10",
+   "b": "RF hold-07",
+   "fights": 20,
+   "actual": 1.0,
+   "model": 0.9854934995956324,
+   "old_calc": 0.4824624194702935
+  },
+  {
+   "a": "RF hold-16",
+   "b": "RF hold-01",
+   "fights": 20,
+   "actual": 0.0,
+   "model": 0.03968362963705306,
+   "old_calc": 0.2749570200573066
+  },
+  {
+   "a": "RF hold-17",
+   "b": "RF hold-04",
+   "fights": 20,
+   "actual": 0.9,
+   "model": 0.9770315961348325,
+   "old_calc": 0.4752007557864903
+  },
+  {
+   "a": "RF hold-18",
+   "b": "RF hold-09",
+   "fights": 20,
+   "actual": 0.05,
+   "model": 0.011666598653009945,
+   "old_calc": 0.371121275806651
+  },
+  {
+   "a": "RF hold-08",
+   "b": "RF hold-12",
+   "fights": 20,
+   "actual": 0.15,
+   "model": 0.07416019647358771,
+   "old_calc": 0.46235406587676353
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+rate val/squads/stats25-light.json --fights 24
+rate val/squads/heavy-axe-30.json --fights 24
+rate lcv/armour/medium-50.json --fights 24
+rate lcv/skills/raiders.json --fights 24
+compare val/squads/skeleton-20-x3.json factions/mercenaries.json --fights 20
+compare val/squads/stats40.json val/squads/hive-soldier-40-light-x6.json --fights 20

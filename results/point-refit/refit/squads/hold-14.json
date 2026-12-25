@@ -1,0 +1,46 @@
+{
+ "name": "RF hold-14",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 7,
+   "gear": [
+    {
+     "item": "Long Cleaver",
+     "maker": "917-gamedata.base",
+     "model": "926-gamedata.base",
+     "level": 25
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2283-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1393-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 21,
+    "toughness": 21,
+    "dexterity": 21,
+    "melee attack": 21,
+    "melee defence": 21,
+    "dodge": 21,
+    "athletics": 21,
+    "katanas": 21,
+    "sabres": 21,
+    "hackers": 21,
+    "heavy weapons": 21,
+    "blunt": 21,
+    "polearms": 21,
+    "martial arts": 21
+   }
+  }
+ ]
+}

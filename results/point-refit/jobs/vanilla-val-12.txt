@@ -1,0 +1,6 @@
+rate val/squads/hive-soldier-40-light-x6.json --fights 24
+rate lcv/low/medium-10.json --fights 24
+rate lcv/race/fogman-50.json --fights 24
+compare val/squads/shek-20.json lcv/weapon/g1-rusted-junk-30.json --fights 20
+compare val/squads/race-mix-30.json val/squads/warlord-rabble.json --fights 20
+compare val/squads/warlord-rabble.json val/squads/cannibal-30-junk-x8.json --fights 20

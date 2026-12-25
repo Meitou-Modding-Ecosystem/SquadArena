@@ -1,0 +1,6 @@
+rate val/squads/race-mix-30.json --fights 24
+rate val/squads/specialist-30.json --fights 24
+rate lcv/weapon/g1-rusted-junk-30.json --fights 24
+rate factions/dust-bandits.json --fights 24
+compare val/squads/nodachi-30.json val/squads/sabre-30.json --fights 20
+compare val/squads/stats40.json val/squads/s30-x10.json --fights 20

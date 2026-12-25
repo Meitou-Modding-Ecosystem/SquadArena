@@ -1,0 +1,7 @@
+yardstick lcv/armour/medium-50.json
+rate refit/squads/cls-polearm-50.json --fights 16
+rate refit/squads/race-skeleton-30.json --fights 16
+rate refit/squads/hold-09.json --fights 16
+rate lcv/armour/medium-50.json --fights 16
+rate lcv/weapon/g5-meitou-70.json --fights 16
+rate lcv/race/scorchlander-50.json --fights 16

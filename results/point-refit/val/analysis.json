@@ -1,0 +1,704 @@
+{
+ "fights": 1589,
+ "beta": 8.275575415777176,
+ "beta_head_to_head": 7.763938329299492,
+ "squads": {
+  "Dust Bandits: Dust Bandit squad": {
+   "measured": 1235,
+   "lo90": 1097,
+   "hi90": 1390,
+   "calc": null,
+   "ratio": null,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV armour heavy s30 x5": {
+   "measured": 1596,
+   "lo90": 1444,
+   "hi90": 1764,
+   "calc": 1673,
+   "ratio": 0.95,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV armour light s30 x5": {
+   "measured": 1667,
+   "lo90": 1534,
+   "hi90": 1812,
+   "calc": 1927,
+   "ratio": 0.87,
+   "kind": "anchor",
+   "fights": 44
+  },
+  "LCV armour medium s10 x5": {
+   "measured": 669,
+   "lo90": 577,
+   "hi90": 776,
+   "calc": 885,
+   "ratio": 0.76,
+   "kind": "anchor",
+   "fights": 20
+  },
+  "LCV armour medium s20 x5": {
+   "measured": 1098,
+   "lo90": 996,
+   "hi90": 1210,
+   "calc": 1350,
+   "ratio": 0.81,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV armour medium s30 x5": {
+   "measured": 1985,
+   "lo90": 1798,
+   "hi90": 2193,
+   "calc": 2535,
+   "ratio": 0.78,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV armour medium s50 x2": {
+   "measured": 2090,
+   "lo90": 1889,
+   "hi90": 2314,
+   "calc": 1759,
+   "ratio": 1.19,
+   "kind": "anchor",
+   "fights": 44
+  },
+  "LCV armour medium s50 x5": {
+   "measured": 5621,
+   "lo90": 5303,
+   "hi90": 5957,
+   "calc": 5790,
+   "ratio": 0.97,
+   "kind": "anchor",
+   "fights": 128
+  },
+  "LCV armour medium s70 x2": {
+   "measured": 3429,
+   "lo90": 3078,
+   "hi90": 3819,
+   "calc": 3393,
+   "ratio": 1.01,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV armour none s30 x5": {
+   "measured": 1549,
+   "lo90": 1409,
+   "hi90": 1702,
+   "calc": 1698,
+   "ratio": 0.91,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV city guard s15 medium x8": {
+   "measured": 1451,
+   "lo90": 1315,
+   "hi90": 1601,
+   "calc": 2014,
+   "ratio": 0.72,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV city raiders s11 light x6": {
+   "measured": 771,
+   "lo90": 704,
+   "hi90": 844,
+   "calc": 995,
+   "ratio": 0.77,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV city watch Dust Bandit s15 x12": {
+   "measured": 1398,
+   "lo90": 1269,
+   "hi90": 1542,
+   "calc": null,
+   "ratio": null,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV race fogman s50 x5": {
+   "measured": 3450,
+   "lo90": 3087,
+   "hi90": 3855,
+   "calc": 3184,
+   "ratio": 1.08,
+   "kind": "anchor",
+   "fights": 20
+  },
+  "LCV race scorchlander s50 x5": {
+   "measured": 5590,
+   "lo90": 5168,
+   "hi90": 6046,
+   "calc": 5385,
+   "ratio": 1.04,
+   "kind": "anchor",
+   "fights": 40
+  },
+  "LCV race shek s50 x5": {
+   "measured": 6521,
+   "lo90": 5969,
+   "hi90": 7125,
+   "calc": 6890,
+   "ratio": 0.95,
+   "kind": "anchor",
+   "fights": 40
+  },
+  "LCV template drifters": {
+   "measured": 4116,
+   "lo90": 3687,
+   "hi90": 4593,
+   "calc": null,
+   "ratio": null,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV template krals-chosen": {
+   "measured": 7025,
+   "lo90": 6181,
+   "hi90": 7985,
+   "calc": null,
+   "ratio": null,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "LCV weapon Meitou s30 x5": {
+   "measured": 2891,
+   "lo90": 2628,
+   "hi90": 3180,
+   "calc": 4157,
+   "ratio": 0.7,
+   "kind": "anchor",
+   "fights": 64
+  },
+  "LCV weapon Rusted Junk s30 x5": {
+   "measured": 1824,
+   "lo90": 1657,
+   "hi90": 2007,
+   "calc": 1648,
+   "ratio": 1.11,
+   "kind": "anchor",
+   "fights": 24
+  },
+  "Mercenary patrol": {
+   "measured": 2144,
+   "lo90": 1902,
+   "hi90": 2417,
+   "calc": 2132,
+   "ratio": 1.01,
+   "kind": "anchor",
+   "fights": 44
+  },
+  "VAL blunt-30": {
+   "measured": 1583,
+   "lo90": 1452,
+   "hi90": 1725,
+   "calc": 2535,
+   "ratio": 0.62,
+   "kind": "novel",
+   "fights": 44
+  },
+  "VAL cannibal-30-junk-x8": {
+   "measured": 2338,
+   "lo90": 2142,
+   "hi90": 2552,
+   "calc": 1932,
+   "ratio": 1.21,
+   "kind": "novel",
+   "fights": 44
+  },
+  "VAL edge-20": {
+   "measured": 1257,
+   "lo90": 1159,
+   "hi90": 1363,
+   "calc": 1809,
+   "ratio": 0.69,
+   "kind": "novel",
+   "fights": 72
+  },
+  "VAL elite-mix": {
+   "measured": 4097,
+   "lo90": 3737,
+   "hi90": 4492,
+   "calc": 4487,
+   "ratio": 0.91,
+   "kind": "novel",
+   "fights": 64
+  },
+  "VAL hacker-30": {
+   "measured": 2466,
+   "lo90": 2291,
+   "hi90": 2654,
+   "calc": 2535,
+   "ratio": 0.97,
+   "kind": "novel",
+   "fights": 64
+  },
+  "VAL heavy-20": {
+   "measured": 872,
+   "lo90": 809,
+   "hi90": 940,
+   "calc": 891,
+   "ratio": 0.98,
+   "kind": "novel",
+   "fights": 72
+  },
+  "VAL heavy-axe-30": {
+   "measured": 1423,
+   "lo90": 1303,
+   "hi90": 1554,
+   "calc": 2535,
+   "ratio": 0.56,
+   "kind": "novel",
+   "fights": 64
+  },
+  "VAL hive-soldier-40-light-x6": {
+   "measured": 4397,
+   "lo90": 3976,
+   "hi90": 4863,
+   "calc": 3949,
+   "ratio": 1.11,
+   "kind": "novel",
+   "fights": 40
+  },
+  "VAL naginata-30": {
+   "measured": 2768,
+   "lo90": 2552,
+   "hi90": 3002,
+   "calc": 2535,
+   "ratio": 1.09,
+   "kind": "novel",
+   "fights": 44
+  },
+  "VAL nodachi-30": {
+   "measured": 2494,
+   "lo90": 2322,
+   "hi90": 2679,
+   "calc": 2535,
+   "ratio": 0.98,
+   "kind": "novel",
+   "fights": 44
+  },
+  "VAL race-mix-30": {
+   "measured": 2839,
+   "lo90": 2570,
+   "hi90": 3136,
+   "calc": 2763,
+   "ratio": 1.03,
+   "kind": "novel",
+   "fights": 24
+  },
+  "VAL s20-x15": {
+   "measured": 3901,
+   "lo90": 3586,
+   "hi90": 4244,
+   "calc": 5631,
+   "ratio": 0.69,
+   "kind": "novel",
+   "fights": 60
+  },
+  "VAL s30-x10": {
+   "measured": 4270,
+   "lo90": 3990,
+   "hi90": 4570,
+   "calc": 6242,
+   "ratio": 0.68,
+   "kind": "novel",
+   "fights": 80
+  },
+  "VAL s50-x3": {
+   "measured": 2918,
+   "lo90": 2725,
+   "hi90": 3124,
+   "calc": 2980,
+   "ratio": 0.98,
+   "kind": "novel",
+   "fights": 93
+  },
+  "VAL sabre-30": {
+   "measured": 2192,
+   "lo90": 2105,
+   "hi90": 2283,
+   "calc": 2535,
+   "ratio": 0.86,
+   "kind": "novel",
+   "fights": 164
+  },
+  "VAL shek-20": {
+   "measured": 1195,
+   "lo90": 1116,
+   "hi90": 1279,
+   "calc": 1606,
+   "ratio": 0.74,
+   "kind": "novel",
+   "fights": 64
+  },
+  "VAL shoddy-30": {
+   "measured": 1915,
+   "lo90": 1775,
+   "hi90": 2065,
+   "calc": 2535,
+   "ratio": 0.76,
+   "kind": "novel",
+   "fights": 44
+  },
+  "VAL skeleton-20-x3": {
+   "measured": 917,
+   "lo90": 836,
+   "hi90": 1005,
+   "calc": 2252,
+   "ratio": 0.41,
+   "kind": "novel",
+   "fights": 44
+  },
+  "VAL specialist-30": {
+   "measured": 2310,
+   "lo90": 2158,
+   "hi90": 2472,
+   "calc": 2535,
+   "ratio": 0.91,
+   "kind": "novel",
+   "fights": 44
+  },
+  "VAL stats25-light": {
+   "measured": 1338,
+   "lo90": 1250,
+   "hi90": 1431,
+   "calc": 1487,
+   "ratio": 0.9,
+   "kind": "novel",
+   "fights": 73
+  },
+  "VAL stats40": {
+   "measured": 3300,
+   "lo90": 3060,
+   "hi90": 3560,
+   "calc": 3831,
+   "ratio": 0.86,
+   "kind": "novel",
+   "fights": 64
+  },
+  "VAL stats60-x3": {
+   "measured": 5504,
+   "lo90": 5072,
+   "hi90": 5971,
+   "calc": 4139,
+   "ratio": 1.33,
+   "kind": "novel",
+   "fights": 64
+  },
+  "VAL warlord-rabble": {
+   "measured": 2148,
+   "lo90": 1966,
+   "hi90": 2345,
+   "calc": 2778,
+   "ratio": 0.77,
+   "kind": "novel",
+   "fights": 44
+  },
+  "Vanilla Samurai Conscripts Benchmark x5": {
+   "measured": 1721,
+   "lo90": 1563,
+   "hi90": 1895,
+   "calc": 1676,
+   "ratio": 1.03,
+   "kind": "anchor",
+   "fights": 24
+  }
+ },
+ "novel_log_error": {
+  "n": 23,
+  "mean": -0.16800438964907233,
+  "sd": 0.26119155819370155,
+  "rms": 0.3105583761758989,
+  "within25": 13,
+  "within50": 20
+ },
+ "pairs": [
+  {
+   "a": "VAL heavy-20",
+   "b": "LCV armour medium s10 x5",
+   "pa": 891,
+   "pb": 885,
+   "fights": 20,
+   "actual": 0.9,
+   "calc": 0.502,
+   "bt": 0.51,
+   "from_measured": 0.9
+  },
+  {
+   "a": "VAL stats25-light",
+   "b": "VAL shek-20",
+   "pa": 1487,
+   "pb": 1606,
+   "fights": 20,
+   "actual": 0.75,
+   "calc": 0.481,
+   "bt": 0.392,
+   "from_measured": 0.72
+  },
+  {
+   "a": "VAL edge-20",
+   "b": "LCV armour medium s50 x2",
+   "pa": 1809,
+   "pb": 1759,
+   "fights": 20,
+   "actual": 0.0,
+   "calc": 0.507,
+   "bt": 0.54,
+   "from_measured": 0.01
+  },
+  {
+   "a": "VAL cannibal-30-junk-x8",
+   "b": "LCV armour light s30 x5",
+   "pa": 1932,
+   "pb": 1927,
+   "fights": 20,
+   "actual": 0.95,
+   "calc": 0.501,
+   "bt": 0.504,
+   "from_measured": 0.94
+  },
+  {
+   "a": "VAL skeleton-20-x3",
+   "b": "Mercenary patrol",
+   "pa": 2252,
+   "pb": 2132,
+   "fights": 20,
+   "actual": 0.0,
+   "calc": 0.514,
+   "bt": 0.577,
+   "from_measured": 0.0
+  },
+  {
+   "a": "VAL sabre-30",
+   "b": "VAL heavy-axe-30",
+   "pa": 2535,
+   "pb": 2535,
+   "fights": 20,
+   "actual": 0.9,
+   "calc": 0.5,
+   "bt": 0.5,
+   "from_measured": 0.97
+  },
+  {
+   "a": "VAL heavy-axe-30",
+   "b": "VAL hacker-30",
+   "pa": 2535,
+   "pb": 2535,
+   "fights": 20,
+   "actual": 0.0,
+   "calc": 0.5,
+   "bt": 0.5,
+   "from_measured": 0.01
+  },
+  {
+   "a": "VAL hacker-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "fights": 20,
+   "actual": 0.5,
+   "calc": 0.5,
+   "bt": 0.5,
+   "from_measured": 0.73
+  },
+  {
+   "a": "VAL blunt-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "fights": 20,
+   "actual": 0.0,
+   "calc": 0.5,
+   "bt": 0.5,
+   "from_measured": 0.06
+  },
+  {
+   "a": "VAL naginata-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "fights": 20,
+   "actual": 0.8,
+   "calc": 0.5,
+   "bt": 0.5,
+   "from_measured": 0.87
+  },
+  {
+   "a": "VAL nodachi-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "fights": 20,
+   "actual": 0.65,
+   "calc": 0.5,
+   "bt": 0.5,
+   "from_measured": 0.74
+  },
+  {
+   "a": "VAL shoddy-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "fights": 20,
+   "actual": 0.5,
+   "calc": 0.5,
+   "bt": 0.5,
+   "from_measured": 0.25
+  },
+  {
+   "a": "VAL specialist-30",
+   "b": "VAL sabre-30",
+   "pa": 2535,
+   "pb": 2535,
+   "fights": 20,
+   "actual": 0.65,
+   "calc": 0.5,
+   "bt": 0.5,
+   "from_measured": 0.61
+  },
+  {
+   "a": "VAL warlord-rabble",
+   "b": "VAL s50-x3",
+   "pa": 2778,
+   "pb": 2980,
+   "fights": 20,
+   "actual": 0.1,
+   "calc": 0.482,
+   "bt": 0.401,
+   "from_measured": 0.07
+  },
+  {
+   "a": "VAL s50-x3",
+   "b": "LCV race fogman s50 x5",
+   "pa": 2980,
+   "pb": 3184,
+   "fights": 20,
+   "actual": 0.2,
+   "calc": 0.483,
+   "bt": 0.407,
+   "from_measured": 0.2
+  },
+  {
+   "a": "VAL stats40",
+   "b": "VAL hive-soldier-40-light-x6",
+   "pa": 3831,
+   "pb": 3949,
+   "fights": 20,
+   "actual": 0.0,
+   "calc": 0.492,
+   "bt": 0.457,
+   "from_measured": 0.09
+  },
+  {
+   "a": "VAL hive-soldier-40-light-x6",
+   "b": "VAL stats60-x3",
+   "pa": 3949,
+   "pb": 4139,
+   "fights": 20,
+   "actual": 0.05,
+   "calc": 0.488,
+   "bt": 0.433,
+   "from_measured": 0.13
+  },
+  {
+   "a": "VAL stats60-x3",
+   "b": "LCV weapon Meitou s30 x5",
+   "pa": 4139,
+   "pb": 4157,
+   "fights": 20,
+   "actual": 1.0,
+   "calc": 0.499,
+   "bt": 0.494,
+   "from_measured": 1.0
+  },
+  {
+   "a": "VAL elite-mix",
+   "b": "LCV weapon Meitou s30 x5",
+   "pa": 4487,
+   "pb": 4157,
+   "fights": 20,
+   "actual": 0.9,
+   "calc": 0.519,
+   "bt": 0.607,
+   "from_measured": 0.95
+  },
+  {
+   "a": "VAL s20-x15",
+   "b": "LCV armour medium s50 x5",
+   "pa": 5631,
+   "pb": 5790,
+   "fights": 20,
+   "actual": 0.15,
+   "calc": 0.493,
+   "bt": 0.46,
+   "from_measured": 0.05
+  },
+  {
+   "a": "VAL s30-x10",
+   "b": "LCV armour medium s50 x5",
+   "pa": 6242,
+   "pb": 5790,
+   "fights": 20,
+   "actual": 0.0,
+   "calc": 0.519,
+   "bt": 0.606,
+   "from_measured": 0.09
+  },
+  {
+   "a": "VAL stats40",
+   "b": "VAL s30-x10",
+   "pa": 3831,
+   "pb": 6242,
+   "fights": 20,
+   "actual": 0.1,
+   "calc": 0.38,
+   "bt": 0.058,
+   "from_measured": 0.11
+  },
+  {
+   "a": "VAL s50-x3",
+   "b": "VAL stats25-light",
+   "pa": 2980,
+   "pb": 1487,
+   "fights": 29,
+   "actual": 1.0,
+   "calc": 0.667,
+   "bt": 0.981,
+   "from_measured": 1.0
+  },
+  {
+   "a": "VAL elite-mix",
+   "b": "VAL shek-20",
+   "pa": 4487,
+   "pb": 1606,
+   "fights": 20,
+   "actual": 1.0,
+   "calc": 0.736,
+   "bt": 0.997,
+   "from_measured": 1.0
+  },
+  {
+   "a": "VAL heavy-20",
+   "b": "VAL edge-20",
+   "pa": 891,
+   "pb": 1809,
+   "fights": 28,
+   "actual": 0.04,
+   "calc": 0.33,
+   "bt": 0.017,
+   "from_measured": 0.05
+  }
+ ],
+ "pair_brier": {
+  "calc": 0.1401096620613429,
+  "bt": 0.12362494252555957,
+  "meas": 0.00693489039804178,
+  "base": 0.1655429676706273
+ },
+ "pair_fights": 517
+}

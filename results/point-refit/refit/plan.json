@@ -1,0 +1,1577 @@
+{
+ "RF cls-katana-30": {
+  "file": "refit/squads/cls-katana-30.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF cls-katana-50": {
+  "file": "refit/squads/cls-katana-50.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 5790,
+  "est": 5790
+ },
+ "RF cls-sabre-30": {
+  "file": "refit/squads/cls-sabre-30.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "sabre",
+    50,
+    null
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF cls-sabre-50": {
+  "file": "refit/squads/cls-sabre-50.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "sabre",
+    50,
+    null
+   ]
+  ],
+  "calc": 5790,
+  "est": 5790
+ },
+ "RF cls-hacker-30": {
+  "file": "refit/squads/cls-hacker-30.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "hacker",
+    50,
+    null
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF cls-hacker-50": {
+  "file": "refit/squads/cls-hacker-50.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "hacker",
+    50,
+    null
+   ]
+  ],
+  "calc": 5790,
+  "est": 5790
+ },
+ "RF cls-heavy-30": {
+  "file": "refit/squads/cls-heavy-30.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "heavy",
+    50,
+    null
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF cls-heavy-50": {
+  "file": "refit/squads/cls-heavy-50.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "heavy",
+    50,
+    null
+   ]
+  ],
+  "calc": 5790,
+  "est": 5790
+ },
+ "RF cls-blunt-30": {
+  "file": "refit/squads/cls-blunt-30.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "blunt",
+    50,
+    null
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF cls-blunt-50": {
+  "file": "refit/squads/cls-blunt-50.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "blunt",
+    50,
+    null
+   ]
+  ],
+  "calc": 5790,
+  "est": 5790
+ },
+ "RF cls-polearm-30": {
+  "file": "refit/squads/cls-polearm-30.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "polearm",
+    50,
+    null
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF cls-polearm-50": {
+  "file": "refit/squads/cls-polearm-50.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "polearm",
+    50,
+    null
+   ]
+  ],
+  "calc": 5790,
+  "est": 5790
+ },
+ "RF cls-sabre-20": {
+  "file": "refit/squads/cls-sabre-20.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "sabre",
+    50,
+    null
+   ]
+  ],
+  "calc": 1350,
+  "est": 1080
+ },
+ "RF cls-heavy-20": {
+  "file": "refit/squads/cls-heavy-20.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "heavy",
+    50,
+    null
+   ]
+  ],
+  "calc": 1350,
+  "est": 1080
+ },
+ "RF cls-blunt-20": {
+  "file": "refit/squads/cls-blunt-20.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "blunt",
+    50,
+    null
+   ]
+  ],
+  "calc": 1350,
+  "est": 1080
+ },
+ "RF cls-polearm-20": {
+  "file": "refit/squads/cls-polearm-20.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "polearm",
+    50,
+    null
+   ]
+  ],
+  "calc": 1350,
+  "est": 1080
+ },
+ "RF cls-hacker-20": {
+  "file": "refit/squads/cls-hacker-20.json",
+  "tag": "class",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "hacker",
+    50,
+    null
+   ]
+  ],
+  "calc": 1350,
+  "est": 1080
+ },
+ "RF cls-heavy-30-str60": {
+  "file": "refit/squads/cls-heavy-30-str60.json",
+  "tag": "strength",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "heavy",
+    50,
+    60
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF cls-blunt-30-str60": {
+  "file": "refit/squads/cls-blunt-30-str60.json",
+  "tag": "strength",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "blunt",
+    50,
+    60
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF size-20-x3": {
+  "file": "refit/squads/size-20-x3.json",
+  "tag": "size",
+  "rows": [
+   [
+    3,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 695,
+  "est": 556
+ },
+ "RF size-20-x8": {
+  "file": "refit/squads/size-20-x8.json",
+  "tag": "size",
+  "rows": [
+   [
+    8,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 2487,
+  "est": 1990
+ },
+ "RF size-20-x10": {
+  "file": "refit/squads/size-20-x10.json",
+  "tag": "size",
+  "rows": [
+   [
+    10,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 3324,
+  "est": 2659
+ },
+ "RF size-20-x15": {
+  "file": "refit/squads/size-20-x15.json",
+  "tag": "size",
+  "rows": [
+   [
+    15,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 5631,
+  "est": 4505
+ },
+ "RF size-20-x20": {
+  "file": "refit/squads/size-20-x20.json",
+  "tag": "size",
+  "rows": [
+   [
+    20,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 8185,
+  "est": 6548
+ },
+ "RF size-30-x3": {
+  "file": "refit/squads/size-30-x3.json",
+  "tag": "size",
+  "rows": [
+   [
+    3,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 1305,
+  "est": 1044
+ },
+ "RF size-30-x8": {
+  "file": "refit/squads/size-30-x8.json",
+  "tag": "size",
+  "rows": [
+   [
+    8,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 4670,
+  "est": 3736
+ },
+ "RF size-30-x15": {
+  "file": "refit/squads/size-30-x15.json",
+  "tag": "size",
+  "rows": [
+   [
+    15,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 10574,
+  "est": 8459
+ },
+ "RF size-50-x8": {
+  "file": "refit/squads/size-50-x8.json",
+  "tag": "size",
+  "rows": [
+   [
+    8,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 10667,
+  "est": 10667
+ },
+ "RF size-50-x10": {
+  "file": "refit/squads/size-50-x10.json",
+  "tag": "size",
+  "rows": [
+   [
+    10,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 14257,
+  "est": 14257
+ },
+ "RF race-skeleton-20": {
+  "file": "refit/squads/race-skeleton-20.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "skeleton",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 4374,
+  "est": 3499
+ },
+ "RF race-shek-20": {
+  "file": "refit/squads/race-shek-20.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "shek",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 1606,
+  "est": 1285
+ },
+ "RF race-hive_soldier-20": {
+  "file": "refit/squads/race-hive_soldier-20.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "hive_soldier",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 1444,
+  "est": 1156
+ },
+ "RF race-cannibal-20": {
+  "file": "refit/squads/race-cannibal-20.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "cannibal",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 1282,
+  "est": 1026
+ },
+ "RF race-scorchlander-20": {
+  "file": "refit/squads/race-scorchlander-20.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "scorchlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 1255,
+  "est": 1004
+ },
+ "RF race-fogman-20": {
+  "file": "refit/squads/race-fogman-20.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "fogman",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 742,
+  "est": 594
+ },
+ "RF race-soldierbot-20": {
+  "file": "refit/squads/race-soldierbot-20.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "soldierbot",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 3577,
+  "est": 2862
+ },
+ "RF race-skeleton-30": {
+  "file": "refit/squads/race-skeleton-30.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "skeleton",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 8213,
+  "est": 6571
+ },
+ "RF race-shek-30": {
+  "file": "refit/squads/race-shek-30.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "shek",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 3017,
+  "est": 2413
+ },
+ "RF race-fogman-30": {
+  "file": "refit/squads/race-fogman-30.json",
+  "tag": "race",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "fogman",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 1394,
+  "est": 1115
+ },
+ "RF q20-medium-20": {
+  "file": "refit/squads/q20-medium-20.json",
+  "tag": "quality",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    20,
+    null
+   ]
+  ],
+  "calc": 1350,
+  "est": 1080
+ },
+ "RF q80-medium-20": {
+  "file": "refit/squads/q80-medium-20.json",
+  "tag": "quality",
+  "rows": [
+   [
+    5,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    80,
+    null
+   ]
+  ],
+  "calc": 1350,
+  "est": 1080
+ },
+ "RF q95-medium-30": {
+  "file": "refit/squads/q95-medium-30.json",
+  "tag": "quality",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    95,
+    null
+   ]
+  ],
+  "calc": 2535,
+  "est": 2028
+ },
+ "RF q20-medium-50": {
+  "file": "refit/squads/q20-medium-50.json",
+  "tag": "quality",
+  "rows": [
+   [
+    5,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    20,
+    null
+   ]
+  ],
+  "calc": 5790,
+  "est": 5790
+ },
+ "RF q80-medium-50": {
+  "file": "refit/squads/q80-medium-50.json",
+  "tag": "quality",
+  "rows": [
+   [
+    5,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    80,
+    null
+   ]
+  ],
+  "calc": 5790,
+  "est": 5790
+ },
+ "RF q80-heavy-30": {
+  "file": "refit/squads/q80-heavy-30.json",
+  "tag": "quality",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "heavy",
+    "greenlander",
+    "katana",
+    80,
+    null
+   ]
+  ],
+  "calc": 1673,
+  "est": 1338
+ },
+ "RF q80-light-30": {
+  "file": "refit/squads/q80-light-30.json",
+  "tag": "quality",
+  "rows": [
+   [
+    5,
+    30,
+    40,
+    "light",
+    "greenlander",
+    "katana",
+    80,
+    null
+   ]
+  ],
+  "calc": 1927,
+  "est": 1541
+ },
+ "RF grade25-20": {
+  "file": "refit/squads/grade25-20.json",
+  "tag": "grade",
+  "rows": [
+   [
+    5,
+    20,
+    25,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 1240,
+  "est": 992
+ },
+ "RF grade100-20": {
+  "file": "refit/squads/grade100-20.json",
+  "tag": "grade",
+  "rows": [
+   [
+    5,
+    20,
+    100,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 2214,
+  "est": 1771
+ },
+ "RF mix-leader60-4x20": {
+  "file": "refit/squads/mix-leader60-4x20.json",
+  "tag": "mixed",
+  "rows": [
+   [
+    1,
+    60,
+    70,
+    "heavy",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ],
+   [
+    4,
+    20,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 2502,
+  "est": 2002
+ },
+ "RF mix-2x50-6x10": {
+  "file": "refit/squads/mix-2x50-6x10.json",
+  "tag": "mixed",
+  "rows": [
+   [
+    2,
+    50,
+    40,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ],
+   [
+    6,
+    10,
+    40,
+    "light",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 3706,
+  "est": 2965
+ },
+ "RF mix-70-9x15": {
+  "file": "refit/squads/mix-70-9x15.json",
+  "tag": "mixed",
+  "rows": [
+   [
+    1,
+    70,
+    70,
+    "medium",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ],
+   [
+    9,
+    15,
+    25,
+    "none",
+    "greenlander",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 5508,
+  "est": 4407
+ },
+ "RF hold-01": {
+  "file": "refit/squads/hold-01.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    7,
+    20,
+    40,
+    "light",
+    "shek",
+    "sabre",
+    20,
+    null
+   ],
+   [
+    4,
+    52,
+    40,
+    "none",
+    "scorchlander",
+    "heavy",
+    80,
+    null
+   ]
+  ],
+  "calc": 6326,
+  "est": 6326
+ },
+ "RF hold-02": {
+  "file": "refit/squads/hold-02.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    3,
+    52,
+    25,
+    "heavy",
+    "greenlander",
+    "hacker",
+    80,
+    null
+   ]
+  ],
+  "calc": 1533,
+  "est": 1533
+ },
+ "RF hold-03": {
+  "file": "refit/squads/hold-03.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    5,
+    27,
+    40,
+    "none",
+    "hive_worker",
+    "sabre",
+    80,
+    null
+   ]
+  ],
+  "calc": 1225,
+  "est": 980
+ },
+ "RF hold-04": {
+  "file": "refit/squads/hold-04.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    6,
+    33,
+    40,
+    "heavy",
+    "skeleton",
+    "hacker",
+    50,
+    null
+   ]
+  ],
+  "calc": 7777,
+  "est": 7777
+ },
+ "RF hold-05": {
+  "file": "refit/squads/hold-05.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    5,
+    19,
+    5,
+    "medium",
+    "hive_worker",
+    "hacker",
+    50,
+    null
+   ]
+  ],
+  "calc": 870,
+  "est": 696
+ },
+ "RF hold-06": {
+  "file": "refit/squads/hold-06.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    4,
+    34,
+    25,
+    "medium",
+    "cannibal",
+    "hacker",
+    50,
+    null
+   ]
+  ],
+  "calc": 1552,
+  "est": 1552
+ },
+ "RF hold-07": {
+  "file": "refit/squads/hold-07.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    3,
+    19,
+    70,
+    "medium",
+    "skeleton",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 2892,
+  "est": 2314
+ },
+ "RF hold-08": {
+  "file": "refit/squads/hold-08.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    6,
+    50,
+    70,
+    "medium",
+    "greenlander",
+    "heavy",
+    50,
+    null
+   ],
+   [
+    7,
+    28,
+    70,
+    "light",
+    "hive_worker",
+    "blunt",
+    20,
+    null
+   ]
+  ],
+  "calc": 15960,
+  "est": 15960
+ },
+ "RF hold-09": {
+  "file": "refit/squads/hold-09.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    4,
+    55,
+    5,
+    "light",
+    "skeleton",
+    "polearm",
+    80,
+    null
+   ],
+   [
+    8,
+    34,
+    40,
+    "heavy",
+    "cannibal",
+    "polearm",
+    20,
+    null
+   ]
+  ],
+  "calc": 15261,
+  "est": 15261
+ },
+ "RF hold-10": {
+  "file": "refit/squads/hold-10.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    3,
+    24,
+    5,
+    "none",
+    "greenlander",
+    "hacker",
+    20,
+    null
+   ],
+   [
+    6,
+    30,
+    40,
+    "none",
+    "hive_worker",
+    "katana",
+    50,
+    null
+   ]
+  ],
+  "calc": 2696,
+  "est": 2157
+ },
+ "RF hold-11": {
+  "file": "refit/squads/hold-11.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    4,
+    35,
+    40,
+    "heavy",
+    "greenlander",
+    "blunt",
+    20,
+    null
+   ]
+  ],
+  "calc": 1539,
+  "est": 1539
+ },
+ "RF hold-12": {
+  "file": "refit/squads/hold-12.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    6,
+    44,
+    40,
+    "medium",
+    "skeleton",
+    "hacker",
+    80,
+    null
+   ]
+  ],
+  "calc": 18559,
+  "est": 18559
+ },
+ "RF hold-13": {
+  "file": "refit/squads/hold-13.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    5,
+    41,
+    25,
+    "heavy",
+    "hive_worker",
+    "polearm",
+    80,
+    null
+   ]
+  ],
+  "calc": 1577,
+  "est": 1577
+ },
+ "RF hold-14": {
+  "file": "refit/squads/hold-14.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    7,
+    21,
+    25,
+    "medium",
+    "greenlander",
+    "hacker",
+    50,
+    null
+   ]
+  ],
+  "calc": 1999,
+  "est": 1599
+ },
+ "RF hold-15": {
+  "file": "refit/squads/hold-15.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    2,
+    20,
+    5,
+    "medium",
+    "hive_soldier",
+    "polearm",
+    80,
+    null
+   ]
+  ],
+  "calc": 360,
+  "est": 288
+ },
+ "RF hold-16": {
+  "file": "refit/squads/hold-16.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    6,
+    40,
+    5,
+    "light",
+    "greenlander",
+    "sabre",
+    20,
+    null
+   ]
+  ],
+  "calc": 2399,
+  "est": 2399
+ },
+ "RF hold-17": {
+  "file": "refit/squads/hold-17.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    6,
+    49,
+    40,
+    "medium",
+    "greenlander",
+    "polearm",
+    50,
+    null
+   ]
+  ],
+  "calc": 7042,
+  "est": 7042
+ },
+ "RF hold-18": {
+  "file": "refit/squads/hold-18.json",
+  "tag": "holdout",
+  "rows": [
+   [
+    4,
+    35,
+    70,
+    "heavy",
+    "skeleton",
+    "katana",
+    20,
+    null
+   ],
+   [
+    2,
+    43,
+    40,
+    "none",
+    "shek",
+    "polearm",
+    80,
+    null
+   ]
+  ],
+  "calc": 9006,
+  "est": 9006
+ },
+ "LCV armour heavy s30 x5": {
+  "file": "lcv/armour/heavy-30.json",
+  "tag": "ladder",
+  "est": 2028
+ },
+ "LCV armour heavy s50 x5": {
+  "file": "lcv/armour/heavy-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV armour heavy s70 x2": {
+  "file": "lcv/armour/heavy-70.json",
+  "tag": "ladder",
+  "est": 3393
+ },
+ "LCV armour light s30 x5": {
+  "file": "lcv/armour/light-30.json",
+  "tag": "ladder",
+  "est": 2028
+ },
+ "LCV armour light s50 x5": {
+  "file": "lcv/armour/light-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV armour light s70 x2": {
+  "file": "lcv/armour/light-70.json",
+  "tag": "ladder",
+  "est": 3393
+ },
+ "LCV armour medium s30 x5": {
+  "file": "lcv/armour/medium-30.json",
+  "tag": "ladder",
+  "est": 2028
+ },
+ "LCV armour medium s50 x2": {
+  "file": "lcv/armour/medium-50-x2.json",
+  "tag": "ladder",
+  "est": 1759
+ },
+ "LCV armour medium s50 x5": {
+  "file": "lcv/armour/medium-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV armour medium s70 x2": {
+  "file": "lcv/armour/medium-70.json",
+  "tag": "ladder",
+  "est": 3393
+ },
+ "LCV armour none s30 x5": {
+  "file": "lcv/armour/none-30.json",
+  "tag": "ladder",
+  "est": 2028
+ },
+ "LCV armour none s50 x5": {
+  "file": "lcv/armour/none-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV armour none s70 x2": {
+  "file": "lcv/armour/none-70.json",
+  "tag": "ladder",
+  "est": 3393
+ },
+ "LCV weapon Rusted Junk s30 x5": {
+  "file": "lcv/weapon/g1-rusted-junk-30.json",
+  "tag": "ladder",
+  "est": 2028
+ },
+ "LCV weapon Rusted Junk s50 x5": {
+  "file": "lcv/weapon/g1-rusted-junk-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV weapon Rusted Junk s70 x2": {
+  "file": "lcv/weapon/g1-rusted-junk-70.json",
+  "tag": "ladder",
+  "est": 3393
+ },
+ "LCV weapon Refitted Blade s30 x5": {
+  "file": "lcv/weapon/g2-refitted-30.json",
+  "tag": "ladder",
+  "est": 2028
+ },
+ "LCV weapon Refitted Blade s50 x5": {
+  "file": "lcv/weapon/g2-refitted-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV weapon Refitted Blade s70 x2": {
+  "file": "lcv/weapon/g2-refitted-70.json",
+  "tag": "ladder",
+  "est": 3393
+ },
+ "LCV weapon Edge Type 1 s30 x5": {
+  "file": "lcv/weapon/g4-edge1-30.json",
+  "tag": "ladder",
+  "est": 2636
+ },
+ "LCV weapon Edge Type 1 s50 x5": {
+  "file": "lcv/weapon/g4-edge1-50.json",
+  "tag": "ladder",
+  "est": 7527
+ },
+ "LCV weapon Edge Type 1 s70 x2": {
+  "file": "lcv/weapon/g4-edge1-70.json",
+  "tag": "ladder",
+  "est": 4410
+ },
+ "LCV weapon Meitou s30 x5": {
+  "file": "lcv/weapon/g5-meitou-30.json",
+  "tag": "ladder",
+  "est": 3042
+ },
+ "LCV weapon Meitou s50 x5": {
+  "file": "lcv/weapon/g5-meitou-50.json",
+  "tag": "ladder",
+  "est": 8685
+ },
+ "LCV weapon Meitou s70 x2": {
+  "file": "lcv/weapon/g5-meitou-70.json",
+  "tag": "ladder",
+  "est": 5089
+ },
+ "LCV race cannibal s50 x5": {
+  "file": "lcv/race/cannibal-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV race fogman s50 x5": {
+  "file": "lcv/race/fogman-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV race hive-prince s50 x5": {
+  "file": "lcv/race/hive-prince-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV race hive-soldier s50 x5": {
+  "file": "lcv/race/hive-soldier-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV race hive-worker s50 x5": {
+  "file": "lcv/race/hive-worker-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV race scorchlander s50 x5": {
+  "file": "lcv/race/scorchlander-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV race shek s50 x5": {
+  "file": "lcv/race/shek-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV race skeleton s50 x5": {
+  "file": "lcv/race/skeleton-50.json",
+  "tag": "ladder",
+  "est": 18528
+ },
+ "LCV race soldierbot s50 x5": {
+  "file": "lcv/race/soldierbot-50.json",
+  "tag": "ladder",
+  "est": 15633
+ },
+ "LCV race south-hive-soldier s50 x5": {
+  "file": "lcv/race/south-hive-soldier-50.json",
+  "tag": "ladder",
+  "est": 5790
+ },
+ "LCV armour light s10 x5": {
+  "file": "lcv/low/light-10.json",
+  "tag": "ladder",
+  "est": 708
+ },
+ "LCV armour light s20 x5": {
+  "file": "lcv/low/light-20.json",
+  "tag": "ladder",
+  "est": 1080
+ },
+ "LCV armour medium s10 x5": {
+  "file": "lcv/low/medium-10.json",
+  "tag": "ladder",
+  "est": 708
+ },
+ "LCV armour medium s20 x5": {
+  "file": "lcv/low/medium-20.json",
+  "tag": "ladder",
+  "est": 1080
+ },
+ "LCV armour none s10 x5": {
+  "file": "lcv/low/none-10.json",
+  "tag": "ladder",
+  "est": 708
+ },
+ "LCV armour none s20 x5": {
+  "file": "lcv/low/none-20.json",
+  "tag": "ladder",
+  "est": 1080
+ },
+ "LCV weapon Rusted Junk no armour s10 x5": {
+  "file": "lcv/low/none-rj-10.json",
+  "tag": "ladder",
+  "est": 708
+ },
+ "LCV weapon Rusted Junk no armour s20 x5": {
+  "file": "lcv/low/none-rj-20.json",
+  "tag": "ladder",
+  "est": 1080
+ },
+ "_pairs": [
+  [
+   "RF hold-15",
+   "RF hold-05"
+  ],
+  [
+   "RF hold-03",
+   "RF hold-02"
+  ],
+  [
+   "RF hold-11",
+   "RF hold-06"
+  ],
+  [
+   "RF hold-13",
+   "RF hold-14"
+  ],
+  [
+   "RF hold-10",
+   "RF hold-07"
+  ],
+  [
+   "RF hold-16",
+   "RF hold-01"
+  ],
+  [
+   "RF hold-17",
+   "RF hold-04"
+  ],
+  [
+   "RF hold-18",
+   "RF hold-09"
+  ],
+  [
+   "RF hold-08",
+   "RF hold-12"
+  ]
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "name": "RF hold-04",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17946-stick_people.mod",
+   "count": 6,
+   "gear": [
+    {
+     "item": "Long Cleaver",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2122-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2145-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2150-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "549-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 33,
+    "toughness": 33,
+    "dexterity": 33,
+    "melee attack": 33,
+    "melee defence": 33,
+    "dodge": 33,
+    "athletics": 33,
+    "katanas": 33,
+    "sabres": 33,
+    "hackers": 33,
+    "heavy weapons": 33,
+    "blunt": 33,
+    "polearms": 33,
+    "martial arts": 33
+   }
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+rate val/squads/shek-20.json --fights 24
+rate val/squads/heavy-20.json --fights 24
+rate lcv/weapon/g5-meitou-30.json --fights 24
+compare val/squads/heavy-20.json lcv/low/medium-10.json --fights 20
+compare val/squads/shoddy-30.json val/squads/sabre-30.json --fights 20
+compare val/squads/s50-x3.json val/squads/stats25-light.json --fights 20

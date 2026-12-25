@@ -1,0 +1,8 @@
+yardstick lcv/armour/medium-50.json
+rate refit/squads/cls-heavy-50.json --fights 16
+rate refit/squads/size-50-x8.json --fights 16
+rate refit/squads/hold-04.json --fights 16
+rate lcv/armour/heavy-50.json --fights 16
+rate lcv/weapon/g4-edge1-50.json --fights 16
+rate lcv/race/hive-soldier-50.json --fights 16
+rate lcv/race/south-hive-soldier-50.json --fights 16

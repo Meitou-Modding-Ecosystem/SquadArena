@@ -1,0 +1,5 @@
+rate refit/squads/cls-hacker-20.json --fights 24
+rate refit/squads/race-fogman-30.json --fights 24
+rate refit/squads/hold-10.json --fights 24
+rate lcv/weapon/g1-rusted-junk-70.json --fights 24
+compare refit/squads/hold-11.json refit/squads/hold-06.json --fights 20

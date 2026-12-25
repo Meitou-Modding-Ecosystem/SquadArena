@@ -1,0 +1,6 @@
+rate val/squads/s20-x15.json --fights 24
+rate val/squads/blunt-30.json --fights 24
+rate lcv/armour/medium-50-x2.json --fights 24
+rate lcv/bench/samurai-conscripts-5.json --fights 24
+compare val/squads/heavy-axe-30.json val/squads/hacker-30.json --fights 20
+compare val/squads/stats60-x3.json lcv/weapon/g5-meitou-30.json --fights 20

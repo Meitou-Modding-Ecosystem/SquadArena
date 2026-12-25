@@ -1,0 +1,5 @@
+rate refit/squads/cls-sabre-30.json --fights 24
+rate refit/squads/size-30-x8.json --fights 24
+rate refit/squads/grade100-20.json --fights 24
+rate lcv/armour/heavy-70.json --fights 24
+rate lcv/low/light-20.json --fights 24

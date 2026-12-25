@@ -1,0 +1,83 @@
+{
+ "name": "RF hold-18",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17946-stick_people.mod",
+   "count": 4,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1070-gamedata.base",
+     "model": "1068-gamedata.base",
+     "level": 70
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "2122-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "2145-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "2150-gamedata.base",
+     "quality": 20
+    },
+    {
+     "item": "549-gamedata.base",
+     "quality": 20
+    }
+   ],
+   "stats": {
+    "strength": 35,
+    "toughness": 35,
+    "dexterity": 35,
+    "melee attack": 35,
+    "melee defence": 35,
+    "dodge": 35,
+    "athletics": 35,
+    "katanas": 35,
+    "sabres": 35,
+    "hackers": 35,
+    "heavy weapons": 35,
+    "blunt": 35,
+    "polearms": 35,
+    "martial arts": 35
+   }
+  },
+  {
+   "character": "510-gamedata.base",
+   "race": "5276-chareditor.mod",
+   "count": 2,
+   "gear": [
+    {
+     "item": "52308-rebirth.mod",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    }
+   ],
+   "stats": {
+    "strength": 43,
+    "toughness": 43,
+    "dexterity": 43,
+    "melee attack": 43,
+    "melee defence": 43,
+    "dodge": 43,
+    "athletics": 43,
+    "katanas": 43,
+    "sabres": 43,
+    "hackers": 43,
+    "heavy weapons": 43,
+    "blunt": 43,
+    "polearms": 43,
+    "martial arts": 43
+   }
+  }
+ ]
+}

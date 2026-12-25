@@ -1,0 +1,95 @@
+{
+ "name": "RF mix-leader60-4x20",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 1,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1070-gamedata.base",
+     "model": "1068-gamedata.base",
+     "level": 70
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2122-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2145-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2150-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "549-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 60,
+    "toughness": 60,
+    "dexterity": 60,
+    "melee attack": 60,
+    "melee defence": 60,
+    "dodge": 60,
+    "athletics": 60,
+    "katanas": 60,
+    "sabres": 60,
+    "hackers": 60,
+    "heavy weapons": 60,
+    "blunt": 60,
+    "polearms": 60,
+    "martial arts": 60
+   }
+  },
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 4,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2283-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1393-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 20,
+    "toughness": 20,
+    "dexterity": 20,
+    "melee attack": 20,
+    "melee defence": 20,
+    "dodge": 20,
+    "athletics": 20,
+    "katanas": 20,
+    "sabres": 20,
+    "hackers": 20,
+    "heavy weapons": 20,
+    "blunt": 20,
+    "polearms": 20,
+    "martial arts": 20
+   }
+  }
+ ]
+}

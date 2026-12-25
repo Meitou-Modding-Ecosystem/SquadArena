@@ -1,0 +1,42 @@
+{
+ "name": "VAL stats25-light",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 5,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    },
+    {
+     "item": "1169-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1394-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 25,
+    "toughness": 25,
+    "dexterity": 25,
+    "melee attack": 25,
+    "melee defence": 25,
+    "dodge": 25,
+    "athletics": 25,
+    "katanas": 25,
+    "sabres": 25,
+    "hackers": 25,
+    "heavy weapons": 25,
+    "blunt": 25,
+    "polearms": 25,
+    "martial arts": 25
+   }
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+rate val/squads/skeleton-20-x3.json --fights 24
+rate val/squads/edge-20.json --fights 24
+rate lcv/race/shek-50.json --fights 24
+compare val/squads/stats25-light.json val/squads/shek-20.json --fights 20
+compare val/squads/specialist-30.json val/squads/sabre-30.json --fights 20
+compare val/squads/elite-mix.json val/squads/shek-20.json --fights 20

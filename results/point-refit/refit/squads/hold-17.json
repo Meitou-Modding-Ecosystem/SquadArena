@@ -1,0 +1,46 @@
+{
+ "name": "RF hold-17",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17-gamedata.quack",
+   "count": 6,
+   "gear": [
+    {
+     "item": "52308-rebirth.mod",
+     "maker": "1057-gamedata.base",
+     "model": "1060-gamedata.base",
+     "level": 40
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2283-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1393-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 49,
+    "toughness": 49,
+    "dexterity": 49,
+    "melee attack": 49,
+    "melee defence": 49,
+    "dodge": 49,
+    "athletics": 49,
+    "katanas": 49,
+    "sabres": 49,
+    "hackers": 49,
+    "heavy weapons": 49,
+    "blunt": 49,
+    "polearms": 49,
+    "martial arts": 49
+   }
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+rate refit/squads/cls-hacker-30.json --fights 24
+rate refit/squads/race-skeleton-20.json --fights 24
+rate refit/squads/mix-leader60-4x20.json --fights 24
+rate lcv/armour/light-30.json --fights 24
+rate lcv/low/medium-10.json --fights 24

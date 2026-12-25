@@ -1,0 +1,5 @@
+rate refit/squads/cls-heavy-20.json --fights 24
+rate refit/squads/race-fogman-20.json --fights 24
+rate refit/squads/hold-05.json --fights 24
+rate lcv/armour/none-30.json --fights 24
+rate lcv/low/none-rj-20.json --fights 24

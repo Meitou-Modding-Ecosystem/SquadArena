@@ -1,0 +1,7 @@
+rate val/squads/stats40.json --fights 24
+rate val/squads/cannibal-30-junk-x8.json --fights 24
+rate lcv/low/medium-20.json --fights 24
+rate lcv/race/scorchlander-50.json --fights 24
+compare val/squads/edge-20.json lcv/armour/medium-50-x2.json --fights 20
+compare val/squads/warlord-rabble.json val/squads/s50-x3.json --fights 20
+compare val/squads/heavy-20.json val/squads/edge-20.json --fights 20

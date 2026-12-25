@@ -1,0 +1,46 @@
+{
+ "name": "RF hold-07",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "17946-stick_people.mod",
+   "count": 3,
+   "gear": [
+    {
+     "item": "Katana",
+     "maker": "1070-gamedata.base",
+     "model": "1068-gamedata.base",
+     "level": 70
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "2283-gamedata.base",
+     "quality": 50
+    },
+    {
+     "item": "1393-gamedata.base",
+     "quality": 50
+    }
+   ],
+   "stats": {
+    "strength": 19,
+    "toughness": 19,
+    "dexterity": 19,
+    "melee attack": 19,
+    "melee defence": 19,
+    "dodge": 19,
+    "athletics": 19,
+    "katanas": 19,
+    "sabres": 19,
+    "hackers": 19,
+    "heavy weapons": 19,
+    "blunt": 19,
+    "polearms": 19,
+    "martial arts": 19
+   }
+  }
+ ]
+}

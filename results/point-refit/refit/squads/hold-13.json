@@ -1,0 +1,54 @@
+{
+ "name": "RF hold-13",
+ "members": [
+  {
+   "character": "510-gamedata.base",
+   "race": "18960-gamedata.base",
+   "count": 5,
+   "gear": [
+    {
+     "item": "52308-rebirth.mod",
+     "maker": "917-gamedata.base",
+     "model": "926-gamedata.base",
+     "level": 25
+    },
+    {
+     "item": "544-gamedata.base",
+     "quality": 80
+    },
+    {
+     "item": "2122-gamedata.base",
+     "quality": 80
+    },
+    {
+     "item": "2145-gamedata.base",
+     "quality": 80
+    },
+    {
+     "item": "2150-gamedata.base",
+     "quality": 80
+    },
+    {
+     "item": "549-gamedata.base",
+     "quality": 80
+    }
+   ],
+   "stats": {
+    "strength": 41,
+    "toughness": 41,
+    "dexterity": 41,
+    "melee attack": 41,
+    "melee defence": 41,
+    "dodge": 41,
+    "athletics": 41,
+    "katanas": 41,
+    "sabres": 41,
+    "hackers": 41,
+    "heavy weapons": 41,
+    "blunt": 41,
+    "polearms": 41,
+    "martial arts": 41
+   }
+  }
+ ]
+}
